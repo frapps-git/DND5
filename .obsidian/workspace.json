@@ -4,21 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "9ecbfd24572ce427",
+        "id": "9d3cbc309f349f50",
         "type": "tabs",
         "children": [
           {
-            "id": "824424caa5ab8454",
+            "id": "b22623e50f2c5a59",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "Créer un monde.md",
-                "mode": "source",
-                "source": false
+                "file": "Sans titre.base",
+                "viewName": "Vue"
               },
-              "icon": "lucide-file",
-              "title": "Créer un monde"
+              "icon": "lucide-table",
+              "title": "Sans titre"
             }
           }
         ]
@@ -185,8 +184,46 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "824424caa5ab8454",
+  "active": "c51df2ca6b8e7be9",
   "lastOpenFiles": [
-    "Créer un monde.md"
+    "Carnaval de Sorcelume - Claude version/07-Joueurs/Template Joueur.md",
+    "Carnaval de Sorcelume - Claude version/03-PNJs/Zybilna.md",
+    "Carnaval de Sorcelume - Claude version/03-PNJs/Skabatha Nightshade.md",
+    "Carnaval de Sorcelume - Claude version/03-PNJs/Endelyn Moongrave.md",
+    "Carnaval de Sorcelume - Claude version/03-PNJs/Bavlorna Blightstraw.md",
+    "Carnaval de Sorcelume - Claude version/04-Factions/Valor's Call.md",
+    "Carnaval de Sorcelume - Claude version/01-Chapitres/Ch5 - Palais du D├®sir du C┼ôur.md",
+    "Carnaval de Sorcelume - Claude version/01-Chapitres/Ch4 - Yon.md",
+    "Carnaval de Sorcelume - Claude version/01-Chapitres/Ch2 - Hither.md",
+    "Carnaval de Sorcelume - Claude version/01-Chapitres/Ch3 - Thither.md",
+    "Carnaval de Sorcelume - Claude version/01-Chapitres/Ch1 - Le Carnaval Witchlight.md",
+    "Carnaval de Sorcelume - Claude version/00-Meta/­ƒù║´©Å Index Principal.md",
+    "Carnaval de Sorcelume - Claude version/00-Meta/­ƒôï Story Tracker.md",
+    "Carnaval de Sorcelume - Claude version/00-Meta/Races - F├®e & Harengon.md",
+    "Carnaval de Sorcelume - Claude version/00-Meta/Intro - Dans la Feywild.md",
+    "Carnaval de Sorcelume - Claude version/00-Meta/Backgrounds - Feylost & Witchlight Hand.md",
+    "Carnaval de Sorcelume - Claude version/07-Joueurs",
+    "Carnaval de Sorcelume - Claude version/03-PNJs",
+    "Carnaval de Sorcelume - Claude version/04-Factions",
+    "Carnaval de Sorcelume - Claude version/01-Chapitres",
+    "Carnaval de Sorcelume - Claude version/00-Meta",
+    "Carnaval de Sorcelume - Claude version",
+    "Par-delà le carnaval  de Sorcelume/Objets Magiques/Acier.md",
+    "Carnaval de Sorcelume/04-Factions/Valor's Call.md",
+    "Carnaval de Sorcelume/07-Joueurs/Template Joueur.md",
+    "Carnaval de Sorcelume/00-Meta/­ƒù║´©Å Index Principal.md",
+    "Carnaval de Sorcelume/00-Meta/­ƒôï Story Tracker.md",
+    "Carnaval de Sorcelume/00-Meta/Races - F├®e & Harengon.md",
+    "Carnaval de Sorcelume/00-Meta/Intro - Dans la Feywild.md",
+    "Carnaval de Sorcelume/00-Meta/Backgrounds - Feylost & Witchlight Hand.md",
+    "Carnaval de Sorcelume/03-PNJs/Zybilna.md",
+    "Carnaval de Sorcelume/03-PNJs/Skabatha Nightshade.md",
+    "Carnaval de Sorcelume/07-Joueurs",
+    "Carnaval de Sorcelume/04-Factions",
+    "Carnaval de Sorcelume/03-PNJs",
+    "Carnaval de Sorcelume/00-Meta",
+    "Images/Pasted image 20261127111137.png",
+    "Images/Pasted image 20261127111201.png",
+    "Images/Pasted image 20261127111212.png"
   ]
 }
