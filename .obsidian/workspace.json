@@ -8,17 +8,31 @@
         "type": "tabs",
         "children": [
           {
-            "id": "7261d2820d39aa4a",
+            "id": "fe3d39064bc4eeb8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Carnaval de Sorcelume/🏠 Accueil.md",
+                "file": "Carnaval de Sorcelume/Joueurs/Epitech/Groupe Epitech.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "🏠 Accueil"
+              "title": "Groupe Epitech"
+            }
+          },
+          {
+            "id": "6fd8cd7f37a1f35c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá/Lieux/Longuesouche/Longue souche - Pièces.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Longue souche - Pièces"
             }
           }
         ]
@@ -99,6 +113,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Carnaval de Sorcelume/Joueurs/Epitech/Groupe Epitech.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -166,13 +181,25 @@
               "icon": "lucide-list",
               "title": "Plan"
             }
+          },
+          {
+            "id": "6f3d24db26db667a",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Carnaval de Sorcelume/Joueurs/Epitech/Groupe Epitech.md"
+              },
+              "icon": "lucide-info",
+              "title": "Propriétés du fichier"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -185,53 +212,52 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "c51df2ca6b8e7be9",
+  "active": "fe3d39064bc4eeb8",
   "lastOpenFiles": [
-    "Livres/Manuel des Monstres/Manuel des Monstres.md",
-    "Livres/Manuel du Joueur/Manuel du Joueur.md",
-    "Livres/Manuel du Joueur/Sorts/Mot de pouvoir etourdissant.md",
-    "Livres/Guide du Maitre/Objets Magiques/Variantes.md",
-    "Livres/Player Handbook/Index Players Handbook.md",
-    "Livres/Guide du Maitre/Objets Magiques/Tres rares.md",
-    "Livres/Guide du Maitre/Objets Magiques/Rares.md",
-    "Livres/Guide du Maitre/Objets Magiques/Communs.md",
-    "Livres/Guide du Maitre/Objets Magiques/Legendaires.md",
-    "Livres/Guide du Maitre/Creer des Aventures.md",
-    "Livres/Guide du Maitre/Creer des Donjons.md",
-    "Livres/Guide du Maitre/Creer un Monde.md",
-    "Livres/Guide du Maitre/Guide du Maitre.md",
-    "Livres/Guide du Maitre/Objets Magiques.md",
-    "Livres/Dungeon Master Guide/Index Dungeon Masters Guide.md",
-    "Carnaval de Sorcelume/Chapitre 1 - Le Carnaval de Sorcelume/Carnaval de Sorcelume.md",
-    "Template/Modele de seance.md",
-    "Template/Modele de lieu.md",
-    "Template/Feuille de personnage.md",
-    "Template/Les Salins de la Grève Grise.md",
-    "Carnaval de Sorcelume/Images/Pasted image 20261127111137.png",
-    "Carnaval de Sorcelume/🏠 Accueil.md",
-    "Accueil.md",
-    "Sans titre.base",
-    "Carnaval de Sorcelume/Chapitre 1 - Le Carnaval de Sorcelume/Lieux/Royaume des Pixies.md",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Zones de déchéance.md",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Decheance.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261202222601.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261202231030.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261202230621.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261202230616.png",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Chaumière de Bavlorna/Chaumiere de Bavlorna.md",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Chaumière de Bavlorna/Deuxième étage.md",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Cour aux Miasmes.md",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Zones de Decheance.md",
     "Musique/Musique dAmbiance.md",
-    "Template/Modele de rencontre.md",
-    "Template/PNJ.md",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Decheance 1.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/Groupe Epitech.md",
+    "Carnaval de Sorcelume/🏠 Accueil.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/Gronk.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/Kyrreth.md",
+    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere/Niveau 2 de la tour.md",
+    "Carnaval de Sorcelume/PNJ/Endelyne Tombelune.md",
+    "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá/Lieux/Longuesouche/Longue souche - Pièces.md",
+    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere/Niveau 1 de la tour.md",
+    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere/Sous-Scène.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261202224220.png",
+    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere/Niveau de la scène.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261202224206.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261202224150.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261202224136.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261202224133.png",
+    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere/Cornemere.md",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Chaumière de Bavlorna/Premier étage.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261202224101.png",
+    "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá/Lieux/Longuesouche/Longuesouche.md",
+    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere",
+    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Mine Brigganock.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/KaoMo.md",
+    "Carnaval de Sorcelume/Objets Magiques/Objets Magiques.md",
+    "Carnaval de Sorcelume/PNJ/Skabatha Belladone.md",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance",
+    "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá/Lieux/Longuesouche",
+    "Sans titre.base",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Chaumière de Bavlorna",
+    "Joueurs/Groupe Epitech",
+    "Joueurs",
     "Carnaval de Sorcelume/Séances",
     "Carnaval de Sorcelume/Chapitre 5 - Le Palais du Désir Ardent/Lieux",
-    "Carnaval de Sorcelume/Chapitre 5 - Le Palais du Désir Ardent",
-    "Carnaval de Sorcelume/Chapitre 4 - Déchéance/Lieux",
-    "Carnaval de Sorcelume/Chapitre 4 - Déchéance",
-    "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá/Lieux",
-    "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans",
-    "Carnaval de Sorcelume/Images/Pasted image 20261127111201.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261127111212.png",
-    "vault/Images/Pasted image 20261127111212.png",
-    "vault/Images/Pasted image 20261127111201.png",
-    "vault/Images/Pasted image 20261127111137.png",
-    "Par-delà_le_carnaval_de_Sorcelume/vault/Images/Pasted image 20261127111212.png",
-    "Par-delà_le_carnaval_de_Sorcelume/vault/Images/Pasted image 20261127111201.png",
-    "Par-delà_le_carnaval_de_Sorcelume/vault/Images/Pasted image 20261127111137.png",
-    "Par-delà_le_carnaval_de_Sorcelume (1)/vault/Images/Pasted image 20261127111212.png"
+    "Carnaval de Sorcelume/Chapitre 5 - Le Palais du Désir Ardent"
   ]
 }

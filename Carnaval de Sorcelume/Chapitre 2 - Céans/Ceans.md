@@ -10,7 +10,7 @@ tags: [chapitre, prismeer, féerie]
 
 # Chapitre 2 — Céans
 
-!*(carte à insérer)*
+![[Pasted image 20261202182523.png]]
 
 > *Céans est le premier royaume-éclat de Prismeer que les personnages découvriront. C'est le domaine de Bavlorna Paillepourrie, une guenaude des marais qui se croit propriétaire de tout ce qui s'y trouve.*
 

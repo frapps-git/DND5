@@ -4,7 +4,7 @@ region: Çà-et-là
 chapitre: 3
 tags: [lieu, caa, skabatha, forteresse, enfants, donjon]
 ---
-
+![[Pasted image 20261202182732.png]]
 # 🌳 Longuesouche
 
 > *La forêt est plus sombre que partout ailleurs. Droit devant, vous apercevez la silhouette colossale d'un chêne mort. Trois arbres bien vivants ont poussé sur le tronc couché. Leur forme évoque des tours : dans la pénombre ambiante, vous distinguez des lueurs de bougie dans l'encadrement de plusieurs fenêtres et des balcons en bois bâtis sur des branches noueuses.*

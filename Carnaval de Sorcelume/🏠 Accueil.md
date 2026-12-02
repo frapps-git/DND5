@@ -18,7 +18,7 @@
 
 ## 👥 Les Groupes de Joueurs
 
-- [[Joueurs/Groupe Epitech/Groupe Epitech|🎓 Groupe Epitech]]
+- [[Groupe Epitech]]
 - [[Groupe 1|⚔️ Groupe 1]]
 - [[Groupe 2|🛡️ Groupe 2]]
 

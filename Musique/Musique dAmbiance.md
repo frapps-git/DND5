@@ -55,7 +55,7 @@ Marais brumeux, inquiétant, humide. Ambiance de marécage.
 | [[Tour Penchee]] | Mélancolique, ruine |
 | [[Colline Telemie]] | Paisible, fruits, magie douce |
 | [[Peage des Brigands]] | Tension, brigands, danger |
-| [[Carnaval de Sorcelume/Chapitre 4 - Déchéance/Decheance]] | Brumeux, coassements |
+| [[Decheance 1]] | Brumeux, coassements |
 | [[Chaumiere de Bavlorna]] | Sinistre, humide, puanteur |
 
 ---

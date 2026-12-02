@@ -4,7 +4,7 @@ region: Par-delà
 chapitre: 4
 tags: [lieu, pardelà, endelyne, theatre, cornemere]
 ---
-
+![[Pasted image 20261202222601.png]]
 # 🏰 La Cornemère
 
 > *La foudre fend soudain les cieux pour frapper un sommet voisin et illuminer brièvement une cime rocheuse plus lointaine, façonnée en sinistre château.*

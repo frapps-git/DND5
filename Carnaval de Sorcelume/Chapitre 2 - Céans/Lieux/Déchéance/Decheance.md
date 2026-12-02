@@ -4,7 +4,7 @@ region: Céans
 chapitre: 2
 tags: [lieu, ceans, village, brutaciens, griffepince]
 ---
-
+![[Pasted image 20261202230616.png]]
 # 🏚️ Déchéance
 
 > *Il flotte un épais brouillard qui vous empêche de voir bien loin, de sorte que le monde semble se réduire aux seuls six mètres alentour. Devant vous, le chenal s'évase et le courant faiblit, vous donnant le net sentiment d'avoir débouché dans un lac. Des voix coassantes percent le rideau de brume, puis des silhouettes sombres s'y matérialisent peu à peu.*
