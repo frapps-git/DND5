@@ -11,14 +11,12 @@
             "id": "fe3d39064bc4eeb8",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Carnaval de Sorcelume/Joueurs/Epitech/Groupe Epitech.md",
-                "mode": "source",
-                "source": false
+                "file": "Carnaval de Sorcelume/Images/Pasted image 20261203154108.png"
               },
-              "icon": "lucide-file",
-              "title": "Groupe Epitech"
+              "icon": "lucide-image",
+              "title": "Pasted image 20261203154108"
             }
           },
           {
@@ -188,7 +186,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Carnaval de Sorcelume/Joueurs/Epitech/Groupe Epitech.md"
+                "file": "Carnaval de Sorcelume/Images/Pasted image 20261203154108.png"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -212,44 +210,45 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "fe3d39064bc4eeb8",
+  "active": "c51df2ca6b8e7be9",
   "lastOpenFiles": [
+    "Carnaval de Sorcelume/Créatures/Farfadet.md",
+    "Carnaval de Sorcelume/Créatures/Escargot géant.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203192132.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203191757.png",
+    "Carnaval de Sorcelume/Créatures/Titreur d'élite Conil.md",
+    "Carnaval de Sorcelume/Créatures/Brigand Conil.md",
+    "Carnaval de Sorcelume/Créatures/Brutacien royal.md",
+    "Carnaval de Sorcelume/Créatures/Campestri.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203162728.png",
+    "Carnaval de Sorcelume/Créatures/Nuée de Campestris.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203161054.png",
+    "Carnaval de Sorcelume/Créatures/Chevalier Brutacien.md",
+    "Carnaval de Sorcelume/Créatures/Sans titre.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203160211.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203155603.png",
+    "Carnaval de Sorcelume/Créatures/Brigganock.md",
+    "Carnaval de Sorcelume/Créatures/Bonnet-Rouge.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203154152.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203154135.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203154108.png",
+    "Livres/Manuel des Monstres/Monstres/Aboleth.md",
+    "Template/PNJ.md",
+    "Template/Modele de seance.md",
+    "Template/Feuille de personnage.md",
+    "Template/Les Salins de la Grève Grise.md",
+    "Template/Modele de lieu.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203110812.png",
+    "Carnaval de Sorcelume/Objets Magiques/Objets Magiques.md",
+    "Carnaval de Sorcelume/Créatures/Créatures.md",
+    "Carnaval de Sorcelume/Créatures",
+    "«Le Chaudron de la Reine Sorcière».md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/Groupe Epitech.md",
     "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Zones de déchéance.md",
     "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Decheance.md",
-    "Carnaval de Sorcelume/Images/Pasted image 20261202222601.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261202231030.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261202230621.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261202230616.png",
     "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Chaumière de Bavlorna/Chaumiere de Bavlorna.md",
     "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Chaumière de Bavlorna/Deuxième étage.md",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Cour aux Miasmes.md",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Zones de Decheance.md",
-    "Musique/Musique dAmbiance.md",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Decheance 1.md",
-    "Carnaval de Sorcelume/Joueurs/Epitech/Groupe Epitech.md",
-    "Carnaval de Sorcelume/🏠 Accueil.md",
-    "Carnaval de Sorcelume/Joueurs/Epitech/Gronk.md",
-    "Carnaval de Sorcelume/Joueurs/Epitech/Kyrreth.md",
-    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere/Niveau 2 de la tour.md",
-    "Carnaval de Sorcelume/PNJ/Endelyne Tombelune.md",
-    "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá/Lieux/Longuesouche/Longue souche - Pièces.md",
-    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere/Niveau 1 de la tour.md",
-    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere/Sous-Scène.md",
-    "Carnaval de Sorcelume/Images/Pasted image 20261202224220.png",
-    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere/Niveau de la scène.md",
-    "Carnaval de Sorcelume/Images/Pasted image 20261202224206.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261202224150.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261202224136.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261202224133.png",
-    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere/Cornemere.md",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Chaumière de Bavlorna/Premier étage.md",
-    "Carnaval de Sorcelume/Images/Pasted image 20261202224101.png",
-    "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá/Lieux/Longuesouche/Longuesouche.md",
     "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere",
-    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Mine Brigganock.md",
-    "Carnaval de Sorcelume/Joueurs/Epitech/KaoMo.md",
-    "Carnaval de Sorcelume/Objets Magiques/Objets Magiques.md",
-    "Carnaval de Sorcelume/PNJ/Skabatha Belladone.md",
     "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance",
     "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá/Lieux/Longuesouche",
     "Sans titre.base",
@@ -257,7 +256,6 @@
     "Joueurs/Groupe Epitech",
     "Joueurs",
     "Carnaval de Sorcelume/Séances",
-    "Carnaval de Sorcelume/Chapitre 5 - Le Palais du Désir Ardent/Lieux",
-    "Carnaval de Sorcelume/Chapitre 5 - Le Palais du Désir Ardent"
+    "Carnaval de Sorcelume/Chapitre 5 - Le Palais du Désir Ardent/Lieux"
   ]
 }
