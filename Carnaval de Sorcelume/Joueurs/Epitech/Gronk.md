@@ -60,28 +60,46 @@ Niveau `= this.level` · `= this.species` · `= this.class` · `= this.backgroun
 
 ```dataviewjs
 const p = dv.current();
-if (!p) { dv.paragraph("⚠️ Données non chargées."); return; }
-const level = p.level ?? 1;
+if (!p) { dv.paragraph("Aucune page courante."); } else {
+
+const num = (val, def = 10) => (typeof val === "number" && !isNaN(val) ? val : def);
+const level = num(p.level, 1);
 const prof = Math.floor((level - 1) / 4) + 2;
-const scores = { str: p.str ?? 10, dex: p.dex ?? 10, con: p.con ?? 10, inte: p.inte ?? 10, wis: p.wis ?? 10, cha: p.cha ?? 10 };
-const mod = (score) => Math.floor((score - 10) / 2);
+const mod = (score) => Math.floor((num(score, 10) - 10) / 2);
 const sign = (n) => (n >= 0 ? "+" : "") + n;
-const has = (list, name) => (list ?? []).includes(name);
-const abilities = [["Force", "str"], ["Dextérité", "dex"], ["Constitution", "con"], ["Intelligence", "inte"], ["Sagesse", "wis"], ["Charisme", "cha"]];
-const skillList = [["Acrobaties", "dex"], ["Arcanes", "inte"], ["Athlétisme", "str"], ["Discrétion", "dex"], ["Dressage", "wis"], ["Escamotage", "dex"], ["Histoire", "inte"], ["Intimidation", "cha"], ["Investigation", "inte"], ["Médecine", "wis"], ["Nature", "inte"], ["Perception", "wis"], ["Perspicacité", "wis"], ["Persuasion", "cha"], ["Religion", "inte"], ["Représentation", "cha"], ["Survie", "wis"], ["Tromperie", "cha"]];
-const short = { str: "FOR", dex: "DEX", con: "CON", inte: "INT", wis: "SAG", cha: "CHA" };
-dv.header(3, "Jets de sauvegarde");
-dv.table(["Sauvegarde", "Bonus"], abilities.map(([name, key]) => {
-  const isProficient = has(p.saves, name);
-  return [(isProficient ? "● " : "○ ") + name, sign(mod(scores[key]) + (isProficient ? prof : 0))];
+
+const toArray = (val) => Array.isArray(val) ? val : (val ? [String(val)] : []);
+const has = (list, name) => toArray(list).includes(name);
+
+const abilities = [
+  ["Force", "str"], ["Dextérité", "dex"], ["Constitution", "con"],
+  ["Intelligence", "inte"], ["Sagesse", "wis"], ["Charisme", "cha"]
+];
+
+const skills = [
+  ["Acrobaties", "dex"], ["Dressage", "wis"], ["Arcanes", "inte"],
+  ["Athlétisme", "str"], ["Tromperie", "cha"], ["Histoire", "inte"],
+  ["Perspicacité", "wis"], ["Intimidation", "cha"], ["Investigation", "inte"],
+  ["Médecine", "wis"], ["Nature", "inte"], ["Perception", "wis"],
+  ["Représentation", "cha"], ["Persuasion", "cha"], ["Religion", "inte"],
+  ["Escamotage", "dex"], ["Discrétion", "dex"], ["Survie", "wis"]
+];
+
+const short = Object.fromEntries(abilities.map(([name, key]) => [key, name.slice(0, 3)]));
+
+dv.table(["Jet de sauvegarde", "Bonus"], abilities.map(([name, key]) => {
+  const proficient = has(p.saves, name);
+  return [(proficient ? "● " : "○ ") + name, sign(mod(p[key]) + (proficient ? prof : 0))];
 }));
-dv.header(3, "Compétences");
-dv.table(["Compétence", "Car.", "Bonus"], skillList.map(([name, key]) => {
-  const isExpert = has(p.expertise, name);
-  const isProficient = isExpert || has(p.skills, name);
-  const bonus = mod(scores[key]) + (isExpert ? 2 * prof : isProficient ? prof : 0);
-  return [(isExpert ? "◆ " : isProficient ? "● " : "○ ") + name, short[key], sign(bonus)];
+
+dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) => {
+  const expert = has(p.expertise, name);
+  const proficient = expert || has(p.skills, name);
+  const bonus = mod(p[key]) + (expert ? 2 * prof : proficient ? prof : 0);
+  return [(expert ? "◆ " : proficient ? "● " : "○ ") + name, short[key], sign(bonus)];
 }));
+
+} // fin du else
 ```
 
 ## Armes

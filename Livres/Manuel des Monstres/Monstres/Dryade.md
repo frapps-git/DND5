@@ -1,53 +1,30 @@
 ---
 type: monstre
-fp: 1
-categorie: "Fée"
-taille: "Moyenne"
-alignement: "Neutre"
-ca: 11
-pv: "22 (5d8)"
-vitesse: "9 m"
-str: 10
-dex: 12
-con: 11
-inte: 14
-wis: 15
-cha: 18
-tags: [monstre, fp-1]
+nom: Dryade
+fp: ""
+fp_num: 0
+tags: [monstre]
 ---
 
 # Dryade
 
-*Moyenne Fée, Neutre*
 
-| CA | PV | Vitesse |
-|----|----|---------|
-| 11 | 22 (5d8) | 9 m |
+---
 
 | FOR | DEX | CON | INT | SAG | CHA |
 |-----|-----|-----|-----|-----|-----|
 | 10 (+0) | 12 (+1) | 11 (+0) | 14 (+2) | 15 (+2) | 18 (+4) |
 
-**Immunités aux dégâts :** —  
-**Résistances :** —  
-**Sens :** vision dans le noir 18 m  
-**Langues :** Elfique, Sylvestre  
-**Facteur de puissance :** 1
-
 ---
-
-## Description
-
-Esprit de la nature lié à un arbre spécifique.
-
-## Capacités
-
-**Lien à l'arbre.** Mourra si son arbre est tué. Renaît si une graine de son arbre est plantée.
-**Passage dans les arbres.** Peut entrer/sortir de son arbre ou d'arbres contigus.
 
 ## Actions
 
-**Massue.** Mêlée +2, 1d4 contondant.
-**Charme naturel (Recharge long repos).** Portée 9 m, jet de SAG DD 14 ou charmé 24 h (Fée inclue).
+***Gourdin.*** Attaque au corps à corps avec une arme : +2 au toucher (+6 au toucher avec gourdin magique ), allonge 1,50 m, une cible. Touché : 2 (1d4) dégâts contondants, ou 8 (1d8 + 4) dégâts contondants avec gourdin magique .
+
+***Charme des fées.*** La dryade cible un humanoïde ou une bête qu'elle peut voir et se trouvant à 9 mètres maximum d'elle. Si la cible peut voir la dryade, elle doit réussir un jet de sauvegarde de Sagesse DD 14 ou être charmée par magie. La créature charmée considère la dryade comme une amie de confiance dont elle doit tenir compte et qu'elle doit protéger. Néanmoins la créature n'est pas sous le contrôle de la dryade, mais elle prend les requêtes et les actions de la dryade de la meilleure façon qui soit. Chaque fois que la dryade ou ses alliés font quelque chose de dangereux pour la cible, elle peut retenter son jet de sauvegarde, mettant fin à l'effet qui l'affecte en cas de réussite. Sinon, l'effet prend fin au bout de 24 heures ou jusqu'à ce que la dryade meure, jusqu'à ce qu'elle soit sur un plan d'existence différent de celui de la cible, ou mette fin à l'effet en utilisant son action bonus. Si le jet de sauvegarde de la cible est une réussite, la cible est immunisée au Charme des fées de la dryade pour les prochaines 24 heures. La dryade ne peut avoir sous son charme plus d'un humanoïde et plus de trois bêtes à la fois.
+
+Monster Manual (SRD)
+
+---
 
 *Voir aussi : [[Livres/Manuel des Monstres/Manuel des Monstres|Manuel des Monstres]]*

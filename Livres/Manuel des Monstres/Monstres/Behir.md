@@ -1,0 +1,36 @@
+---
+type: monstre
+nom: Béhir
+fp: ""
+fp_num: 0
+tags: [monstre]
+---
+
+# Béhir
+
+
+---
+
+| FOR | DEX | CON | INT | SAG | CHA |
+|-----|-----|-----|-----|-----|-----|
+| 23 (+6) | 16 (+3) | 18 (+4) | 7 (-2) | 14 (+2) | 12 (+1) |
+
+---
+
+## Actions
+
+***Attaques multiples.*** Le béhir effectue deux attaques : une de morsure et une de Constriction.
+
+***Morsure.*** Attaque au corps à corps avec une arme : +10 au toucher, allonge 3 m, une cible. Touché : 22 (3d10 + 6) dégâts perforants.
+
+***Constriction.*** Attaque au corps à corps avec une arme : +10 au toucher, allonge 1,50 m, une créature de taille G ou inférieure. Touché : 17 (2d10 + 6) dégâts contondants + 17 (2d10 + 6) dégâts tranchants. La cible est agrippée (évasion DD 16) si le béhir n'est pas déjà en train d'étreindre une créature, et la cible est entravée tant qu'elle est agrippée.
+
+***Souffle de foudre (Recharge 5-6).*** Le béhir crache un jet de foudre sur une ligne de 6 mètres de long et de 1,50 mètre de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 16, subissant 66 (12d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+***Engloutissement.*** Le béhir effectue une attaque de morsure contre une créature de taille M ou inférieure qu'il agrippe. Si l'attaque réussit, la créature est avalée, et elle n'est plus agrippée. Une fois avalée, la créature est aveuglée et entravée, bénéficie d'un abri total contre les attaques et effets provenant de l'extérieur du béhir, et subit 21 (6d6) dégâts d'acide au début de chaque tour du béhir. Un béhir ne peut avoir en lui qu'une seule créature engloutie à la fois. Si le béhir subit 30 points de dégâts ou plus en un seul tour de la part de la créature avalée, il doit réussir un jet de sauvegarde de Constitution DD 14 à la fin du tour ou régurgiter la créature qu'il a avalée, qui se retrouve alors à terre, à 3 mètres ou moins du béhir. Si le béhir meurt, une créature avalée n'est plus entravée et peut s'échapper du cadavre en utilisant 4,50 mètres de mouvement pour se retrouver à l'extérieur et à terre.
+
+Monster Manual (SRD)
+
+---
+
+*Voir aussi : [[Livres/Manuel des Monstres/Manuel des Monstres|Manuel des Monstres]]*

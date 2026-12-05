@@ -1,51 +1,34 @@
 ---
 type: monstre
-fp: 6
-categorie: "Géant"
-taille: "Gigantesque"
-alignement: "Chaotique Neutre"
-ca: 14
-pv: "114 (12d12+36)"
-vitesse: "9 m"
-str: 22
-dex: 11
-con: 17
-inte: 8
-wis: 10
-cha: 10
-tags: [monstre, fp-6]
+nom: Cyclope
+fp: ""
+fp_num: 0
+tags: [monstre]
 ---
 
 # Cyclope
 
-*Gigantesque Géant, Chaotique Neutre*
-
-| CA | PV | Vitesse |
-|----|----|---------|
-| 14 | 114 (12d12+36) | 9 m |
-
-| FOR | DEX | CON | INT | SAG | CHA |
-|-----|-----|-----|-----|-----|-----|
-| 22 (+6) | 11 (+0) | 17 (+3) | 8 (-1) | 10 (+0) | 10 (+0) |
-
-**Immunités aux dégâts :** —  
-**Résistances :** —  
-**Sens :** vision à 18 m (peu précis)  
-**Langues :** Géant  
-**Facteur de puissance :** 6
 
 ---
 
-## Description
+| FOR | DEX | CON | INT | SAG | CHA |
+|-----|-----|-----|-----|-----|-----|
+| 22 (+6) | 11 (+0) | 20 (+5) | 8 (-1) | 6 (-2) | 10 (+0) |
 
-Géant à un œil vivant dans des cavernes isolées, gardant des troupeaux.
-
-## Capacités
-
-**Pauvre profondeur perceptive.** Désavantage aux jets d'attaque contre les créatures à plus de 9 m.
+---
 
 ## Actions
 
-**Massue.** Mêlée +9, 3d8+6 contondant.
+***Attaques multiples.*** Le cyclope effectue deux attaques avec la massue.
+
+***Massue.*** Attaque au corps à corps avec une arme : +9 au toucher, allonge 3 m, une cible. Touché : 19 (3d8 + 6) dégâts contondants.
+
+***Rocher.*** Attaque à distance avec une arme : +9 au toucher, portée 9/36 m, une cible. Touché : 28 (4d10 + 6) dégâts contondants.
+
+Les cyclopes sont des géants n'ayant qu'un œil au milieu du front qui subsistent comme ils peuvent dans les terres sauvages. À cause de leur taille et de leur force, ils représentent une terrible menace au combat, mais ils peuvent facilement être trompés par un adversaire astucieux.
+
+Monster Manual (BR)
+
+---
 
 *Voir aussi : [[Livres/Manuel des Monstres/Manuel des Monstres|Manuel des Monstres]]*

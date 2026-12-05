@@ -8,29 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "fe3d39064bc4eeb8",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Carnaval de Sorcelume/Images/Pasted image 20261203154108.png"
-              },
-              "icon": "lucide-image",
-              "title": "Pasted image 20261203154108"
-            }
-          },
-          {
             "id": "6fd8cd7f37a1f35c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá/Lieux/Longuesouche/Longue souche - Pièces.md",
+                "file": "Sorts/Aide.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Longue souche - Pièces"
+              "title": "Aide"
             }
           }
         ]
@@ -186,7 +174,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Carnaval de Sorcelume/Images/Pasted image 20261203154108.png"
+                "file": "Sorts/Aide.md"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -197,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 302.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -210,52 +198,53 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "c51df2ca6b8e7be9",
+  "active": "6fd8cd7f37a1f35c",
   "lastOpenFiles": [
-    "Carnaval de Sorcelume/Créatures/Farfadet.md",
-    "Carnaval de Sorcelume/Créatures/Escargot géant.md",
+    "Livres/Manuel des Monstres/Monstres/Epaulard.md",
+    "Livres/Manuel des Monstres/Monstres/Enlaceur.md",
+    "Livres/Manuel des Monstres/Monstres/Empyreen.md",
+    "Livres/Manuel des Monstres/Monstres/Elu-du-dragon.md",
+    "Livres/Manuel des Monstres/Monstres/Elephant.md",
+    "Livres/Manuel des Monstres/Monstres/Elementaire-du-feu-myrmidon.md",
+    "Livres/Manuel des Monstres/Monstres/Elementaire-du-feu.md",
+    "Livres/Manuel des Monstres/Monstres/Elementaire-de-la-terre-myrmidon.md",
+    "Livres/Manuel des Monstres/Monstres/Elementaire-de-la-terre.md",
+    "Livres/Manuel des Monstres/Monstres/Elementaire-de-leau-myrmidon.md",
+    "Livres/Manuel des Monstres/Monstres/Elementaire-de-leau.md",
+    "Livres/Manuel des Monstres/Monstres/Elementaire-de-lair-myrmidon.md",
+    "Livres/Manuel des Monstres/Monstres/Elementaire-de-lair.md",
+    "Livres/Manuel des Monstres/Monstres/Elan-geant.md",
+    "Livres/Manuel des Monstres/Monstres/Elan.md",
+    "Livres/Manuel des Monstres/Monstres/Eladrin-du-printemps.md",
+    "Livres/Manuel des Monstres/Monstres/Eladrin-de-lhiver.md",
+    "Livres/Manuel des Monstres/Monstres/Eladrin-de-lete.md",
+    "Livres/Manuel des Monstres/Monstres/Eladrin-de-lautomne.md",
+    "Livres/Manuel des Monstres/Monstres/Eidolon.md",
+    "Livres/Manuel des Monstres/Monstres/Efrit.md",
+    "Livres/Manuel des Monstres/Monstres/Eclat-draconique.md",
+    "Livres/Manuel des Monstres/Monstres/Eclaireur.md",
+    "Livres/Manuel des Monstres/Monstres/Echo-de-Demogorgon.md",
+    "Livres/Manuel des Monstres/Monstres/Dybbuk.md",
+    "Livres/Manuel des Monstres/Monstres/Duodrone.md",
+    "monsters.py",
+    "sorts.py",
+    "classes.py",
+    "Livres/Manuel du Joueur/Races",
+    "Livres/Manuel du Joueur/Classes",
+    "races/classes.py",
+    "races",
+    "Sorts",
+    "Pasted image 20261205143347.png",
+    "Pasted image 20261205142119.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261203154108.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203192132.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203191757.png",
-    "Carnaval de Sorcelume/Créatures/Titreur d'élite Conil.md",
-    "Carnaval de Sorcelume/Créatures/Brigand Conil.md",
-    "Carnaval de Sorcelume/Créatures/Brutacien royal.md",
-    "Carnaval de Sorcelume/Créatures/Campestri.md",
     "Carnaval de Sorcelume/Images/Pasted image 20261203162728.png",
-    "Carnaval de Sorcelume/Créatures/Nuée de Campestris.md",
     "Carnaval de Sorcelume/Images/Pasted image 20261203161054.png",
-    "Carnaval de Sorcelume/Créatures/Chevalier Brutacien.md",
-    "Carnaval de Sorcelume/Créatures/Sans titre.md",
     "Carnaval de Sorcelume/Images/Pasted image 20261203160211.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203155603.png",
-    "Carnaval de Sorcelume/Créatures/Brigganock.md",
-    "Carnaval de Sorcelume/Créatures/Bonnet-Rouge.md",
     "Carnaval de Sorcelume/Images/Pasted image 20261203154152.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203154135.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203154108.png",
-    "Livres/Manuel des Monstres/Monstres/Aboleth.md",
-    "Template/PNJ.md",
-    "Template/Modele de seance.md",
-    "Template/Feuille de personnage.md",
-    "Template/Les Salins de la Grève Grise.md",
-    "Template/Modele de lieu.md",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203110812.png",
-    "Carnaval de Sorcelume/Objets Magiques/Objets Magiques.md",
-    "Carnaval de Sorcelume/Créatures/Créatures.md",
     "Carnaval de Sorcelume/Créatures",
-    "«Le Chaudron de la Reine Sorcière».md",
-    "Carnaval de Sorcelume/Joueurs/Epitech/Groupe Epitech.md",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Zones de déchéance.md",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Decheance.md",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Chaumière de Bavlorna/Chaumiere de Bavlorna.md",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Chaumière de Bavlorna/Deuxième étage.md",
-    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance",
-    "Carnaval de Sorcelume/Chapitre 3 - çá-et-lá/Lieux/Longuesouche",
-    "Sans titre.base",
-    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Chaumière de Bavlorna",
-    "Joueurs/Groupe Epitech",
-    "Joueurs",
-    "Carnaval de Sorcelume/Séances",
-    "Carnaval de Sorcelume/Chapitre 5 - Le Palais du Désir Ardent/Lieux"
+    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere"
   ]
 }

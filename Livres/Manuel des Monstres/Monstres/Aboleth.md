@@ -1,55 +1,44 @@
 ---
 type: monstre
-fp: 10
-categorie: "Aberration"
-taille: "Grande"
-alignement: "Loyal Mauvais"
-ca: 17
-pv: "135 (18d10+36)"
-vitesse: "9 m, nage 9 m"
-str: 21
-dex: 9
-con: 15
-inte: 18
-wis: 15
-cha: 18
-tags: [monstre, fp-10]
+nom: Aboleth
+fp: ""
+fp_num: 0
+tags: [monstre]
 ---
 
 # Aboleth
 
-*Grande Aberration, Loyal Mauvais*
 
-| CA | PV | Vitesse |
-|----|----|---------|
-| 17 | 135 (18d10+36) | 9 m, nage 9 m |
+---
 
 | FOR | DEX | CON | INT | SAG | CHA |
 |-----|-----|-----|-----|-----|-----|
 | 21 (+5) | 9 (-1) | 15 (+2) | 18 (+4) | 15 (+2) | 18 (+4) |
 
-**Immunités aux dégâts :** —  
-**Résistances :** feu  
-**Sens :** vision dans le noir 36 m, télépathie 36 m  
-**Langues :** Profond, Commun, Dauphin  
-**Facteur de puissance :** 10
-
 ---
-
-## Description
-
-Être tentaculaire et omniscient vivant dans les profondeurs. Rêve d'un monde pré-divin et cherche à soumettre toute vie intelligente.
-
-## Capacités
-
-**Amphibie.** Respire air et eau.
-**Chant de la mucosité.** Les humanoïdes charmés par l'aboleth ne peuvent être à plus de 9 m de lui.
-**Vision prophétique.** L'aboleth voit dans le futur immédiat.
 
 ## Actions
 
-**Tentacule.** Mêlée : +9, 2d6+5 contondant. La cible doit réussir un jet de CON DD 14 ou sa peau devient transparente (malade jusqu'à Restauration supérieure).
-**Queue.** Mêlée : +9, 3d6+5 contondant, recul 2 m.
-**Asservissement.** Portée 9 m, jet de SAG DD 14 ou charmé, considère l'aboleth comme ami.
+***Attaques multiples.*** L'aboleth effectue trois attaques avec ses tentacules.
+
+***Tentacule.*** Attaque au corps à corps avec une arme : +9 au toucher, allonge 3 m, une cible. Touché : 12 (2d6 + 5) dégâts contondants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Constitution DD 14 ou tomber malade. Cette maladie n'a aucun effet pendant 1 minute et peut être annulée par toute magie qui soigne les maladies. Après 1 minute, le teint de la créature malade devient translucide et visqueux, la créature ne peut pas récupérer de points de vie si elle n'est pas sous l'eau, et cette maladie ne peut plus être soignée que par guérison ou tout autre sort de guérison des maladies de niveau 6 ou supérieur. Lorsque la créature est en dehors d'une étendue d'eau, elle subit 6 (1d12) dégâts d'acide toutes les 10 minutes à moins que son corps ne soit humidifié avant que 10 minutes ne se soient écoulées.
+
+***Queue.*** Attaque au corps à corps avec une arme : +9 au toucher, allonge 3 m, une cible. Touché : 15 (3d6 + 5) dégâts contondants.
+
+***Asservissement (3/jour).*** L'aboleth cible une créature qu'il peut voir dans un rayon de 9 mètres autour de lui. La cible doit réussir un jet de sauvegarde de Sagesse DD 14 ou être charmée magiquement par l'aboleth jusqu'à ce que l'aboleth ne meure ou se trouve sur un plan d'existence différent de celui de la cible. La cible charmée est sous le contrôle de l'aboleth et ne peut pas utiliser de réaction, de plus l'aboleth et la cible peuvent communiquer par télépathie entre eux quelle que soit la distance. Chaque fois que la cible subit des dégâts, elle peut retenter son jet de sauvegarde. Si elle le réussit, l'effet se termine. Pas plus d'une fois toutes les 24 heures, la cible peut également retenter son jet de sauvegarde lorsqu'elle se trouve à plus de 1,5 kilomètre de l'aboleth.
+
+## Actions légendaires
+
+L'aboleth peut effectuer 3 actions légendaires, en choisissant parmi les options suivantes. Une seule action légendaire peut être utilisée à la fois, et seulement à la fin du tour d'une autre créature. L'aboleth récupère les actions légendaires dépensées au début de son tour.
+
+***Détection.*** L'aboleth effectue un jet de Sagesse (Perception).
+
+***Attaque avec la queue.*** L'aboleth effectue une attaque avec sa queue.
+
+***Absorption psychique (coûte 2 actions).*** Une créature charmée par l'aboleth subit 10 (3d6) dégâts psychiques, et l'aboleth récupère un montant de point de vie égal aux dégâts que cette créature a subis.
+
+Monster Manual (SRD)
+
+---
 
 *Voir aussi : [[Livres/Manuel des Monstres/Manuel des Monstres|Manuel des Monstres]]*

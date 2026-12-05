@@ -1,54 +1,38 @@
 ---
 type: monstre
-fp: 6
-categorie: "Monstreux"
-taille: "Grande"
-alignement: "Chaotique Mauvais"
-ca: 14
-pv: "114 (12d10+48)"
-vitesse: "15 m, vol 18 m"
-str: 19
-dex: 11
-con: 19
-inte: 3
-wis: 14
-cha: 10
-tags: [monstre, fp-6]
+nom: Chimère
+fp: ""
+fp_num: 0
+tags: [monstre]
 ---
 
 # Chimère
 
-*Grande Monstreux, Chaotique Mauvais*
 
-| CA | PV | Vitesse |
-|----|----|---------|
-| 14 | 114 (12d10+48) | 15 m, vol 18 m |
+---
 
 | FOR | DEX | CON | INT | SAG | CHA |
 |-----|-----|-----|-----|-----|-----|
 | 19 (+4) | 11 (+0) | 19 (+4) | 3 (-4) | 14 (+2) | 10 (+0) |
 
-**Immunités aux dégâts :** —  
-**Résistances :** —  
-**Sens :** vision dans le noir 18 m  
-**Langues :** Draconique  
-**Facteur de puissance :** 6
-
 ---
-
-## Description
-
-Créature composite : tête de lion, chèvre et dragon.
-
-## Capacités
-
-**Résistance à la magie.** Avantage aux jets de sauvegarde contre les sorts.
 
 ## Actions
 
-**Morsure.** Mêlée +7, 2d6+4 perforant.
-**Cornes.** Mêlée +7, 2d12+4 contondant.
-**Griffes.** Mêlée +7, 2d6+4 tranchant.
-**Souffle de feu (Recharge 5–6).** Cône 15 m, jet de DEX DD 15 : 7d8 feu.
+***Attaques multiples.*** La chimère effectue trois attaques : une de morsure, une avec ses cornes et une avec ses griffes. Lorsque son souffle de feu est utilisable, elle peut l'utiliser à la place de la morsure ou des cornes.
+
+***Cornes.*** Attaque au corps à corps avec une arme : +7 au toucher, allonge 1,50 m, une cible. Touché : 10 (1d12 + 4) dégâts contondants.
+
+***Griffes.*** Attaque au corps à corps avec une arme : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.
+
+***Morsure.*** Attaque au corps à corps avec une arme : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts perforants.
+
+***Souffle de feu (Recharge 5-6).*** La chimère exhale des flammes dans un cône de 4,50 mètres. Toutes les créatures dans la zone doivent effectuer un jet de sauvegarde de Dextérité DD 15, subissant 31 (7d8) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Une chimère est la vile combinaison d'une chèvre, d'un lion et d'un dragon, et elle arbore les têtes de chacune de ces trois créatures. Elle affectionne d'arriver en volant pour engloutir sa proie dans les flammes grâce à son souffle avant d'atterrir et de se jeter au combat.
+
+Monster Manual (SRD)
+
+---
 
 *Voir aussi : [[Livres/Manuel des Monstres/Manuel des Monstres|Manuel des Monstres]]*
