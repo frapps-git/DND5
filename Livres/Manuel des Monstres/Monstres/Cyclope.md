@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Cyclope
-fp: ""
-fp_num: 0
+fp: 6
+fp_num: 6.0
+type_monstre: Géant
+taille: TG
+alignement: chaotique neutre
+ca: 14 (armure naturelle)
+pv: 138 (12d12 + 60)
+vitesse: 9 m
+source: Monster Manual (BR)
 tags: [monstre]
 ---
 
 # Cyclope
 
+*Géant de taille TG, chaotique neutre*
+
+**Classe d'armure :** 14 (armure naturelle)  
+**Points de vie :** 138 (12d12 + 60)  
+**Vitesse :** 9 m  
 
 ---
 
@@ -17,6 +29,16 @@ tags: [monstre]
 
 ---
 
+**Sens :** Perception passive 8  
+**Langues :** géant  
+**Puissance :** 6  
+
+---
+
+## Capacités spéciales
+
+***Faible perception du relief.*** Le cyclope a un désavantage à tous les jets d'attaque contre une cible située à plus de 9 mètres de lui.
+
 ## Actions
 
 ***Attaques multiples.*** Le cyclope effectue deux attaques avec la massue.
@@ -25,9 +47,9 @@ tags: [monstre]
 
 ***Rocher.*** Attaque à distance avec une arme : +9 au toucher, portée 9/36 m, une cible. Touché : 28 (4d10 + 6) dégâts contondants.
 
-Les cyclopes sont des géants n'ayant qu'un œil au milieu du front qui subsistent comme ils peuvent dans les terres sauvages. À cause de leur taille et de leur force, ils représentent une terrible menace au combat, mais ils peuvent facilement être trompés par un adversaire astucieux.
+---
 
-Monster Manual (BR)
+*Monster Manual (BR)*
 
 ---
 

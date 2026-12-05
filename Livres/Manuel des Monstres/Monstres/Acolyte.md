@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Acolyte
-fp: ""
-fp_num: 0
+fp: 1/4
+fp_num: 0.25
+type_monstre: Humanoïde (toute race)
+taille: M
+alignement: tout alignement
+ca: 10
+pv: 9 (2d8)
+vitesse: 9 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Acolyte
 
+*Humanoïde (toute race) de taille M, tout alignement*
+
+**Classe d'armure :** 10  
+**Points de vie :** 9 (2d8)  
+**Vitesse :** 9 m  
 
 ---
 
@@ -17,13 +29,28 @@ tags: [monstre]
 
 ---
 
+**Compétences :** Médecine +4, Religion +2  
+**Sens :** Perception passive 12  
+**Langues :** une langue au choix (généralement le commun)  
+**Puissance :** 1/4  
+
+---
+
+## Capacités spéciales
+
+***Incantation.*** L'acolyte est un lanceur de sorts de niveau 1. Sa caractéristique d'incantation est la Sagesse (jet de sauvegarde contre ses sorts DD 12, +4 au toucher pour les attaques avec un sort). L'acolyte a préparé les sorts de clerc suivants :
+
+Sorts mineurs (à volonté) : flamme sacrée , lumière , thaumaturgie
+
+Niveau 1 (3 emplacements) : bénédiction , sanctuaire , soins
+
 ## Actions
 
 ***Gourdin.*** Attaque au corps à corps avec une arme : +2 au toucher, allonge 1,50 m, une cible. Touché : 2 (1d4) dégâts contondants.
 
-Les acolytes sont de jeunes membres d'un clergé, généralement responsables devant un prêtre . Ils effectuent une variété de fonctions au sein d'un temple et leur divinité leur accorde des sorts de faible puissance.
+---
 
-Monster Manual (SRD)
+*Monster Manual (SRD)*
 
 ---
 

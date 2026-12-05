@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Cerf
-fp: ""
-fp_num: 0
+fp: 0
+fp_num: 0.0
+type_monstre: Bête
+taille: M
+alignement: sans alignement
+ca: 13
+pv: 4 (1d8)
+vitesse: 15 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Cerf
 
+*Bête de taille M, sans alignement*
+
+**Classe d'armure :** 13  
+**Points de vie :** 4 (1d8)  
+**Vitesse :** 15 m  
 
 ---
 
@@ -17,11 +29,19 @@ tags: [monstre]
 
 ---
 
+**Sens :** Perception passive 12  
+**Langues :** —  
+**Puissance :** 0  
+
+---
+
 ## Actions
 
 ***Morsure.*** Attaque au corps à corps avec une arme : +2 au toucher, allonge 1,50 m, une cible. Touché : 2 (1d4) dégâts perforants.
 
-Monster Manual (SRD)
+---
+
+*Monster Manual (SRD)*
 
 ---
 

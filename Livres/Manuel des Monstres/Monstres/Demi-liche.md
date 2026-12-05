@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Demi-liche
-fp: ""
-fp_num: 0
+fp: 18
+fp_num: 18.0
+type_monstre: Mort-vivant
+taille: TP
+alignement: neutre mauvais
+ca: 20 (armure naturelle)
+pv: 80 (32d4)
+vitesse: 0 m, vol 9 m (stationnaire)
+source: Monster Manual
 tags: [monstre]
 ---
 
 # Demi-liche
 
+*Mort-vivant de taille TP, neutre mauvais*
+
+**Classe d'armure :** 20 (armure naturelle)  
+**Points de vie :** 80 (32d4)  
+**Vitesse :** 0 m, vol 9 m (stationnaire)  
 
 ---
 
@@ -16,6 +28,24 @@ tags: [monstre]
 | 1 (-5) | 20 (+5) | 10 (+0) | 20 (+5) | 17 (+3) | 20 (+5) |
 
 ---
+
+**Jets de sauvegarde :** Con +6, Int +11, Sag +9, Cha +11  
+**Résistances aux dégâts :** contondant, perforant et tranchant d'attaques magiques  
+**Immunités aux dégâts :** nécrotique, poison, psychique ; contondant, perforant et tranchant d'attaques non magiques  
+**Immunités aux états :** charmé, assourdi, épuisement, effrayé, paralysé, pétrifié, empoisonné, à terre, étourdi  
+**Sens :** vision véritable 36 m, Perception passive 13  
+**Langues :** —  
+**Puissance :** 18  
+
+---
+
+## Capacités spéciales
+
+***Esquive totale.*** Si la demi-liche est soumise à un effet qui lui permet d'effectuer un jet de sauvegarde pour ne subir que la moitié des dégâts, elle ne subit aucun dégât si elle réussit son jet de sauvegarde, et seulement la moitié des dégâts si elle échoue.
+
+***Résistance légendaire (3/jour).*** Si la demi-liche échoue à un jet de sauvegarde, elle peut décider de transformer cet échec en réussite.
+
+***Immunité au renvoi.*** La demi-liche est immunisée aux effets de renvoi des morts-vivants.
 
 ## Actions
 
@@ -35,9 +65,9 @@ La demi-liche peut effectuer 3 actions légendaires, en choisissant parmi les op
 
 ***Infâme malédiction (coûte 3 actions).*** La demi-liche cible une créature qu'elle peut voir et se trouvant à 9 mètres. La cible doit réussir un jet de sauvegarde de Sagesse DD 15 ou être maudite par magie. Jusqu'à ce que la malédiction prenne fin, la cible a un désavantage aux jets d'attaque et de sauvegarde. La cible peut retenter son jet de sauvegarde à la fin de chacun de ses tours, mettant fin à la malédiction en cas de réussite.
 
-Une demi-liche est une liche qui n'est pas parvenue à suffisament alimenter en âmes son phylactère pour empêcher son corps de se décomposer. Dans la plupart des cas, une demi-liche est réduite à un crâne, quelques ossements et un tas de poussière.
+---
 
-Monster Manual
+*Monster Manual*
 
 ---
 

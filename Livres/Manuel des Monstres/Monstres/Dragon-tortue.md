@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Dragon-tortue
-fp: ""
-fp_num: 0
+fp: 17
+fp_num: 17.0
+type_monstre: Dragon
+taille: Gig
+alignement: neutre
+ca: 20 (armure naturelle)
+pv: 341 (22d20 + 110)
+vitesse: 6 m, nage 12 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Dragon-tortue
 
+*Dragon de taille Gig, neutre*
+
+**Classe d'armure :** 20 (armure naturelle)  
+**Points de vie :** 341 (22d20 + 110)  
+**Vitesse :** 6 m, nage 12 m  
 
 ---
 
@@ -16,6 +28,18 @@ tags: [monstre]
 | 25 (+7) | 10 (+0) | 20 (+5) | 10 (+0) | 12 (+1) | 12 (+1) |
 
 ---
+
+**Jets de sauvegarde :** Dex +6, Con +11, Sag +7  
+**Résistances aux dégâts :** feu  
+**Sens :** vision dans le noir 36 m, Perception passive 11  
+**Langues :** aquatique, draconique  
+**Puissance :** 17  
+
+---
+
+## Capacités spéciales
+
+***Amphibien.*** Le dragon-tortue peut respirer aussi bien dans l'air que sous l'eau.
 
 ## Actions
 
@@ -29,9 +53,9 @@ tags: [monstre]
 
 ***Souffle de vapeur (Recharge 5-6).*** Le dragon-tortue crache un souffle de la vapeur brûlante dans un cône de 18 mètres. Chaque créature présente dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 18, subissant 52 (15d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Être sous l'eau ne confère aucune résistance contre ces dégâts.
 
-Monster Manual (SRD)
+---
 
-Dragon Turtle
+*Monster Manual (SRD)*
 
 ---
 

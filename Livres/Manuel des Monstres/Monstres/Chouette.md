@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Chouette
-fp: ""
-fp_num: 0
+fp: 0
+fp_num: 0.0
+type_monstre: Bête
+taille: TP
+alignement: sans alignement
+ca: 11
+pv: 1 (1d4 - 1)
+vitesse: 1,50 m, vol 18 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Chouette
 
+*Bête de taille TP, sans alignement*
+
+**Classe d'armure :** 11  
+**Points de vie :** 1 (1d4 - 1)  
+**Vitesse :** 1,50 m, vol 18 m  
 
 ---
 
@@ -17,11 +29,26 @@ tags: [monstre]
 
 ---
 
+**Compétences :** Discrétion +3, Perception +3  
+**Sens :** vision dans le noir 36 m, Perception passive 13  
+**Langues :** —  
+**Puissance :** 0  
+
+---
+
+## Capacités spéciales
+
+***Repli aérien.*** La chouette ne provoque pas d'attaques d'opportunité lorsqu'elle quitte l'allonge d'un ennemi en volant.
+
+***Ouïe et vue aiguisées.*** La chouette a un avantage aux jets de Sagesse (Perception) faisant appel à l'ouïe ou à la vue.
+
 ## Actions
 
 ***Serres.*** Attaque au corps à corps avec une arme : +3 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât tranchant.
 
-Monster Manual (SRD)
+---
+
+*Monster Manual (SRD)*
 
 ---
 

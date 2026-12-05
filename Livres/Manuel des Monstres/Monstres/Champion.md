@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Champion
-fp: ""
-fp_num: 0
+fp: 9
+fp_num: 9.0
+type_monstre: Humanoïde
+taille: M
+alignement: tout alignement
+ca: 18 (harnois)
+pv: 143 (22d8 + 44)
+vitesse: 9 m
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Champion
 
+*Humanoïde de taille M, tout alignement*
+
+**Classe d'armure :** 18 (harnois)  
+**Points de vie :** 143 (22d8 + 44)  
+**Vitesse :** 9 m  
 
 ---
 
@@ -16,6 +28,18 @@ tags: [monstre]
 | 20 (+5) | 15 (+2) | 14 (+2) | 10 (+0) | 14 (+2) | 12 (+1) |
 
 ---
+
+**Jets de sauvegarde :** For +9, Con +6  
+**Compétences :** Athlétisme +9, Intimidation +5, Perception +6  
+**Sens :** Perception passive 16  
+**Langues :** une langue au choix (généralement le commun)  
+**Puissance :** 9&emsp;**Bonus de maîtrise :** +4  
+
+---
+
+## Capacités spéciales
+
+***Inflexible (2/jour).*** Le champion relance un jet de sauvegarde raté.
 
 ## Actions
 
@@ -29,7 +53,9 @@ tags: [monstre]
 
 ***Second souffle (Recharge après un repos court ou long).*** Le champion récupère 20 points de vie.
 
-Monsters of the Multiverse
+---
+
+*Monsters of the Multiverse*
 
 ---
 

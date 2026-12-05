@@ -1,19 +1,38 @@
 ---
 type: monstre
 nom: Chimère
-fp: ""
-fp_num: 0
+fp: 6
+fp_num: 6.0
+type_monstre: Monstruosité
+taille: G
+alignement: chaotique mauvais
+ca: 14 (armure naturelle)
+pv: 114 (12d10 + 48)
+vitesse: 9 m, vol 18 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Chimère
 
+*Monstruosité de taille G, chaotique mauvais*
+
+**Classe d'armure :** 14 (armure naturelle)  
+**Points de vie :** 114 (12d10 + 48)  
+**Vitesse :** 9 m, vol 18 m  
 
 ---
 
 | FOR | DEX | CON | INT | SAG | CHA |
 |-----|-----|-----|-----|-----|-----|
 | 19 (+4) | 11 (+0) | 19 (+4) | 3 (-4) | 14 (+2) | 10 (+0) |
+
+---
+
+**Compétences :** Perception +8  
+**Sens :** vision dans le noir 18 m, Perception passive 18  
+**Langues :** comprend le draconique mais ne peut pas parler  
+**Puissance :** 6  
 
 ---
 
@@ -29,9 +48,9 @@ tags: [monstre]
 
 ***Souffle de feu (Recharge 5-6).*** La chimère exhale des flammes dans un cône de 4,50 mètres. Toutes les créatures dans la zone doivent effectuer un jet de sauvegarde de Dextérité DD 15, subissant 31 (7d8) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
 
-Une chimère est la vile combinaison d'une chèvre, d'un lion et d'un dragon, et elle arbore les têtes de chacune de ces trois créatures. Elle affectionne d'arriver en volant pour engloutir sa proie dans les flammes grâce à son souffle avant d'atterrir et de se jeter au combat.
+---
 
-Monster Manual (SRD)
+*Monster Manual (SRD)*
 
 ---
 

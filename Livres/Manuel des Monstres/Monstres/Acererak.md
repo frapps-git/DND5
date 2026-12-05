@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Acérérak
-fp: ""
-fp_num: 0
+fp: 23
+fp_num: 23.0
+type_monstre: Mort-vivant
+taille: M
+alignement: neutre mauvais
+ca: 21 (armure naturelle)
+pv: 285 (30d8+150)
+vitesse: 9 m
+source: Adventures (Tomb of Annihilation)
 tags: [monstre]
 ---
 
 # Acérérak
 
+*Mort-vivant de taille M, neutre mauvais*
+
+**Classe d'armure :** 21 (armure naturelle)  
+**Points de vie :** 285 (30d8+150)  
+**Vitesse :** 9 m  
 
 ---
 
@@ -16,6 +28,49 @@ tags: [monstre]
 | 13 (+1) | 16 (+3) | 20 (+5) | 27 (+8) | 21 (+5) | 20 (+5) |
 
 ---
+
+**Jets de sauvegarde :** Con +12, Int +15, Sag +12  
+**Compétences :** Arcanes +22, Histoire +22, Intuition +12, Perception +12, Religion +15  
+**Résistances aux dégâts :** foudre, froid  
+**Immunités aux dégâts :** poison, nécrotique ; contondant, perforant et tranchant d'attaques non magiques  
+**Immunités aux états :** assourdi, aveuglé, charmé, effrayé, empoisonné, épuisement, étourdi, paralysé, pétrifié  
+**Sens :** vision véritable 36 m, Perception passive 22  
+**Langues :** abyssal, commun, commun des profondeurs, draconique, elfique, géant, infernal, nain, primordial  
+**Puissance :** 23  
+
+---
+
+## Capacités spéciales
+
+***Équipement spécial.*** Acérérak possède le bâton de l'Oublié . Il porte un talisman de la sphère et a une sphère d'annihilation sous son contrôle.
+
+***Résistance légendaire (3/jour).*** Si Acérérak rate un jet de sauvegarde, il peut choisir de le réussir à la place.
+
+***Reconstitution.*** Le corps d'Acérérak est réduit en poussières si ses points de vie tombent à 0, mais son équipement reste intact. Après 1d10 jours Acérérak récupère un nouveau corps, tous ses points de vie et revient à la vie. Le nouveau corps apparaît à 1,50 mètre ou moins du phylactère d'Acérérak, la localisation de celui-ci étant secrète.
+
+***Incantation.*** Acérérak est un lanceur de sort de niveau 20. Sa caractéristique d'incantation est l'Intelligence (jet de sauvegarde contre ses sorts DD 23, +15 au toucher pour les attaques avec un sort). Les sorts de magicien suivants sont toujours préparés :
+
+Niveau 0 (à volonté) : main de mage, rayon de givre, poigne électrique
+
+Niveau 1 (à volonté) : rayon empoisonné, bouclier
+
+Niveau 2 (à volonté) : verrou magique, déblocage
+
+Niveau 3 (à volonté) : animation des morts, contresort
+
+Niveau 4 (3 emplacements) : flétrissement, tempête de givre, assassin imaginaire
+
+Niveau 5 (3 emplacements) : brume mortelle, immobilisation de monstre, mur de force
+
+Niveau 6 (3 emplacements) : chaîne d'éclairs, cercle de mort, désintégration
+
+Niveau 7 (3 emplacements) : doigt de mort, changement de plan, téléportation
+
+Niveau 8 (3 emplacements) : labyrinthe, esprit impénétrable
+
+Niveau 9 (2 emplacements) : mot de pouvoir mortel, arrête du temps
+
+***Résistance contre le renvoi.*** Acérérak possède un avantage aux jets de sauvegarde contre tous les effets de renvoi des morts-vivants.
 
 ## Actions
 
@@ -39,9 +94,9 @@ Acérérak peut effectuer 3 actions légendaires, en choisissant parmi les optio
 
 ***Trouble vital (coûte 3 actions).*** Chaque créature dans un rayon de 6 mètres d'Acérérak doit effectuer un jet de sauvegarde de Constitution DD 20. En cas d'échec, la cible subit 42 (12d6) dégâts nécrotiques ou la moitié en cas de réussite.
 
-Acérérak est une archiliche connue pour prendre un malin plaisir à dévorer les âmes d'aventuriers qu'elle attire dans des donjons remplis de pièges et qui meurent dans d'horribles souffrances.
+---
 
-Adventures (Tomb of Annihilation)
+*Adventures (Tomb of Annihilation)*
 
 ---
 

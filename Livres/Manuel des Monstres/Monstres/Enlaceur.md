@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Enlaceur
-fp: ""
-fp_num: 0
+fp: 5
+fp_num: 5.0
+type_monstre: Monstruosité
+taille: G
+alignement: neutre mauvais
+ca: 20 (armure naturelle)
+pv: 93 (11d10 + 33)
+vitesse: 3 m, escalade 3 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Enlaceur
 
+*Monstruosité de taille G, neutre mauvais*
+
+**Classe d'armure :** 20 (armure naturelle)  
+**Points de vie :** 93 (11d10 + 33)  
+**Vitesse :** 3 m, escalade 3 m  
 
 ---
 
@@ -16,6 +28,21 @@ tags: [monstre]
 | 18 (+4) | 8 (-1) | 17 (+3) | 7 (-2) | 16 (+3) | 6 (-2) |
 
 ---
+
+**Compétences :** Discrétion +5, Perception +6  
+**Sens :** vision dans le noir 18 m, Perception passive 16  
+**Langues :** —  
+**Puissance :** 5  
+
+---
+
+## Capacités spéciales
+
+***Apparence trompeuse.*** Tant que l'enlaceur reste immobile, il ne peut être distingué d'une formation naturelle de caverne, comme une stalagmite.
+
+***Filaments agrippants.*** L'enlaceur peut avoir jusqu'à 6 filaments à la fois. Chaque filament peut être attaqué (CA 20 ; 10 points de vie ; immunité au poison et aux dégâts psychiques). Détruire un filament n'inflige aucun dégât à l'enlaceur, qui peut faire sortir un filament de remplacement à son prochain tour. Un filament peut également être rompu si une créature utilise son action pour effectuer un jet de Force DD 15 contre elle.
+
+***Pattes d'araignée.*** L'enlaceur peut escalader des surfaces difficiles et être au plafond la tête en bas sans avoir besoin d'effectuer un jet de caractéristique.
 
 ## Actions
 
@@ -27,7 +54,9 @@ tags: [monstre]
 
 ***Embobiner.*** L'enlaceur tire à lui sur 7,50 mètres chaque créature qu'il a agrippée.
 
-Monster Manual (SRD)
+---
+
+*Monster Manual (SRD)*
 
 ---
 

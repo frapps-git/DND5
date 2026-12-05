@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Bretteur
-fp: ""
-fp_num: 0
+fp: 3
+fp_num: 3.0
+type_monstre: Humanoïde
+taille: M
+alignement: tout alignement
+ca: 17 (armure de cuir, défense élégante)
+pv: 66 (12d8 + 12)
+vitesse: 9 m
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Bretteur
 
+*Humanoïde de taille M, tout alignement*
+
+**Classe d'armure :** 17 (armure de cuir, défense élégante)  
+**Points de vie :** 66 (12d8 + 12)  
+**Vitesse :** 9 m  
 
 ---
 
@@ -16,6 +28,17 @@ tags: [monstre]
 | 12 (+1) | 18 (+4) | 12 (+1) | 14 (+2) | 11 (+0) | 15 (+2) |
 
 ---
+
+**Compétences :** Acrobaties +8, Athlétisme +5, Persuasion +6  
+**Sens :** Perception passive 10  
+**Langues :** une langue au choix (généralement le commun)  
+**Puissance :** 3&emsp;**Bonus de maîtrise :** +2  
+
+---
+
+## Capacités spéciales
+
+***Défense élégante.*** Si le bretteur porte au plus une armure légère et aucun bouclier, sa CA inclut son modificateur Charisme.
 
 ## Actions
 
@@ -29,11 +52,9 @@ tags: [monstre]
 
 ***Pied léger.*** Le bretteur effectue l'action Foncer ou Se désangager.
 
-Les bretteurs sont de charmants bons à rien qui vivent selon leurs propres codes de l'honneur. Ils recherchent la notoriété, aiment les rendez-vous romantiques, et vivent comme pirates ou corsaires, restant rarement au même endroit très longtemps.
+---
 
-Monsters of the Multiverse
-
-Swashbuckler
+*Monsters of the Multiverse*
 
 ---
 

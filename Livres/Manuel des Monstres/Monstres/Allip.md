@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Allip
-fp: ""
-fp_num: 0
+fp: 5
+fp_num: 5.0
+type_monstre: Mort-vivant
+taille: M
+alignement: typiquement neutre mauvais
+ca: 13
+pv: 40 (9d18)
+vitesse: 0 m, vol 12 m (stationnaire)
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Allip
 
+*Mort-vivant de taille M, typiquement neutre mauvais*
+
+**Classe d'armure :** 13  
+**Points de vie :** 40 (9d18)  
+**Vitesse :** 0 m, vol 12 m (stationnaire)  
 
 ---
 
@@ -17,11 +29,34 @@ tags: [monstre]
 
 ---
 
+**Jets de sauvegarde :** Int +6, Sag +5  
+**Compétences :** Perception +5, Discrétion +6  
+**Résistances aux dégâts :** acide, feu, foudre, tonnerre ; contondant, perforant et tranchant d'attaques non magiques  
+**Immunités aux dégâts :** froid, nécrotique, poison  
+**Immunités aux états :** charmé, épuisement, effrayé, agrippé, paralysé, pétrifié, empoisonné, à terre, entravé  
+**Sens :** vision dans le noir 18 m, Perception passive 15  
+**Langues :** les langues qu'elle connaissait de son vivant  
+**Puissance :** 5  
+
+---
+
+## Capacités spéciales
+
+Déplacement intangible.
+
+Nature insolite.
+
 ## Actions
 
-L'allip est le résidu spectral d'un individu poussé à la démence et au suicide. Elle ne désire qu'une seule chose : la vengeance. Pour l'obtenir, elle poursuit sans relâche ceux qui ont causé sa perte.
+Contact perturbant.
 
-Monsters of the Multiverse
+Babil mugissant (Recharge 6).
+
+Murmures de compulsion.
+
+---
+
+*Monsters of the Multiverse*
 
 ---
 

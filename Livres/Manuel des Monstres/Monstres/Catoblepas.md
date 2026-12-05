@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Catoblépas
-fp: ""
-fp_num: 0
+fp: 5
+fp_num: 5.0
+type_monstre: Monstruosité
+taille: G
+alignement: sans alignement
+ca: 14 (armure naturelle)
+pv: 84 (8d10 + 40)
+vitesse: 9 m
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Catoblépas
 
+*Monstruosité de taille G, sans alignement*
+
+**Classe d'armure :** 14 (armure naturelle)  
+**Points de vie :** 84 (8d10 + 40)  
+**Vitesse :** 9 m  
 
 ---
 
@@ -17,9 +29,26 @@ tags: [monstre]
 
 ---
 
+**Compétences :** Perception +5  
+**Sens :** vision dans le noir 18 m, Perception passive 15  
+**Langues :** —  
+**Puissance :** 5&emsp;**Bonus de maîtrise :** +3  
+
+---
+
+## Capacités spéciales
+
+Puanteur.
+
 ## Actions
 
-Monsters of the Multiverse
+Queue.
+
+Rayon de la mort (Recharge 5-6).
+
+---
+
+*Monsters of the Multiverse*
 
 ---
 

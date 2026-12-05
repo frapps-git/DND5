@@ -1,21 +1,80 @@
 ---
 type: monstre
 nom: Dragon de cuivre, ancien
-fp: ""
-fp_num: 0
+fp: 21
+fp_num: 21.0
+type_monstre: Dragon (métallique)
+taille: Gig
+alignement: chaotique bon
+ca: 21 (armure naturelle)
+pv: 350 (20d20 + 140)
+vitesse: 12 m, escalade 12 m, vol 24 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Dragon de cuivre, ancien
 
+*Dragon (métallique) de taille Gig, chaotique bon*
+
+**Classe d'armure :** 21 (armure naturelle)  
+**Points de vie :** 350 (20d20 + 140)  
+**Vitesse :** 12 m, escalade 12 m, vol 24 m  
 
 ---
 
 | FOR | DEX | CON | INT | SAG | CHA |
 |-----|-----|-----|-----|-----|-----|
-| 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) | 10 (+0) |
+| 27 (+8) | 12 (+1) | 25 (+7) | 20 (+5) | 17 (+3) | 19 (+4) |
 
 ---
+
+**Jets de sauvegarde :** Dex +8, Con +14, Sag +10, Cha +11  
+**Compétences :** Discrétion +8, Perception +17, Tromperie +11  
+**Immunités aux dégâts :** acide  
+**Sens :** vision aveugle 18 m, vision dans le noir 36 m, Perception passive 27  
+**Langues :** commun, draconique  
+**Puissance :** 21  
+
+---
+
+## Capacités spéciales
+
+***Résistance légendaire (3/jour).*** Si le dragon échoue à un jet de sauvegarde, il peut décider de transformer cet échec en réussite.
+
+## Actions
+
+***Attaques multiples.*** Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une de morsure et deux avec ses griffes.
+
+***Morsure.*** Attaque au corps à corps avec une arme : +15 au toucher, allonge 4,50 m, une cible. Touché : 19 (2d10 + 8) dégâts perforants.
+
+***Griffes.*** Attaque au corps à corps avec une arme : +15 au toucher, allonge 3 m, une cible. Touché : 15 (2d6 + 8) dégâts tranchants.
+
+***Queue.*** Attaque au corps à corps avec une arme : +15 au toucher, allonge 6 m, une cible. Touché : 17 (2d8 + 8) dégâts contondants.
+
+***Présence terrifiante.*** Chaque créature que le dragon choisit, se trouvant à 36 mètres ou moins de lui et consciente de sa présence, doit réussir un jet de sauvegarde de Sagesse DD 19 ou être effrayée pendant 1 minute. Une créature peut retenter son jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet qui l'affecte en cas de réussite. Si le jet de sauvegarde d'une créature est une réussite ou si l'effet prend fin pour elle, la créature est immunisée à la Présence terrifiante du dragon pour les prochaines 24 heures.
+
+***Souffles (Recharge 5-6).*** Le dragon utilise l'un des souffles de combat présentés ci-dessous.
+
+***Souffle d'acide.*** Le dragon crache un jet d'acide une ligne de 27 mètres de long et de 3 mètres de large. Chaque créature présente dans la zone doit effectuer un jet de sauvegarde de Dextérité DD 22, subissant 63 (14d8) dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+***Souffle de ralentissement.*** Le dragon exhale un gaz dans un cône de 27 mètres. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 22. En cas d'échec, la créature ne peut plus utiliser de réaction, sa vitesse est réduite de moitié, et elle ne peut plus faire qu'une seule attaque par tour. De plus, la créature ne peut utiliser qu'une action ou une action bonus, mais pas les deux, pendant son tour. Cet effet reste effectif pendant 1 minute. La créature peut retenter ce jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet qui l'affecte en cas de réussite à ce nouveau jet de sauvegarde.
+
+***Changement de forme.*** Le dragon se métamorphose magiquement en un humanoïde ou en une bête d'un FP inférieur ou égal au sien, ou bien retrouve sa forme véritable. Il retrouve également sa forme véritable lorsqu'il meurt. Tout l'équipement qu'il porte ou transporte est absorbé ou porté par sa nouvelle forme (au choix du dragon). Dans sa nouvelle forme, le dragon conserve son alignement, ses points de vie, ses dés de vie, sa capacité à parler, ses maîtrises, sa résistance légendaire, ses actions de repaire, ses valeurs de caractéristique d'Intelligence, de Sagesse et de Charisme, ainsi que cette action. Ses statistiques et ses capacités sont quant à elles remplacées par celles de sa nouvelle forme, à l'exception des compétences de classe ou des actions légendaires de cette forme.
+
+## Actions légendaires
+
+Le dragon peut effectuer 3 actions légendaires, en choisissant parmi les options suivantes. Une seule action légendaire peut être utilisée à la fois, et seulement à la fin du tour d'une autre créature. Le dragon récupère les actions légendaires dépensées au début de son tour.
+
+***Détection.*** Le dragon effectue un jet de Sagesse (Perception).
+
+***Attaque avec la queue.*** Le dragon effectue une attaque avec sa queue.
+
+***Attaque avec les ailes (coûte 2 actions).*** Le dragon bat des ailes. Chaque créature située à 4,50 mètres ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 23 ou subir 15 (2d6 + 8) dégâts contondants et être jetée à terre. Le dragon peut ensuite s'envoler de la moitié de sa vitesse de vol.
+
+---
+
+*Monster Manual (SRD)*
 
 ---
 

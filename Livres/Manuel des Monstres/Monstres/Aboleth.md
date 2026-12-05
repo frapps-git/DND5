@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Aboleth
-fp: ""
-fp_num: 0
+fp: 10
+fp_num: 10.0
+type_monstre: Aberration
+taille: G
+alignement: loyal mauvais
+ca: 17 (armure naturelle)
+pv: 135 (18d10 + 36)
+vitesse: 3 m, nage 12 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Aboleth
 
+*Aberration de taille G, loyal mauvais*
+
+**Classe d'armure :** 17 (armure naturelle)  
+**Points de vie :** 135 (18d10 + 36)  
+**Vitesse :** 3 m, nage 12 m  
 
 ---
 
@@ -16,6 +28,22 @@ tags: [monstre]
 | 21 (+5) | 9 (-1) | 15 (+2) | 18 (+4) | 15 (+2) | 18 (+4) |
 
 ---
+
+**Jets de sauvegarde :** Con +6, Int +8, Sag +6  
+**Compétences :** Histoire +12, Perception +10  
+**Sens :** vision dans le noir 36 m, Perception passive 20  
+**Langues :** profond, télépathie 36 m  
+**Puissance :** 10  
+
+---
+
+## Capacités spéciales
+
+***Amphibien.*** L'aboleth peut respirer aussi bien dans l'air que sous l'eau.
+
+***Nuage de mucus.*** Lorsqu'il est sous l'eau, l'aboleth est entouré d'un mucus altérant. Une créature qui touche l'aboleth ou qui le frappe lors d'une attaque au corps à corps en se trouvant à 1,50 mètre ou moins de lui, doit effectuer un jet de sauvegarde de Constitution DD 14. Si elle l'échoue, la créature tombe malade pour les 1d4 prochaines heures. Une créature malade ne peut respirer que sous l'eau.
+
+***Pénétration télépathique.*** Si une créature communique par télépathie avec l'aboleth, l'aboleth découvre les plus grands désirs de la créature, à condition qu'il puisse voir la créature.
 
 ## Actions
 
@@ -37,7 +65,9 @@ L'aboleth peut effectuer 3 actions légendaires, en choisissant parmi les option
 
 ***Absorption psychique (coûte 2 actions).*** Une créature charmée par l'aboleth subit 10 (3d6) dégâts psychiques, et l'aboleth récupère un montant de point de vie égal aux dégâts que cette créature a subis.
 
-Monster Manual (SRD)
+---
+
+*Monster Manual (SRD)*
 
 ---
 

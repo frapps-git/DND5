@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Dévoreur
-fp: ""
-fp_num: 0
+fp: 13
+fp_num: 13.0
+type_monstre: Mort-vivant
+taille: G
+alignement: typiquement chaotique mauvais
+ca: 16 (armure naturelle)
+pv: 189 (18d10 + 90)
+vitesse: 9 m
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Dévoreur
 
+*Mort-vivant de taille G, typiquement chaotique mauvais*
+
+**Classe d'armure :** 16 (armure naturelle)  
+**Points de vie :** 189 (18d10 + 90)  
+**Vitesse :** 9 m  
 
 ---
 
@@ -17,9 +29,32 @@ tags: [monstre]
 
 ---
 
+**Résistances aux dégâts :** froid, feu, foudre  
+**Immunités aux dégâts :** poison  
+**Immunités aux états :** empoisonné  
+**Sens :** vision dans le noir 36 m, Perception passive 10  
+**Langues :** abyssal, télépathie 36 m  
+**Puissance :** 13&emsp;**Bonus de maîtrise :** +5  
+
+---
+
+## Capacités spéciales
+
+Nature insolite.
+
 ## Actions
 
-Monsters of the Multiverse
+Attaques multiples.
+
+Griffes.
+
+Emprisonnement de l'âme.
+
+Déchirure des âmes (Recharge 6).
+
+---
+
+*Monsters of the Multiverse*
 
 ---
 

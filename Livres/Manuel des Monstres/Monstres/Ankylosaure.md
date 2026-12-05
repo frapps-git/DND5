@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Ankylosaure
-fp: ""
-fp_num: 0
+fp: 3
+fp_num: 3.0
+type_monstre: Bête
+taille: TG
+alignement: sans alignement
+ca: 15 (armure naturelle)
+pv: 68 (8d12 + 16)
+vitesse: 9 m
+source: Monster Manual (BR)
 tags: [monstre]
 ---
 
 # Ankylosaure
 
+*Bête de taille TG, sans alignement*
+
+**Classe d'armure :** 15 (armure naturelle)  
+**Points de vie :** 68 (8d12 + 16)  
+**Vitesse :** 9 m  
 
 ---
 
@@ -17,15 +29,19 @@ tags: [monstre]
 
 ---
 
+**Sens :** Perception passive 11  
+**Langues :** —  
+**Puissance :** 3  
+
+---
+
 ## Actions
 
 ***Queue.*** Attaque au corps à corps avec une arme : +7 au toucher, allonge 3 m, une cible. Touché : 18 (4d6 + 4) dégâts contondants. Si la cible est une créature, celle-ci doit réussir un jet de sauvegarde de Force DD 14 ou tomber à terre.
 
-Une épaisse carapace protège le corps de ce dinosaure herbivore qu'est l'ankylosaure, qui est capable de se défendre des autres prédateurs grâce à sa queue en forme de massue avec laquelle il peut délivrer des coups dévastateurs.
+---
 
-Monster Manual (BR)
-
-Ankylosaurus
+*Monster Manual (BR)*
 
 ---
 

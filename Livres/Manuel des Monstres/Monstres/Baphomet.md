@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Baphomet
-fp: ""
-fp_num: 0
+fp: 23
+fp_num: 23.0
+type_monstre: Fiélon (démon)
+taille: TG
+alignement: chaotique mauvais
+ca: 22 (armure naturelle)
+pv: 319 (22d12 + 176)
+vitesse: 12 m
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Baphomet
 
+*Fiélon (démon) de taille TG, chaotique mauvais*
+
+**Classe d'armure :** 22 (armure naturelle)  
+**Points de vie :** 319 (22d12 + 176)  
+**Vitesse :** 12 m  
 
 ---
 
@@ -17,11 +29,48 @@ tags: [monstre]
 
 ---
 
+**Jets de sauvegarde :** Dex +9, Con +15, Sag +14  
+**Compétences :** Intimidation +17, Perception +14  
+**Résistances aux dégâts :** froid, feu, foudre  
+**Immunités aux dégâts :** poison ; contondant, perforant et tranchant non magiques  
+**Immunités aux états :** charmé, épuisement, effrayé, empoisonné  
+**Sens :** vision véritable 36 m, Perception passive 24  
+**Langues :** toutes, télépathie 36 m  
+**Puissance :** 23&emsp;**Bonus de maîtrise :** +7  
+
+---
+
+## Capacités spéciales
+
+Mémoire de labyrinthe.
+
+Résistance légendaire (3/jour).
+
+Résistance à la magie.
+
+## Actions
+
+Attaques multiples.
+
+Morsure.
+
+Cornes.
+
+Coupe-cœur.
+
+Présence terrifiante.
+
+Incantation.
+
 ## Actions légendaires
 
-Le Roi Cornu, aussi appelé le Prince des bêtes, n'est que bestialité, aspirant à un monde où les créatures sensibles seraient réduites à la condition d'animaux sauvages ne poursuivant que l'assouvissement de leurs désirs les plus bas.
+Attaque de Coupe-cœur.
 
-Monsters of the Multiverse
+Charge (coûte 2 actions).
+
+---
+
+*Monsters of the Multiverse*
 
 ---
 

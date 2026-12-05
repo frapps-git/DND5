@@ -1,19 +1,39 @@
 ---
 type: monstre
 nom: Béhir
-fp: ""
-fp_num: 0
+fp: 11
+fp_num: 11.0
+type_monstre: Monstruosité
+taille: TG
+alignement: neutre mauvais
+ca: 17 (armure naturelle)
+pv: 168 (16d12 + 64)
+vitesse: 15 m, escalade 12 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Béhir
 
+*Monstruosité de taille TG, neutre mauvais*
+
+**Classe d'armure :** 17 (armure naturelle)  
+**Points de vie :** 168 (16d12 + 64)  
+**Vitesse :** 15 m, escalade 12 m  
 
 ---
 
 | FOR | DEX | CON | INT | SAG | CHA |
 |-----|-----|-----|-----|-----|-----|
 | 23 (+6) | 16 (+3) | 18 (+4) | 7 (-2) | 14 (+2) | 12 (+1) |
+
+---
+
+**Compétences :** Discrétion +7, Perception +6  
+**Immunités aux dégâts :** foudre  
+**Sens :** vision dans le noir 27 m, Perception passive 16  
+**Langues :** draconique  
+**Puissance :** 11  
 
 ---
 
@@ -29,7 +49,9 @@ tags: [monstre]
 
 ***Engloutissement.*** Le béhir effectue une attaque de morsure contre une créature de taille M ou inférieure qu'il agrippe. Si l'attaque réussit, la créature est avalée, et elle n'est plus agrippée. Une fois avalée, la créature est aveuglée et entravée, bénéficie d'un abri total contre les attaques et effets provenant de l'extérieur du béhir, et subit 21 (6d6) dégâts d'acide au début de chaque tour du béhir. Un béhir ne peut avoir en lui qu'une seule créature engloutie à la fois. Si le béhir subit 30 points de dégâts ou plus en un seul tour de la part de la créature avalée, il doit réussir un jet de sauvegarde de Constitution DD 14 à la fin du tour ou régurgiter la créature qu'il a avalée, qui se retrouve alors à terre, à 3 mètres ou moins du béhir. Si le béhir meurt, une créature avalée n'est plus entravée et peut s'échapper du cadavre en utilisant 4,50 mètres de mouvement pour se retrouver à l'extérieur et à terre.
 
-Monster Manual (SRD)
+---
+
+*Monster Manual (SRD)*
 
 ---
 

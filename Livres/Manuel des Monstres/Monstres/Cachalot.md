@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Cachalot
-fp: ""
-fp_num: 0
+fp: 8
+fp_num: 8.0
+type_monstre: Bête
+taille: Gig
+alignement: sans alignement
+ca: 13 (armure naturelle)
+pv: 189 (14d20 + 42)
+vitesse: 0 m, nage 18 m
+source: Adventures (Rime of the Frostmaiden)
 tags: [monstre]
 ---
 
 # Cachalot
 
+*Bête de taille Gig, sans alignement*
+
+**Classe d'armure :** 13 (armure naturelle)  
+**Points de vie :** 189 (14d20 + 42)  
+**Vitesse :** 0 m, nage 18 m  
 
 ---
 
@@ -17,6 +29,20 @@ tags: [monstre]
 
 ---
 
+**Sens :** vision aveugle 36 m, Perception passive 11  
+**Langues :** —  
+**Puissance :** 8  
+
+---
+
+## Capacités spéciales
+
+***Écholocalisation.*** Le cachalot ne peut pas utiliser sa vision aveugle s'il est assourdi.
+
+***Apnée.*** Le cachalot peut retenir son souffle durant 90 minutes.
+
+***Ouïe aiguisée.*** Le cachalot a un avantage aux jets de Sagesse (Perception) basés sur l'ouïe.
+
 ## Actions
 
 ***Attaques multiples.*** Le cachalot réalise deux attaques : une de morsure et une avec sa queue.
@@ -25,11 +51,9 @@ tags: [monstre]
 
 ***Queue.*** Attaque au corps à corps avec une arme : +11 au toucher, allonge 4,50 m, une cible. Touché : 18 (3d6 + 8) dégâts contondants, ou 37 (6d6 + 16) dégâts contondants si la cible est un objet.
 
-Le cachalot est un mammifère marin qui peut mesurer plus de 20 mètres de long.
+---
 
-Adventures (Rime of the Frostmaiden)
-
-Sperm Whale
+*Adventures (Rime of the Frostmaiden)*
 
 ---
 

@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Colimassue
-fp: ""
-fp_num: 0
+fp: 3
+fp_num: 3.0
+type_monstre: Élémentaire
+taille: G
+alignement: sans alignement
+ca: 16 (armure naturelle)
+pv: 52 (5d10 + 25)
+vitesse: 3 m
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Colimassue
 
+*Élémentaire de taille G, sans alignement*
+
+**Classe d'armure :** 16 (armure naturelle)  
+**Points de vie :** 52 (5d10 + 25)  
+**Vitesse :** 3 m  
 
 ---
 
@@ -17,11 +29,31 @@ tags: [monstre]
 
 ---
 
+**Immunités aux dégâts :** feu, poison  
+**Immunités aux états :** empoisonné  
+**Sens :** vision dans le noir 18 m, perception des vibrations 18 m, Perception passive 10  
+**Langues :** —  
+**Puissance :** 3&emsp;**Bonus de maîtrise :** +2  
+
+---
+
+## Capacités spéciales
+
+Coquille antimagie.
+
 ## Actions
 
-Monsters of the Multiverse
+Attaques multiples.
 
-Flail Snail
+Massue tentacule.
+
+Coquille scintillante (Recharge après un repos court ou long).
+
+Coquille protectrice.
+
+---
+
+*Monsters of the Multiverse*
 
 ---
 

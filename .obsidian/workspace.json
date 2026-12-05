@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sorts/Aide.md",
+                "file": "Livres/Manuel des Monstres/Manuel des Monstres.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Aide"
+              "title": "Manuel des Monstres"
             }
           }
         ]
@@ -174,7 +174,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Sorts/Aide.md"
+                "file": "Livres/Manuel des Monstres/Manuel des Monstres.md"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -185,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 302.5
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -198,44 +198,46 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "6fd8cd7f37a1f35c",
+  "active": "c51df2ca6b8e7be9",
   "lastOpenFiles": [
-    "Livres/Manuel des Monstres/Monstres/Epaulard.md",
-    "Livres/Manuel des Monstres/Monstres/Enlaceur.md",
-    "Livres/Manuel des Monstres/Monstres/Empyreen.md",
-    "Livres/Manuel des Monstres/Monstres/Elu-du-dragon.md",
-    "Livres/Manuel des Monstres/Monstres/Elephant.md",
-    "Livres/Manuel des Monstres/Monstres/Elementaire-du-feu-myrmidon.md",
-    "Livres/Manuel des Monstres/Monstres/Elementaire-du-feu.md",
-    "Livres/Manuel des Monstres/Monstres/Elementaire-de-la-terre-myrmidon.md",
-    "Livres/Manuel des Monstres/Monstres/Elementaire-de-la-terre.md",
-    "Livres/Manuel des Monstres/Monstres/Elementaire-de-leau-myrmidon.md",
-    "Livres/Manuel des Monstres/Monstres/Elementaire-de-leau.md",
-    "Livres/Manuel des Monstres/Monstres/Elementaire-de-lair-myrmidon.md",
-    "Livres/Manuel des Monstres/Monstres/Elementaire-de-lair.md",
-    "Livres/Manuel des Monstres/Monstres/Elan-geant.md",
-    "Livres/Manuel des Monstres/Monstres/Elan.md",
-    "Livres/Manuel des Monstres/Monstres/Eladrin-du-printemps.md",
-    "Livres/Manuel des Monstres/Monstres/Eladrin-de-lhiver.md",
-    "Livres/Manuel des Monstres/Monstres/Eladrin-de-lete.md",
-    "Livres/Manuel des Monstres/Monstres/Eladrin-de-lautomne.md",
-    "Livres/Manuel des Monstres/Monstres/Eidolon.md",
-    "Livres/Manuel des Monstres/Monstres/Efrit.md",
-    "Livres/Manuel des Monstres/Monstres/Eclat-draconique.md",
-    "Livres/Manuel des Monstres/Monstres/Eclaireur.md",
-    "Livres/Manuel des Monstres/Monstres/Echo-de-Demogorgon.md",
-    "Livres/Manuel des Monstres/Monstres/Dybbuk.md",
-    "Livres/Manuel des Monstres/Monstres/Duodrone.md",
-    "monsters.py",
-    "sorts.py",
-    "classes.py",
+    "Livres/Manuel du Joueur/Races.md",
+    "Livres/Manuel du Maître/Objets Magiques.md",
+    "Livres/Manuel du Maître/Objets Magiques/Yeux-grossissants.md",
+    "Livres/Manuel du Maître/Objets Magiques/Yeux-de-lynx.md",
+    "Livres/Manuel du Maître/Objets Magiques/Voleuse-des-neuf-vies.md",
+    "Livres/Manuel du Maître/Objets Magiques/Vetements-raccommodeurs.md",
+    "Livres/Manuel du Maître/Objets Magiques/Vengeresse-sacree.md",
+    "Livres/Manuel du Maître/Objets Magiques/Vague.md",
+    "Livres/Manuel du Maître/Objets Magiques/Tueuse-de-geants.md",
+    "Livres/Manuel du Maître/Objets Magiques/Tueuse-de-dragons.md",
+    "Livres/Manuel du Maître/Objets Magiques/Trone-des-cranes-de-dragons.md",
+    "Livres/Manuel du Maître/Objets Magiques/Trident-de-domination-aquatique.md",
+    "Livres/Manuel du Maître/Objets Magiques/Traite-de-perspicacite.md",
+    "Livres/Manuel du Maître/Objets Magiques/Traite-de-comprehension.md",
+    "Livres/Manuel du Maître/Objets Magiques/Traite-dautorite-et-dinfluence.md",
+    "Livres/Manuel du Maître/Objets Magiques/Tome-de-la-langue-nouee.md",
+    "Livres/Manuel du Maître/Objets Magiques/Tarokka-des-Ames-de-Luba.md",
+    "Livres/Manuel du Maître/Objets Magiques/Tapis-volant.md",
+    "Livres/Manuel du Maître/Objets Magiques/Talisman-du-mal-absolu.md",
+    "Livres/Manuel du Maître/Objets Magiques/Talisman-du-bien-ultime.md",
+    "Livres/Manuel du Maître/Objets Magiques/Talisman-de-la-sphere.md",
+    "Livres/Manuel du Maître/Objets Magiques/Submersible-de-Kwalish.md",
+    "Livres/Manuel du Maître/Objets Magiques/Sphere-dannihilation.md",
+    "Livres/Manuel du Maître/Objets Magiques/Solvant-universel.md",
+    "Livres/Manuel du Maître/Objets Magiques/Selle-du-cavalier.md",
+    "Livres/Manuel du Maître/Objets Magiques/Sceptre-tentacule.md",
+    "Livres/Manuel du Maître/Objets Magiques",
+    "Livres/Manuel du Maître",
+    "Objets magiques.py",
+    "classes copy.py",
     "Livres/Manuel du Joueur/Races",
-    "Livres/Manuel du Joueur/Classes",
-    "races/classes.py",
-    "races",
+    "sorts.py",
+    "monsters.py",
+    "classes.py",
     "Sorts",
     "Pasted image 20261205143347.png",
     "Pasted image 20261205142119.png",
+    "Livres/Manuel du Joueur/Classes",
     "Carnaval de Sorcelume/Images/Pasted image 20261203154108.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203192132.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203191757.png",
@@ -243,8 +245,6 @@
     "Carnaval de Sorcelume/Images/Pasted image 20261203161054.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203160211.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203155603.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203154152.png",
-    "Carnaval de Sorcelume/Créatures",
-    "Carnaval de Sorcelume/Chapitre 4 - Par-delà/Lieux/Cornemere"
+    "Carnaval de Sorcelume/Images/Pasted image 20261203154152.png"
   ]
 }

@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Duergar
-fp: ""
-fp_num: 0
+fp: 1
+fp_num: 1.0
+type_monstre: Humanoïde (nain)
+taille: M
+alignement: loyal mauvais
+ca: "16 (armure d'écailles, bouclier)"
+pv: 26 (4d8 + 8)
+vitesse: 7,50 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Duergar
 
+*Humanoïde (nain) de taille M, loyal mauvais*
+
+**Classe d'armure :** 16 (armure d'écailles, bouclier)  
+**Points de vie :** 26 (4d8 + 8)  
+**Vitesse :** 7,50 m  
 
 ---
 
@@ -16,6 +28,19 @@ tags: [monstre]
 | 14 (+2) | 11 (+0) | 14 (+2) | 11 (+0) | 10 (+0) | 9 (-1) |
 
 ---
+
+**Résistances aux dégâts :** poison  
+**Sens :** vision dans le noir 36 m, Perception passive 10  
+**Langues :** nain, commun des profondeurs  
+**Puissance :** 1  
+
+---
+
+## Capacités spéciales
+
+***Résistance duergare.*** Le duergar a un avantage aux jets de sauvegarde contre le poison, les sorts et les illusions, ainsi qu'aux jets de sauvegarde pour ne pas être charmé ou paralysé.
+
+***Sensibilité au soleil.*** S'il est exposé à la lumière du soleil, le duergar a un désavantage aux jets d'attaque et aux jets de Sagesse (Perception) basés sur la vue.
 
 ## Actions
 
@@ -27,9 +52,9 @@ tags: [monstre]
 
 ***Invisibilité (Recharge après un repos court ou long).*** Le duergar devient invisible par magie jusqu'à ce qu'il attaque, lance un sort, utilise son action Agrandissement, ou que sa concentration soit brisée, pendant 1 heure maximum (comme s'il se concentrait sur un sort). Tout l'équipement que le duergar porte ou transporte est également invisible.
 
-Les tyranniques duergars, également connus sous le nom de nains gris, vivent dans des villes fantastiques au fond de l'Outreterre. Utilisant d'anciennes connaissances naines et une myriade d'esclaves, ils travaillent sans relâche pour étendre leurs royaumes souterrains.
+---
 
-Monster Manual (SRD)
+*Monster Manual (SRD)*
 
 ---
 

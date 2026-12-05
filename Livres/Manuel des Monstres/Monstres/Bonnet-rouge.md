@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Bonnet-rouge
-fp: ""
-fp_num: 0
+fp: 3
+fp_num: 3.0
+type_monstre: Fée
+taille: P
+alignement: typiquement chaotique mauvais
+ca: 14 (armure naturelle)
+pv: 45 (6d6 + 24)
+vitesse: 7,50 m
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Bonnet-rouge
 
+*Fée de taille P, typiquement chaotique mauvais*
+
+**Classe d'armure :** 14 (armure naturelle)  
+**Points de vie :** 45 (6d6 + 24)  
+**Vitesse :** 7,50 m  
 
 ---
 
@@ -17,11 +29,30 @@ tags: [monstre]
 
 ---
 
+**Compétences :** Athlétisme +6, Perception +3  
+**Sens :** vision dans le noir 18 m, Perception passive 13  
+**Langues :** commun, sylvestre  
+**Puissance :** 3&emsp;**Bonus de maîtrise :** +2  
+
+---
+
+## Capacités spéciales
+
+Bottes en fer.
+
+Force hors normes.
+
 ## Actions
 
-Un bonnet-rouge est une créature féerique née de la soif de sang. Les bonnets-rouges, bien que petits, ont une force redoutable, qu'ils utilisent pour chasser et tuer sans hésitation ni regret. Les bonnets-rouges manquent de subtilité. Ils vivent pour la confrontation directe et le chaos du combat mortel.
+Attaques multiples.
 
-Monsters of the Multiverse
+Serpe mauvaise.
+
+Poursuite de fer.
+
+---
+
+*Monsters of the Multiverse*
 
 ---
 

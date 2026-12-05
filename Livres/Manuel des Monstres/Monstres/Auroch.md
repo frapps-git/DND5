@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Auroch
-fp: ""
-fp_num: 0
+fp: 2
+fp_num: 2.0
+type_monstre: Bête (bétail)
+taille: G
+alignement: sans alignement
+ca: 11 (armure naturelle)
+pv: 38 (4d10 + 16)
+vitesse: 15 m
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Auroch
 
+*Bête (bétail) de taille G, sans alignement*
+
+**Classe d'armure :** 11 (armure naturelle)  
+**Points de vie :** 38 (4d10 + 16)  
+**Vitesse :** 15 m  
 
 ---
 
@@ -17,9 +29,19 @@ tags: [monstre]
 
 ---
 
+**Sens :** Perception passive 11  
+**Langues :** —  
+**Puissance :** 2&emsp;**Bonus de maîtrise :** +2  
+
+---
+
 ## Actions
 
-Monsters of the Multiverse
+Corne.
+
+---
+
+*Monsters of the Multiverse*
 
 ---
 

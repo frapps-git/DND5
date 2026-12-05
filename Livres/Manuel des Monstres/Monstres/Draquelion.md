@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Draquelion
-fp: ""
-fp_num: 0
+fp: 7
+fp_num: 7.0
+type_monstre: Monstruosité
+taille: G
+alignement: typiquement neutre
+ca: 16 (armure naturelle)
+pv: 119 (14d10 + 42)
+vitesse: 12 m, vol 18 m
+source: "Fizban's Treasury of Dragons"
 tags: [monstre]
 ---
 
 # Draquelion
 
+*Monstruosité de taille G, typiquement neutre*
+
+**Classe d'armure :** 16 (armure naturelle)  
+**Points de vie :** 119 (14d10 + 42)  
+**Vitesse :** 12 m, vol 18 m  
 
 ---
 
@@ -17,9 +29,26 @@ tags: [monstre]
 
 ---
 
+**Compétences :** Perception +7  
+**Sens :** vision dans le noir 18 m, Perception passive 17  
+**Langues :** draconique  
+**Puissance :** 7&emsp;**Bonus de maîtrise :** +3  
+
+---
+
 ## Actions
 
-Fizban's Treasury of Dragons
+Attaques multiples.
+
+Morsure.
+
+Griffes.
+
+Rugissement à glacer le sang (Recharge 4-6).
+
+---
+
+*Fizban's Treasury of Dragons*
 
 ---
 

@@ -10,6 +10,7 @@ import os
 import time
 import unicodedata
 from bs4 import BeautifulSoup
+
 BASE_URL    = "https://www.aidedd.org"
 LIST_URL    = "https://www.aidedd.org/regles/liste-monstres/"
 MONSTER_URL = "https://www.aidedd.org/dnd/monstres.php?vf="
@@ -69,7 +70,13 @@ def get_all_monster_links():
             name = clean(a.get_text())
             if not name:
                 continue
-            full_url = MONSTER_URL + name.lower()
+            if href.startswith("http"):
+                full_url = href
+            elif href.startswith("/"):
+                full_url = BASE_URL + href
+            else:
+                # href relatif comme "../dnd/monstres.php?vf=slug"
+                full_url = "https://www.aidedd.org/dnd/monstres.php?vf=" + slug
             if slug not in seen:
                 seen.add(slug)
                 monsters.append({"name": name, "slug": slug, "url": full_url})
@@ -81,104 +88,181 @@ def get_all_monster_links():
 #  PARSER UN MONSTRE
 # ─────────────────────────────────────────────
 
+def _segments_from_sansserif(sansserif):
+    """
+    Extrait les blocs de texte du div.sansSerif.
+    Structure réelle aidedd.org :
+      - noeuds texte bruts + <br> → capacités/actions (PAS des <p>)
+      - div.rub  → séparateur de section ("Actions", "Réactions"...)
+      - div.red / div.type → déjà traités, on skip
+      - <p> → utilisé sur certaines fiches plus détaillées
+    """
+    sections = {}
+    current_section = None   # None = capacités spéciales
+    cap_speciales = []
+    buf = []
+
+    def flush_buf():
+        txt = clean(" ".join(buf))
+        buf.clear()
+        if not txt or len(txt) < 3:
+            return
+        if current_section is None:
+            cap_speciales.append(txt)
+        else:
+            sections.setdefault(current_section, []).append(txt)
+
+    for node in sansserif.children:
+        # Nœud texte brut
+        if node.name is None:
+            t = (node.string or "").strip()
+            if t:
+                buf.append(t)
+            continue
+
+        # <br> → fin de ligne
+        if node.name == "br":
+            flush_buf()
+            continue
+
+        # div.rub → nouvelle section
+        if node.name == "div" and "rub" in node.get("class", []):
+            flush_buf()
+            current_section = clean(node.get_text()).lower()
+            sections.setdefault(current_section, [])
+            continue
+
+        # div.red / div.type / div (svg, déco) → skip
+        if node.name == "div":
+            continue
+
+        # <p> avec balises <strong><em> (fiches détaillées)
+        if node.name == "p":
+            flush_buf()
+            txt = clean(node.get_text(" "))
+            if txt and len(txt) >= 3:
+                strong = node.find("strong")
+                em_in_strong = strong.find("em") if strong else None
+                if strong and em_in_strong:
+                    nom = clean(strong.get_text()).rstrip(".")
+                    reste = clean(node.get_text(" ")[len(strong.get_text()):]).lstrip(".").strip()
+                    formatted = f"***{nom}.*** {reste}"
+                elif strong:
+                    nom = clean(strong.get_text()).rstrip(".")
+                    reste = clean(node.get_text(" ")[len(strong.get_text()):]).lstrip(".").strip()
+                    formatted = f"**{nom}.** {reste}"
+                else:
+                    formatted = txt
+                if current_section is None:
+                    cap_speciales.append(formatted)
+                else:
+                    sections.setdefault(current_section, []).append(formatted)
+            continue
+
+        # Tout autre tag inline (<strong>, <em>...) → concatène
+        t = clean(node.get_text(" "))
+        if t:
+            buf.append(t)
+
+    flush_buf()
+    return cap_speciales, sections
+
+
 def parse_monstre(url, name, slug):
     soup = fetch(url)
-
-    for tag in soup.select("nav, footer, .breadcrumb, ol, script, style, header"):
-        tag.decompose()
 
     # Titre
     h1 = soup.find("h1")
     titre = clean(h1.get_text()) if h1 else name
 
-    main = (soup.find("div", class_=re.compile(r"(bloc|stat|monster|content|main)", re.I))
-            or soup.find("main") or soup.find("article") or soup.body)
+    # ── Type/taille/alignement : div.type ──
+    type_div = soup.find("div", class_="type")
+    type_line = clean(type_div.get_text()) if type_div else ""
+    taille = alignement = type_ = ""
+    m = re.match(r"(.+?)\s+de taille\s+(\w+),?\s*(.*)", type_line, re.I)
+    if m:
+        type_      = clean(m.group(1))
+        taille     = clean(m.group(2))
+        alignement = clean(m.group(3))
+    else:
+        type_ = type_line
 
-    # Récupérer tout le texte structuré
-    all_text = []
-    for tag in main.find_all(["p", "div", "li", "h2", "h3", "table", "tr"]):
-        if tag.find_parent(["li", "p"]):
-            continue
-        txt = clean(tag.get_text(" "))
-        if txt:
-            all_text.append((tag.name, txt, tag))
+    # ── Bloc rouge : div.red ──
+    red = soup.find("div", class_="red")
 
-    # Champs principaux (chercher dans tout le texte)
-    full_text = " ".join(t for _, t, _ in all_text)
+    # On extrait le texte du div.red en excluant les div.carac (gérés séparément)
+    # pour éviter que les stats polluent les regex
+    red_copy = BeautifulSoup(str(red), "html.parser").find("div") if red else None
+    if red_copy:
+        for d in red_copy.find_all("div", class_="carac"):
+            d.decompose()
+    red_text = clean(red_copy.get_text(" ")) if red_copy else ""
 
-    def extract(pattern, text=full_text):
-        m = re.search(pattern, text, re.I)
-        return clean(m.group(1)) if m else ""
+    def extr(pattern, text=red_text):
+        mm = re.search(pattern, text, re.I | re.DOTALL)
+        return clean(mm.group(1)) if mm else ""
 
-    fp        = extract(r"FP\s*[:\-]?\s*([0-9/]+)")
-    type_     = extract(r"Type\s*[:\-]\s*([^\n\|]+?)(?:\s*[\|\n]|$)")
-    taille    = extract(r"Taille\s*[:\-]\s*([^\n\|]+?)(?:\s*[\|\n]|$)")
-    alignement= extract(r"Alignement\s*[:\-]\s*([^\n\|]+?)(?:\s*[\|\n]|$)")
-    ca        = extract(r"CA\s*[:\-]\s*([^\n\|]+?)(?:\s*[\|\n]|$)")
-    pv        = extract(r"PV\s*[:\-]\s*([^\n\|]+?)(?:\s*[\|\n]|$)")
-    vitesse   = extract(r"Vitesse\s*[:\-]\s*([^\n\|]+?)(?:\s*[\|\n]|$)")
-    langues   = extract(r"Langues?\s*[:\-]\s*([^\n]+?)(?:\s*[\|\n]|$)")
-    sens      = extract(r"Sens\s*[:\-]\s*([^\n]+?)(?:\s*[\|\n]|$)")
-    saves     = extract(r"Jets de sauvegarde\s*[:\-]\s*([^\n]+?)(?:\s*[\|\n]|$)")
-    compet    = extract(r"Compétences\s*[:\-]\s*([^\n]+?)(?:\s*[\|\n]|$)")
-    resist    = extract(r"Résistances\s*[:\-]\s*([^\n]+?)(?:\s*[\|\n]|$)")
-    immunit   = extract(r"Immunités\s*[:\-]\s*([^\n]+?)(?:\s*[\|\n]|$)")
+    ca        = extr(r"Classe d.armure\s+(.+?)(?=\s+Points de vie)")
+    pv        = extr(r"Points de vie\s+(.+?)(?=\s+Vitesse)")
+    vitesse   = extr(r"Vitesse\s+(.+?)(?=\s+Jets de sauvegarde|\s+Compétences|\s+Résistances|\s+Immunités|\s+Vulnérabilités|\s+Sens|\s+Langues|\s+Puissance|\Z)")
+    saves     = extr(r"Jets de sauvegarde\s+(.+?)(?=\s+Compétences|\s+Résistances|\s+Immunités|\s+Sens|\Z)")
+    compet    = extr(r"Compétences\s+(.+?)(?=\s+Résistances|\s+Immunités|\s+Vulnérabilités|\s+Sens|\s+Langues|\s+Puissance|\Z)")
+    vulner    = extr(r"Vulnérabilités aux dégâts\s+(.+?)(?=\s+Résistances|\s+Immunités|\s+Sens|\Z)")
+    resist    = extr(r"Résistances aux dégâts\s+(.+?)(?=\s+Immunités|\s+Sens|\s+Langues|\s+Puissance|\Z)")
+    immunit_d = extr(r"Immunités aux dégâts\s+(.+?)(?=\s+Immunités aux états|\s+Sens|\s+Langues|\s+Puissance|\Z)")
+    immunit_e = extr(r"Immunités aux états\s+(.+?)(?=\s+Sens|\s+Langues|\s+Puissance|\Z)")
+    sens      = extr(r"Sens\s+(.+?)(?=\s+Langues|\s+Puissance|\Z)")
+    langues   = extr(r"Langues\s+(.+?)(?=\s+Puissance|\Z)")
+    fp_raw    = extr(r"Puissance\s+([0-9/]+)")
+    bonus_m   = extr(r"Bonus de maîtrise\s+\+?(\d+)")
 
-    # Caractéristiques FOR/DEX/CON/INT/SAG/CHA
+    # ── Caractéristiques : div.carac ──
+    stat_order = ["FOR", "DEX", "CON", "INT", "SAG", "CHA"]
     stats = {}
-    for stat in ["FOR", "DEX", "CON", "INT", "SAG", "CHA"]:
-        m = re.search(rf"{stat}\s*[:\|]?\s*(\d+)", full_text)
-        stats[stat] = m.group(1) if m else "10"
-
-    # Sections : Capacités spéciales, Actions, Réactions, Actions légendaires
-    sections = {}
-    current = None
-    current_items = []
-
-    section_keys = ["capacités spéciales", "actions", "réactions",
-                    "actions légendaires", "actions bonus", "repaire"]
-
-    for tag_name, txt, tag in all_text:
-        tl = txt.lower().strip(":")
-        if tl in section_keys:
-            if current:
-                sections[current] = current_items[:]
-            current = tl
-            current_items = []
-        elif current:
-            if tag_name == "li" or (tag_name in ["p", "div"] and len(txt) > 10):
-                # Chercher nom en gras
-                bold = tag.find(["strong", "b"])
-                if bold:
-                    bold_txt = clean(bold.get_text())
-                    reste = txt[len(bold_txt):].strip().lstrip(".").strip()
-                    current_items.append(f"***{bold_txt}.*** {reste}")
-                else:
-                    current_items.append(txt)
-
-    if current:
-        sections[current] = current_items
-
-    # FP numérique pour tri
-    fp_num = 0
-    if fp:
-        if "/" in fp:
-            parts = fp.split("/")
-            try:
-                fp_num = int(parts[0]) / int(parts[1])
-            except:
-                fp_num = 0
+    carac_divs = red.find_all("div", class_="carac") if red else []
+    for i, div in enumerate(carac_divs):
+        if i >= 6:
+            break
+        txt = clean(div.get_text(" "))
+        mm = re.search(r"(\d+)\s*\([+-]\d+\)", txt)
+        if mm:
+            stats[stat_order[i]] = mm.group(1)
         else:
-            try:
-                fp_num = float(fp)
-            except:
-                fp_num = 0
+            mm2 = re.search(r"\b(\d+)\b", txt)
+            if mm2:
+                stats[stat_order[i]] = mm2.group(1)
+    # Fallback
+    for stat in stat_order:
+        if stat not in stats:
+            stats[stat] = "10"
+
+    # ── Capacités & sections : div.sansSerif ──
+    cap_speciales = []
+    sections = {}
+    sansserif = soup.find("div", class_="sansSerif")
+    if sansserif:
+        cap_speciales, sections = _segments_from_sansserif(sansserif)
+
+    # Source
+    source_div = soup.find("div", class_="source")
+    source = clean(source_div.get_text()) if source_div else ""
+
+    # ── FP numérique pour tri ──
+    fp_num = 0
+    if fp_raw:
+        if "/" in fp_raw:
+            parts = fp_raw.split("/")
+            try: fp_num = int(parts[0]) / int(parts[1])
+            except: fp_num = 0
+        else:
+            try: fp_num = float(fp_raw)
+            except: fp_num = 0
 
     # ── Frontmatter ──
     fm  = "---\n"
     fm += f"type: monstre\n"
     fm += f"nom: {yaml_str(titre)}\n"
-    fm += f"fp: {yaml_str(fp)}\n" if fp else "fp: \"\"\n"
+    fm += f"fp: {yaml_str(fp_raw)}\n" if fp_raw else "fp: \"\"\n"
     fm += f"fp_num: {fp_num}\n"
     fm += f"type_monstre: {yaml_str(type_)}\n" if type_ else ""
     fm += f"taille: {yaml_str(taille)}\n" if taille else ""
@@ -186,22 +270,18 @@ def parse_monstre(url, name, slug):
     fm += f"ca: {yaml_str(ca)}\n" if ca else ""
     fm += f"pv: {yaml_str(pv)}\n" if pv else ""
     fm += f"vitesse: {yaml_str(vitesse)}\n" if vitesse else ""
+    fm += f"source: {yaml_str(source)}\n" if source else ""
     fm += f"tags: [monstre]\n"
     fm += "---\n"
 
     # ── Corps ──
     body = f"# {titre}\n\n"
 
-    # Ligne type
-    type_line_parts = []
-    if taille: type_line_parts.append(taille)
-    if type_: type_line_parts.append(type_)
-    if alignement: type_line_parts.append(alignement)
-    if type_line_parts:
-        body += f"*{', '.join(type_line_parts)}*\n\n"
+    # Ligne type/taille/alignement
+    if type_line:
+        body += f"*{type_line}*\n\n"
 
     # Bloc stats de base
-    body += f"**FP :** {fp}  \n" if fp else ""
     body += f"**Classe d'armure :** {ca}  \n" if ca else ""
     body += f"**Points de vie :** {pv}  \n" if pv else ""
     body += f"**Vitesse :** {vitesse}  \n" if vitesse else ""
@@ -210,7 +290,7 @@ def parse_monstre(url, name, slug):
     # Tableau caractéristiques
     body += "| FOR | DEX | CON | INT | SAG | CHA |\n"
     body += "|-----|-----|-----|-----|-----|-----|\n"
-    vals = [stats.get(s, "10") for s in ["FOR", "DEX", "CON", "INT", "SAG", "CHA"]]
+    vals = [stats.get(s, "10") for s in stat_order]
     mods = []
     for v in vals:
         try:
@@ -218,26 +298,36 @@ def parse_monstre(url, name, slug):
             mods.append(f"+{mod}" if mod >= 0 else str(mod))
         except:
             mods.append("+0")
-    body += "| " + " | ".join(f"{v} ({m})" for v, m in zip(vals, mods)) + " |\n\n"
+    body += "| " + " | ".join(f"{v} ({md})" for v, md in zip(vals, mods)) + " |\n\n"
     body += "---\n\n"
 
     # Champs complémentaires
-    if saves:   body += f"**Jets de sauvegarde :** {saves}  \n"
-    if compet:  body += f"**Compétences :** {compet}  \n"
-    if resist:  body += f"**Résistances :** {resist}  \n"
-    if immunit: body += f"**Immunités :** {immunit}  \n"
-    if sens:    body += f"**Sens :** {sens}  \n"
-    if langues: body += f"**Langues :** {langues}  \n"
-    if any([saves, compet, resist, immunit, sens, langues]):
+    if saves:     body += f"**Jets de sauvegarde :** {saves}  \n"
+    if compet:    body += f"**Compétences :** {compet}  \n"
+    if resist:    body += f"**Résistances aux dégâts :** {resist}  \n"
+    if immunit_d: body += f"**Immunités aux dégâts :** {immunit_d}  \n"
+    if immunit_e: body += f"**Immunités aux états :** {immunit_e}  \n"
+    if sens:      body += f"**Sens :** {sens}  \n"
+    if langues:   body += f"**Langues :** {langues}  \n"
+    fp_line = f"**Puissance :** {fp_raw}" if fp_raw else ""
+    bm_line = f"&emsp;**Bonus de maîtrise :** +{bonus_m}" if bonus_m else ""
+    body += fp_line + bm_line + "  \n" if fp_line else ""
+    if any([saves, compet, resist, immunit_d, immunit_e, sens, langues, fp_raw]):
         body += "\n---\n\n"
+
+    # Capacités spéciales (avant les rubriques)
+    if cap_speciales:
+        body += "## Capacités spéciales\n\n"
+        for item in cap_speciales:
+            body += item + "\n\n"
 
     # Sections d'actions
     section_labels = {
-        "capacités spéciales": "Capacités spéciales",
         "actions":             "Actions",
         "actions bonus":       "Actions bonus",
         "réactions":           "Réactions",
         "actions légendaires": "Actions légendaires",
+        "actions de repaire":  "Actions de repaire",
         "repaire":             "Actions de repaire",
     }
     for key, label in section_labels.items():
@@ -246,12 +336,14 @@ def parse_monstre(url, name, slug):
             for item in sections[key]:
                 body += item + "\n\n"
 
+    if source:
+        body += f"---\n\n*{source}*\n\n"
     body += "---\n\n"
     body += f"*Voir aussi : [[Livres/Manuel des Monstres/Manuel des Monstres|Manuel des Monstres]]*\n"
 
     return fm + "\n" + body, {
         "name": name, "slug": slugify(name),
-        "fp": fp, "fp_num": fp_num,
+        "fp": fp_raw, "fp_num": fp_num,
         "type_": type_, "taille": taille, "alignement": alignement,
         "ca": ca, "pv": pv,
     }
@@ -287,7 +379,7 @@ def build_index_monstres(monsters_data, out_root):
     # ── Alphabétique ──
     md += "## Index alphabétique\n\n"
     md += "| Monstre | FP | Type | Taille | CA | PV |\n"
-    md += "|---------|-----|------|--------|----|----||\n"
+    md += "|---------|-----|------|--------|----|----||\n".replace("||", "|")
     for m in sorted(monsters_data, key=lambda x: x["name"].lower()):
         link = f"[[Monstres/{m['slug']}|{m['name']}]]"
         md += f"| {link} | {m['fp']} | {m.get('type_','')} | {m.get('taille','')} | {m.get('ca','')} | {m.get('pv','')} |\n"

@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Calcinant
-fp: ""
-fp_num: 0
+fp: 11
+fp_num: 11.0
+type_monstre: Mort-vivant
+taille: TG
+alignement: typiquement loyal mauvais
+ca: 15 (harnois endommagé)
+pv: 175 (14d12 + 84)
+vitesse: 12 m
+source: Glory of the Giants
 tags: [monstre]
 ---
 
 # Calcinant
 
+*Mort-vivant de taille TG, typiquement loyal mauvais*
+
+**Classe d'armure :** 15 (harnois endommagé)  
+**Points de vie :** 175 (14d12 + 84)  
+**Vitesse :** 12 m  
 
 ---
 
@@ -17,9 +29,32 @@ tags: [monstre]
 
 ---
 
+**Jets de sauvegarde :** Dex +2, Con +10, Cha +5  
+**Compétences :** Athlétisme +11, Perception +6  
+**Résistances aux dégâts :** nécrotique  
+**Immunités aux dégâts :** feu, poison  
+**Immunités aux états :** épuisement, pétrifié, empoisonné  
+**Sens :** Perception passive 16  
+**Langues :** géant  
+**Puissance :** 11&emsp;**Bonus de maîtrise :** +4  
+
+---
+
+## Capacités spéciales
+
+Sang de feu.
+
 ## Actions
 
-Glory of the Giants
+Attaques multiples.
+
+Maillet chauffé.
+
+Rayons cramoisis (Recharge 5–6).
+
+---
+
+*Glory of the Giants*
 
 ---
 

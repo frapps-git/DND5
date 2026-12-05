@@ -1,19 +1,38 @@
 ---
 type: monstre
 nom: Archer
-fp: ""
-fp_num: 0
+fp: 3
+fp_num: 3.0
+type_monstre: Humanoïde
+taille: M
+alignement: tout alignement
+ca: 16 (armure de cuir clouté)
+pv: 75 (10d8 + 30)
+vitesse: 9 m
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Archer
 
+*Humanoïde de taille M, tout alignement*
+
+**Classe d'armure :** 16 (armure de cuir clouté)  
+**Points de vie :** 75 (10d8 + 30)  
+**Vitesse :** 9 m  
 
 ---
 
 | FOR | DEX | CON | INT | SAG | CHA |
 |-----|-----|-----|-----|-----|-----|
 | 11 (+0) | 18 (+4) | 16 (+3) | 11 (+0) | 13 (+1) | 10 (+0) |
+
+---
+
+**Compétences :** Acrobaties +6, Perception +5  
+**Sens :** Perception passive 15  
+**Langues :** une langue au choix (généralement le commun)  
+**Puissance :** 3&emsp;**Bonus de maîtrise :** +2  
 
 ---
 
@@ -29,9 +48,9 @@ tags: [monstre]
 
 ***Oeil de l'archer (3/jour).*** Immédiatement après avoir effectué un jet d'attaque ou de dégâts avec une arme de distance, l'archer peut ajouter un d10 au résultat du dé.
 
-Les archers défendent les châteaux, chassent le gibier sauvage en marge de la civilisation, servent dans des unités militaires et parfois gagnent quelques pièces comme brigands ou gardes de caravane.
+---
 
-Monsters of the Multiverse
+*Monsters of the Multiverse*
 
 ---
 

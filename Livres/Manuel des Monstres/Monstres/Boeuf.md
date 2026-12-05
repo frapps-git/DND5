@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Boeuf
-fp: ""
-fp_num: 0
+fp: 1/4
+fp_num: 0.25
+type_monstre: Bête (bétail)
+taille: G
+alignement: sans alignement
+ca: 10
+pv: 15 (2d10 + 4)
+vitesse: 9 m
+source: Monsters of the Multiverse
 tags: [monstre]
 ---
 
 # Boeuf
 
+*Bête (bétail) de taille G, sans alignement*
+
+**Classe d'armure :** 10  
+**Points de vie :** 15 (2d10 + 4)  
+**Vitesse :** 9 m  
 
 ---
 
@@ -17,11 +29,23 @@ tags: [monstre]
 
 ---
 
+**Sens :** Perception passive 10  
+**Langues :** —  
+**Puissance :** 1/4&emsp;**Bonus de maîtrise :** +2  
+
+---
+
+## Capacités spéciales
+
+Bête de somme.
+
 ## Actions
 
-Un bœuf est principalement utilisé pour le travail de trait plutôt que pour la viande ou le lait.
+Corne.
 
-Monsters of the Multiverse
+---
+
+*Monsters of the Multiverse*
 
 ---
 

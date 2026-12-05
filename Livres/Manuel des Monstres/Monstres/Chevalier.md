@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Chevalier
-fp: ""
-fp_num: 0
+fp: 3
+fp_num: 3.0
+type_monstre: Humanoïde (toute race)
+taille: M
+alignement: tout alignement
+ca: 18 (harnois)
+pv: 52 (8d8 + 16)
+vitesse: 9 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Chevalier
 
+*Humanoïde (toute race) de taille M, tout alignement*
+
+**Classe d'armure :** 18 (harnois)  
+**Points de vie :** 52 (8d8 + 16)  
+**Vitesse :** 9 m  
 
 ---
 
@@ -16,6 +28,17 @@ tags: [monstre]
 | 16 (+3) | 11 (+0) | 14 (+2) | 11 (+0) | 11 (+0) | 15 (+2) |
 
 ---
+
+**Jets de sauvegarde :** Con +4, Sag +2  
+**Sens :** Perception passive 10  
+**Langues :** une langue au choix (généralement le commun)  
+**Puissance :** 3  
+
+---
+
+## Capacités spéciales
+
+***Brave.*** Le chevalier a un avantage aux jets de sauvegarde pour ne pas être effrayé.
 
 ## Actions
 
@@ -31,9 +54,9 @@ tags: [monstre]
 
 ***Parade.*** Le chevalier ajoute 2 à sa CA contre une attaque au corps à corps qui le toucherait. Pour ce faire, il doit voir l'attaquant et avoir en main une arme de corps à corps.
 
-Les chevaliers sont des guerriers ayant prêté allégeance à un dirigeant, un ordre religieux ou une noble cause. L'alignement du chevalier détermine à quel point le serment est honoré. Que ce soit en s'engageant dans une quête ou en patrouillant un royaume, un chevalier voyage souvent avec un entourage qui comprend écuyers et servants, lesquels sont des roturiers .
+---
 
-Monster Manual (SRD)
+*Monster Manual (SRD)*
 
 ---
 

@@ -1,13 +1,25 @@
 ---
 type: monstre
 nom: Androsphinx
-fp: ""
-fp_num: 0
+fp: 17
+fp_num: 17.0
+type_monstre: Monstruosité
+taille: G
+alignement: loyal neutre
+ca: 17 (armure naturelle)
+pv: 199 (19d10 + 95)
+vitesse: 12 m, vol 18 m
+source: Monster Manual (SRD)
 tags: [monstre]
 ---
 
 # Androsphinx
 
+*Monstruosité de taille G, loyal neutre*
+
+**Classe d'armure :** 17 (armure naturelle)  
+**Points de vie :** 199 (19d10 + 95)  
+**Vitesse :** 12 m, vol 18 m  
 
 ---
 
@@ -16,6 +28,38 @@ tags: [monstre]
 | 22 (+6) | 10 (+0) | 20 (+5) | 16 (+3) | 18 (+4) | 23 (+6) |
 
 ---
+
+**Jets de sauvegarde :** Dex +6, Con +11, Int +9, Sag +10  
+**Compétences :** Arcanes +9, Perception +10, Religion +15  
+**Immunités aux dégâts :** psychique ; contondant, perforant et tranchant d'attaques non magiques  
+**Immunités aux états :** charmé, effrayé  
+**Sens :** vision véritable 36 m, Perception passive 20  
+**Langues :** commun, sphinx  
+**Puissance :** 17  
+
+---
+
+## Capacités spéciales
+
+***Inscrutable.*** Le sphinx est immunisé aux effets cherchant à ressentir ses émotions ou à lire ses pensées, ainsi qu'à n'importe quel sort de divination qu'il refuse. Les jets de Sagesse (Intuition) réalisés pour connaître les intentions ou la sincérité du sphinx subissent un désavantage.
+
+***Armes magiques.*** Les attaques avec une arme du sphinx sont magiques.
+
+***Incantation.*** Le sphinx est un lanceur de sorts de niveau 12. Sa caractéristique d'incantation est la Sagesse (jet de sauvegarde contre ses sorts DD 18, +10 au toucher pour les attaques avec un sort). Il n'a pas besoin de composantes matérielles pour lancer ses sorts. Le sphinx a la liste de sorts de clerc préparée :
+
+Sorts mineurs (à volonté) : flamme sacrée , stabilisation , thaumaturgie
+
+Niveau 1 (4 emplacements) : détection de la magie , détection du mal et du bien , injonction
+
+Niveau 2 (3 emplacements) : restauration partielle , zone de vérité
+
+Niveau 3 (3 emplacements) : dissipation de la magie , don des langues
+
+Niveau 4 (3 emplacements) : bannissement , liberté de mouvement
+
+Niveau 5 (2 emplacements) : colonne de flamme , restauration supérieure
+
+Niveau 6 (1 emplacement) : festin des héros
 
 ## Actions
 
@@ -41,9 +85,9 @@ Le sphinx peut effectuer 3 actions légendaires, en choisissant parmi les option
 
 ***Sort (coûte 3 actions).*** Le sphinx lance un sort choisi parmi sa liste de sorts préparés, en utilisant un emplacement de sort normalement.
 
-Monster Manual (SRD)
+---
 
-Androsphinx
+*Monster Manual (SRD)*
 
 ---
 
