@@ -1,30 +1,36 @@
 ---
 type: sort
 niveau: 1
-ecole: Enchantement
-classes: ["Barde", "Magicien", "Ensorceleur"]
-incantation: "1 action"
-portee: "27 m"
-composantes: "V, S, M"
-duree: "1 min"
+ecole: Sommeil Enchantement
+classes: ["Barde", "Ensorceleur", "Magicien"]
+incantation: Action
+portee: 18 m
+composantes: "V, S, M (une pincée de sable ou des pétales de rose)"
+duree: "Concentration, jusqu'à 1 minute"
+concentration: oui
 tags: [sort, niveau-1]
 ---
 
 # Sommeil
 
-*Niveau 1 · Enchantement*
+*Niveau 1 · Sommeil Enchantement (Barde, Ensorceleur, Magicien)*
 
-**Classes :** Barde, Magicien, Ensorceleur  
-**Incantation :** 1 action  
-**Portée :** 27 m  
-**Composantes :** V, S, M  
-**Durée :** 1 min
+**Classes :** Barde, Ensorceleur, Magicien  
+**Incantation :** Action  
+**Portée :** 18 m  
+**Composantes :** V, S, M (une pincée de sable ou des pétales de rose)  
+**Durée :** Concentration, jusqu'à 1 minute
 
 ---
 
 ## Description
 
-Vous envoyez des créatures dans un sommeil magique. Lancez 5d8 : les PV totaux des créatures (en ordre croissant) sont endormies jusqu'au total. Immunité aux morts-vivants/automates. +2d8 par niveau.
+Toute créature de votre choix dans une sphère de 1,50 mètre de rayon centrée sur un point à portée doit réussir un jet de sauvegarde de Sagesse ou subir l'état Incapable d'agir jusqu'à la fin de son prochain tour, après quoi elle doit refaire le jet. Si la cible rate le deuxième jet de sauvegarde, elle subit l'état Inconscient pendant toute la durée du sort. Le sort prend fin si une cible subit des dégâts ou si une personne dans un rayon de 1,50 mètre entreprend une action pour la libérer de l'effet du sort. Les créatures qui ne dorment pas, comme les elfes, ou qui sont immunisées contre l'état Épuisement réussissent automatiquement leurs jets de sauvegarde contre ce sort.
+
+
+---
+
+*Player's Handbook 2024 (BR)*
 
 ---
 

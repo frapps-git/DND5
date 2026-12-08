@@ -1,30 +1,36 @@
 ---
 type: sort
 niveau: 2
-ecole: Illusion (rituel)
+ecole: Silence Illusion
 classes: ["Barde", "Clerc", "Rôdeur"]
-incantation: "1 action"
-portee: "36 m"
+incantation: Action ou Rituel
+portee: 36 m
 composantes: "V, S"
-duree: "Concentration, 10 min"
+duree: "Concentration, jusqu'à 10 minutes"
+concentration: oui
 tags: [sort, niveau-2]
 ---
 
 # Silence
 
-*Niveau 2 · Illusion (rituel)*
+*Niveau 2 · Silence Illusion (Barde, Clerc, Rôdeur)*
 
 **Classes :** Barde, Clerc, Rôdeur  
-**Incantation :** 1 action  
+**Incantation :** Action ou Rituel  
 **Portée :** 36 m  
 **Composantes :** V, S  
-**Durée :** Concentration, 10 min
+**Durée :** Concentration, jusqu'à 10 minutes
 
 ---
 
 ## Description
 
-Sphère de 6 m de rayon. Aucun son à l'intérieur. Immunité aux dégâts de tonnerre. Les sorts à composante Verbale ne peuvent être lancés à l'intérieur.
+Pendant toute la durée du sort, aucun son ne peut être émis depuis ni traverser une Sphère de 6 mètres de rayon centrée sur un point de votre choix à portée. Toute créature ou objet entièrement à l'intérieur de la Sphère est immunisé aux dégâts de tonnerre, et les créatures ont l'état Assourdi tant qu'elles y sont entièrement. Il est impossible de lancer un sort comportant une composante verbale dans la zone.
+
+
+---
+
+*Player's Handbook 2024 (BR)*
 
 ---
 

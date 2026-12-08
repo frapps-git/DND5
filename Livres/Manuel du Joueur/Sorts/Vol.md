@@ -1,30 +1,36 @@
 ---
 type: sort
 niveau: 3
-ecole: Transmutation
-classes: ["Magicien", "Ensorceleur", "Sorcier"]
-incantation: "1 action"
-portee: "Contact"
-composantes: "V, S, M (plume d'oiseau)"
-duree: "Concentration, 10 min"
+ecole: Vol Transmutation
+classes: ["Ensorceleur", "Occultiste", "Magicien"]
+incantation: Action
+portee: Contact
+composantes: "V, S, M (une plume)"
+duree: "Concentration, jusqu'à 10 minutes"
+concentration: oui
 tags: [sort, niveau-3]
 ---
 
 # Vol
 
-*Niveau 3 · Transmutation*
+*Niveau 3 · Vol Transmutation (Ensorceleur, Occultiste, Magicien)*
 
-**Classes :** Magicien, Ensorceleur, Sorcier  
-**Incantation :** 1 action  
+**Classes :** Ensorceleur, Occultiste, Magicien  
+**Incantation :** Action  
 **Portée :** Contact  
-**Composantes :** V, S, M (plume d'oiseau)  
-**Durée :** Concentration, 10 min
+**Composantes :** V, S, M (une plume)  
+**Durée :** Concentration, jusqu'à 10 minutes
 
 ---
 
 ## Description
 
-Une créature gagne une vitesse de vol de 18 m. +1 créature par niveau au-delà du 3e.
+
+**Emplacement de niveau supérieur.** ntante. Pendant la durée du sort, la cible gagne une Vitesse de vol de 18 mètres et réaliser un vol stationnaire. À la fin du sort, la cible tombe si elle est encore en l'air, à moins qu'elle ne puisse arrêter sa chute. Emplacement de niveau supérieur . Vous pouvez cibler une créature supplémentaire pour chaque niveau d'emplacement de sort supérieur à 3.
+
+---
+
+*Player's Handbook 2024 (BR)*
 
 ---
 

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Livres/Manuel des Monstres/Manuel des Monstres.md",
+                "file": "Livres/Xanathar/Temps morts (Xanathar).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Manuel des Monstres"
+              "title": "Temps morts (Xanathar)"
             }
           }
         ]
@@ -174,7 +174,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Livres/Manuel des Monstres/Manuel des Monstres.md"
+                "file": "Livres/Xanathar/Temps morts (Xanathar).md"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -198,53 +198,53 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "c51df2ca6b8e7be9",
+  "active": "6fd8cd7f37a1f35c",
   "lastOpenFiles": [
-    "Livres/Manuel du Joueur/Races.md",
-    "Livres/Manuel du Maître/Objets Magiques.md",
-    "Livres/Manuel du Maître/Objets Magiques/Yeux-grossissants.md",
-    "Livres/Manuel du Maître/Objets Magiques/Yeux-de-lynx.md",
-    "Livres/Manuel du Maître/Objets Magiques/Voleuse-des-neuf-vies.md",
-    "Livres/Manuel du Maître/Objets Magiques/Vetements-raccommodeurs.md",
-    "Livres/Manuel du Maître/Objets Magiques/Vengeresse-sacree.md",
-    "Livres/Manuel du Maître/Objets Magiques/Vague.md",
-    "Livres/Manuel du Maître/Objets Magiques/Tueuse-de-geants.md",
-    "Livres/Manuel du Maître/Objets Magiques/Tueuse-de-dragons.md",
-    "Livres/Manuel du Maître/Objets Magiques/Trone-des-cranes-de-dragons.md",
-    "Livres/Manuel du Maître/Objets Magiques/Trident-de-domination-aquatique.md",
-    "Livres/Manuel du Maître/Objets Magiques/Traite-de-perspicacite.md",
-    "Livres/Manuel du Maître/Objets Magiques/Traite-de-comprehension.md",
-    "Livres/Manuel du Maître/Objets Magiques/Traite-dautorite-et-dinfluence.md",
-    "Livres/Manuel du Maître/Objets Magiques/Tome-de-la-langue-nouee.md",
-    "Livres/Manuel du Maître/Objets Magiques/Tarokka-des-Ames-de-Luba.md",
-    "Livres/Manuel du Maître/Objets Magiques/Tapis-volant.md",
-    "Livres/Manuel du Maître/Objets Magiques/Talisman-du-mal-absolu.md",
-    "Livres/Manuel du Maître/Objets Magiques/Talisman-du-bien-ultime.md",
-    "Livres/Manuel du Maître/Objets Magiques/Talisman-de-la-sphere.md",
-    "Livres/Manuel du Maître/Objets Magiques/Submersible-de-Kwalish.md",
-    "Livres/Manuel du Maître/Objets Magiques/Sphere-dannihilation.md",
-    "Livres/Manuel du Maître/Objets Magiques/Solvant-universel.md",
-    "Livres/Manuel du Maître/Objets Magiques/Selle-du-cavalier.md",
-    "Livres/Manuel du Maître/Objets Magiques/Sceptre-tentacule.md",
-    "Livres/Manuel du Maître/Objets Magiques",
-    "Livres/Manuel du Maître",
-    "Objets magiques.py",
-    "classes copy.py",
-    "Livres/Manuel du Joueur/Races",
-    "sorts.py",
-    "monsters.py",
-    "classes.py",
-    "Sorts",
+    "Livres/Xanathar/Pièges (Xanathar).md",
+    "Livres/Manuel des Monstres/Manuel des Monstres.md",
+    "Livres/Essentials Kit/Comparses.md",
+    "Livres/Essentials Kit",
+    "Livres/Xanathar/Temps morts (Xanathar).md",
+    "Livres/Xanathar",
+    "Livres/Manuel du Maître/Folie.md",
+    "Livres/Manuel du Maître/Poisons.md",
+    "Livres/Manuel du Maître/Maladies.md",
+    "Livres/Manuel du Maître/Objets.md",
+    "Livres/Manuel du Maître/Temps morts.md",
+    "Livres/Manuel du Maître/Pièges.md",
+    "Livres/Manuel du Maître/Règles Objets Magiques.md",
+    "Livres/Manuel du Maître/Rencontres.md",
+    "Livres/Manuel des Monstres/Lire un bloc de stats.md",
+    "Livres/Manuel du Joueur/États.md",
+    "Livres/Manuel du Joueur/Incantations.md",
+    "Livres/Manuel du Joueur/Combat.md",
+    "Livres/Manuel du Joueur/Aventure.md",
+    "Livres/Manuel du Joueur/Caractéristiques.md",
+    "Livres/Manuel du Joueur/Personnalisation.md",
+    "Livres/Manuel du Joueur/Équipement.md",
+    "Livres/Manuel du Joueur/Historiques.md",
+    "Livres/Manuel du Joueur/Création de personnage.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261205143347.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261205142119.png",
+    "Livres/Manuel du Joueur/Sorts.md",
+    "Livres/Manuel du Joueur/Sorts/Zone-de-verite.md",
+    "Livres/Manuel du Joueur/Sorts/Voracite-de-Hadar.md",
+    "Livres/Manuel du Joueur/Sorts/Vol.md",
+    "Livres/Manuel du Joueur/Sorts",
+    "Scripts/Objets magiques.py",
+    "Scripts/monsters.py",
+    "Scripts/classes.py",
+    "Scripts/sorts.py",
+    "Scripts/Scraperegles.py",
+    "Scripts",
+    "Scraperegles.py",
     "Pasted image 20261205143347.png",
     "Pasted image 20261205142119.png",
-    "Livres/Manuel du Joueur/Classes",
     "Carnaval de Sorcelume/Images/Pasted image 20261203154108.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203192132.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203191757.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203162728.png",
     "Carnaval de Sorcelume/Images/Pasted image 20261203161054.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203160211.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203155603.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203154152.png"
+    "Carnaval de Sorcelume/Images/Pasted image 20261203160211.png"
   ]
 }

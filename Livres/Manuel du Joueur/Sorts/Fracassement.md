@@ -1,30 +1,36 @@
 ---
 type: sort
-niveau: 1
-ecole: Évocation
-classes: ["Barde", "Magicien", "Ensorceleur", "Sorcier"]
-incantation: "1 action"
-portee: "9 m"
-composantes: "V, S, M"
-duree: "Instantané"
-tags: [sort, niveau-1]
+niveau: 2
+ecole: Fracassement Évocation
+classes: ["Barde", "Ensorceleur", "Magicien"]
+incantation: Action
+portee: 18 m
+composantes: "V, S, M (un fragment de mica)"
+duree: Instantanée
+concentration: non
+tags: [sort, niveau-2]
 ---
 
 # Fracassement
 
-*Niveau 1 · Évocation*
+*Niveau 2 · Fracassement Évocation (Barde, Ensorceleur, Magicien)*
 
-**Classes :** Barde, Magicien, Ensorceleur, Sorcier  
-**Incantation :** 1 action  
-**Portée :** 9 m  
-**Composantes :** V, S, M  
-**Durée :** Instantané
+**Classes :** Barde, Ensorceleur, Magicien  
+**Incantation :** Action  
+**Portée :** 18 m  
+**Composantes :** V, S, M (un fragment de mica)  
+**Durée :** Instantanée
 
 ---
 
 ## Description
 
-Une onde sonore à portée d'éclat. Chaque créature dans une sphère de 3 m fait un jet de Constitution DD {JS} : 3d8 dégâts de tonnerre (moitié en succès). +1d8 par niveau au-delà du 1er.
+
+**Emplacement de niveau supérieur.** un point de votre choix à portée. Toute créature dans une Sphère de 3 mètres de rayon centrée sur ce point effectue un jet de sauvegarde de Constitution, subissant 3d8 dégâts de tonnerre en cas d'échec ou la moitié de ces dégâts en cas de réussite. Une créature artificielle a un Désavantage au jet. Un objet non magique non porté subit également les dégâts s'il se trouve dans la zone d'effet du sort. Emplacement de niveau supérieur . Les dégâts augmentent de 1d8 pour chaque niveau d'emplacement de sort supérieur à 2.
+
+---
+
+*Player's Handbook 2024 (BR)*
 
 ---
 

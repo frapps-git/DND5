@@ -1,22 +1,23 @@
 ---
 type: sort
 niveau: 1
-ecole: Abjuration
-classes: ["Magicien", "Ensorceleur"]
-incantation: "1 réaction"
-portee: "Personnel"
+ecole: Bouclier Abjuration
+classes: ["Ensorceleur", "Magicien"]
+incantation: "Réaction, que vous prenez lorsque vous êtes touché par un jet d'attaque ou ciblé par le sort projectile magique"
+portee: Personnelle
 composantes: "V, S"
-duree: "1 round"
+duree: 1 round
+concentration: non
 tags: [sort, niveau-1]
 ---
 
 # Bouclier
 
-*Niveau 1 · Abjuration*
+*Niveau 1 · Bouclier Abjuration (Ensorceleur, Magicien)*
 
-**Classes :** Magicien, Ensorceleur  
-**Incantation :** 1 réaction  
-**Portée :** Personnel  
+**Classes :** Ensorceleur, Magicien  
+**Incantation :** Réaction, que vous prenez lorsque vous êtes touché par un jet d'attaque ou ciblé par le sort projectile magique  
+**Portée :** Personnelle  
 **Composantes :** V, S  
 **Durée :** 1 round
 
@@ -24,7 +25,12 @@ tags: [sort, niveau-1]
 
 ## Description
 
-Réaction quand vous êtes touché par une attaque ou ciblé par Projectile magique. Jusqu'à votre prochain tour : +5 à CA, immunité à Projectile magique.
+Une barrière imperceptible de force magique vous protège. Jusqu'au début de votre prochain tour, vous bénéficiez d'un bonus de +5 à la CA, y compris contre l'attaque déclenchante, et vous ne subissez aucun dégât de projectile magique .
+
+
+---
+
+*Player's Handbook 2024 (BR)*
 
 ---
 

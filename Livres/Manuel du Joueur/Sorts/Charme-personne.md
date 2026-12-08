@@ -1,30 +1,36 @@
 ---
 type: sort
 niveau: 1
-ecole: Enchantement
-classes: ["Barde", "Druide", "Magicien", "Ensorceleur", "Sorcier"]
-incantation: "1 action"
-portee: "9 m"
+ecole: Charme-personne Enchantement
+classes: ["Barde", "Druide", "Ensorceleur", "Occultiste", "Magicien"]
+incantation: Action
+portee: 9 m
 composantes: "V, S"
-duree: "1 h"
+duree: 1 heure
+concentration: non
 tags: [sort, niveau-1]
 ---
 
 # Charme-personne
 
-*Niveau 1 · Enchantement*
+*Niveau 1 · Charme-personne Enchantement (Barde, Druide, Ensorceleur, Occultiste, Magicien)*
 
-**Classes :** Barde, Druide, Magicien, Ensorceleur, Sorcier  
-**Incantation :** 1 action  
+**Classes :** Barde, Druide, Ensorceleur, Occultiste, Magicien  
+**Incantation :** Action  
 **Portée :** 9 m  
 **Composantes :** V, S  
-**Durée :** 1 h
+**Durée :** 1 heure
 
 ---
 
 ## Description
 
-Un humanoïde à portée doit réussir un jet de Sagesse ou vous considérer comme ami. Avantage si vous étiez en combat. La créature réalise avoir été charmée à la fin du sort.
+
+**Emplacement de niveau supérieur.** ir à portée effectue un jet de sauvegarde de Sagesse. Il le fait avec un Avantage si vous ou vos alliés le combattez. En cas d'échec, la cible subit l'état Charmé jusqu'à la fin du sort ou jusqu'à ce que vous ou vos alliés lui infligiez des dégâts. La créature charmée est amicale envers vous. À la fin du sort, la cible sait que vous l'avez charmée. Emplacement de niveau supérieur . Vous pouvez cibler une créature supplémentaire pour chaque niveau d'emplacement de sort supérieur à 1.
+
+---
+
+*Player's Handbook 2024 (BR)*
 
 ---
 
