@@ -15,7 +15,7 @@ cha: 13
 ac: 16
 max_hp: 14
 hp: 4
-hit_dice: 2d10
+hit_dice: d10
 speed: 9
 saves:
   - Sagesse
@@ -34,7 +34,7 @@ alignement: Neutre Bon
 
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
-*Joueur : Ugo*
+*Joueur : `= this.player`*
 
 ![[Pasted image 20261205142119.png]]
 ## Caractéristiques
@@ -111,6 +111,12 @@ Fouet - Finesse, allonge (+1.5m)
 Dague - Finesse, légère, lancer (6/18m)
 Souffle - action DD 8 + Mod Const + Maitrise 2d6 dégâts
 
+## Maîtrises
+
+Un type de jeu
+Toutes les armures, boucliers
+Armes courantes, armes de guerre
+
 ## Capacités et traits
 
 Capacité Domestiques - 3 domestiques fidèles à votre famille, peuvent effectuer des tâches banales, mais ne se mettent pas en danger
@@ -142,10 +148,6 @@ Châtiment divin
 Nombre de Sorts préparés :  `= floor((this.cha - 10) / 2)+floor(this.level / 2)`
 - [ ] Soin
 - [ ] Châtiment courroucés
-## Maîtrises
-Un type de jeu
-Toutes les armures, boucliers
-Armes courantes, armes de guerre
 
 ## Équipement
 
@@ -165,10 +167,6 @@ Vetements fins
 10 jours de rations 
 1 gourde d'eau
 15 mètres de corde de chanvre 
-
-## Langues
-
-Commun, Céleste, Draconique, Infernal
 
 ## Personnalité
 
