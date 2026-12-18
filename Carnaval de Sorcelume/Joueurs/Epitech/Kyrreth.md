@@ -142,12 +142,21 @@ Châtiment divin
 **DD de sauvegarde des sorts** = `$= 8 + Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 **Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 ### Emplacement de sorts :
+**Niveau 0**
+- Prestidigitation
+- Main du mage
+- Poigne électrique
+- Rayon de givre
+- Réparation
+
 **Niveau 1**
 <input type="checkbox"> <input type="checkbox"> 
-### Sorts :
-Nombre de Sorts préparés :  `= floor((this.cha - 10) / 2)+floor(this.level / 2)`
 - [ ] Soin
 - [ ] Châtiment courroucés
+
+### Sorts :
+Nombre de Sorts préparés :  `= floor((this.cha - 10) / 2)+floor(this.cha / 2)`
+
 
 ## Équipement
 

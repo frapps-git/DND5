@@ -1,56 +1,57 @@
 ---
 type: personnage
-player: "Haytam"
-class: "Moine"
-level: 1
-species: "Nain des montagnes"
-background: "Soldat"
-languages: "Commun"
-str: 17
-dex: 14
+player: Haytam
+class: Moine
+level: 2
+species: Nain des montagnes
+background: Soldat
+languages: Commun, Nain
+str: 15
+dex: 17
 con: 14
-inte: 10
-wis: 14
-cha: 8
-ac: 15
+inte: 11
+wis: 13
+cha: 9
+ac: 14
 max_hp: 10
 hp: 10
-hit_dice: "1d8"
-speed: 7
+hit_dice: d8
+speed: 7.5
 saves:
   - Force
   - Dextérité
 skills:
   - Athlétisme
-  - Acrobaties
   - Discrétion
   - Perspicacité
+  - Intimidation
 expertise:
-  -
-groupe: "Epitech"
+
+groupe: Epitech
+alignement: Loyal bon
 ---
-# GrokLeMagnok
+# Grok Le Magnok
 
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
-*Joueur : Haytam*
+*Joueur : `= this.player`*
 
 ## Caractéristiques
 
-| Caractéristique | Valeur | Modificateur |
-| --- | --- | --- |
-| Force | `= this.str` | `= choice(floor((this.str - 10) / 2) >= 0, "+" + string(floor((this.str - 10) / 2)), string(floor((this.str - 10) / 2)))` |
-| Dextérité | `= this.dex` | `= choice(floor((this.dex - 10) / 2) >= 0, "+" + string(floor((this.dex - 10) / 2)), string(floor((this.dex - 10) / 2)))` |
-| Constitution | `= this.con` | `= choice(floor((this.con - 10) / 2) >= 0, "+" + string(floor((this.con - 10) / 2)), string(floor((this.con - 10) / 2)))` |
-| Intelligence | `= this.inte` | `= choice(floor((this.inte - 10) / 2) >= 0, "+" + string(floor((this.inte - 10) / 2)), string(floor((this.inte - 10) / 2)))` |
-| Sagesse | `= this.wis` | `= choice(floor((this.wis - 10) / 2) >= 0, "+" + string(floor((this.wis - 10) / 2)), string(floor((this.wis - 10) / 2)))` |
-| Charisme | `= this.cha` | `= choice(floor((this.cha - 10) / 2) >= 0, "+" + string(floor((this.cha - 10) / 2)), string(floor((this.cha - 10) / 2)))` |
+| Caractéristique | Valeur        | Modificateur                                                                                                                 |
+| --------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Force           | `= this.str`  | `= choice(floor((this.str - 10) / 2) >= 0, "+" + string(floor((this.str - 10) / 2)), string(floor((this.str - 10) / 2)))`    |
+| Dextérité       | `= this.dex`  | `= choice(floor((this.dex - 10) / 2) >= 0, "+" + string(floor((this.dex - 10) / 2)), string(floor((this.dex - 10) / 2)))`    |
+| Constitution    | `= this.con`  | `= choice(floor((this.con - 10) / 2) >= 0, "+" + string(floor((this.con - 10) / 2)), string(floor((this.con - 10) / 2)))`    |
+| Intelligence    | `= this.inte` | `= choice(floor((this.inte - 10) / 2) >= 0, "+" + string(floor((this.inte - 10) / 2)), string(floor((this.inte - 10) / 2)))` |
+| Sagesse         | `= this.wis`  | `= choice(floor((this.wis - 10) / 2) >= 0, "+" + string(floor((this.wis - 10) / 2)), string(floor((this.wis - 10) / 2)))`    |
+| Charisme        | `= this.cha`  | `= choice(floor((this.cha - 10) / 2) >= 0, "+" + string(floor((this.cha - 10) / 2)), string(floor((this.cha - 10) / 2)))`    |
 
 ## Combat
 
 - **Classe d'armure :** `= this.ac`
 - **Points de vie :** `= this.hp` / `= this.max_hp`
-- **Dés de vie :** `= this.hit_dice`
+- **Dés de vie :** `= this.level` `= this.hit_dice`
 - **Vitesse :** `= this.speed` m
 - **Bonus de maîtrise :** `= "+" + string(floor((this.level - 1) / 4) + 2)`
 - **Initiative :** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + string(floor((this.dex - 10) / 2)), string(floor((this.dex - 10) / 2)))`
@@ -104,29 +105,88 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Poings (1d4+3 contondant), Bâton de combat (1d6+3 contondant)
+Arts martiaux - Usage de la dextérité au lieu de la force
+Dague - Finesse légère, lancer (6/18m)
+
+## Maîtrises
+Hachettes, hache d'armes, marteaux légers, marteaux de guerre
+Armes courantes, épée courte
+Outil de forgeron, maçon, brasseur
+Armures légères et intermédiaires
 
 ## Capacités et traits
+Je fus un soldat éclaireur, le meilleur de l'armée.
 
-Arts martiaux, Défense sans armure (CA = 10 + DEX + SAG), Voie de l'Ombre
+Grade militaire - Les soldats encore fidèle à votre ancienne organisation militaire reconnaissent votre autorité et votre influence
+
+Vision dans le noir (18 m)
+
+Résistance Naine - Avantage JS poison, Résistance poison
+
+Connaissance de la pierre - Sur un jet d'histoire lié au travail de la pierre,  Maitrise de la compétence Histoire + 2x bonus maitrise
+
+Défense sans armure - Si pas d'armure ni bouclier, 10 + dex + Sag
+
+- Fidèle
+- Honnête
+- Loyal
+- Empathique
+- Joyeux
+- Naïf 
+- Simplet 
+
+
 
 ## Équipement
 
-Bâton de combat, Équipement de soldat, Insigne militaire, 10 po
+10 Pièces d'or
+Dague
+10 fléchettes
+1 sac à dos
+1 pied de biche
+1 marteau
+10 pitons
+10 torches 
+1 boite d'allume-feu 
+10 jours de rations
+1 gourde d'eau
+15 mètres de corde de chanvre
 
-## Langues
-
-Commun
 
 ## Personnalité
 
-| Aspect | Détail |
-|--------|--------|
-| **Traits** | Je n'hésite jamais face à l'ennemi. |
-| **Idéal** | L'idéal : servir avec honneur. |
-| **Lien** | Mon unité militaire est ma famille. |
-| **Défaut** | Je suis trop brutal en négociation. |
+| Aspect     | Détail                                                                                                 |
+| ---------- | -------------------------------------------------------------------------------------------------------|
+| **Traits** | Je suis toujours poli et respectueux.                                                                  |
+| **Idéal**  | Responsabilité. Je fais ce que je dois faire et j'obéis aux autorités quand elles sont justes (Loyal). |
+| **Lien**   | Mon honneur est ma vie.                                                                                |
+| **Défaut** | J'obéis à la loi, même si elle provoque la misère.                                                     |
 
-## Notes
+## Alliés et organisations
 
-> Zone libre pour notes de session, PV temporaires, effets actifs, etc.
+## Historique du personnage
+Objectif personnel : Le festival ambulant connu sous le nom de Carnaval de Sorcelume fait escale en votre monde une fois tous les 8 ans. Vous gardez le souvenir d'avoir resquillé enfant pour accéder à ces réjouissances. Le temps a rendu ce souvenir nébuleux, pourtant il invoque toujours chez vous un étrange mélange de d'émotions : émerveillement et admiration, mais aussi regret et chagrin. Ce fut au cours de cette première visite que vous avez perdu quelque chose.
+Vous avez perdu votre peluche adorée.
+
+
+Grok est né dans une cité naine fortifiée. Très jeune, il s'est engagé dans l'armée, principalement parce qu'il voulait servir sa cité et protéger les siens.
+
+Mais Grok n'était pas fait pour être un soldat classique. Il était petit même pour un nain, rapide, silencieux et capable de se déplacer sans être remarqué. Il est donc devenu éclaireur.
+
+Au fil du temps, il est devenu l'un des meilleurs éclaireurs de l'armée. Il pouvait passer plusieurs jours seul derrière les lignes ennemies, observer leurs déplacements et revenir avec des informations qui sauvaient des dizaines de vies.
+
+C'est pendant une mission particulièrement dangereuse qu'il a découvert une vieille confrérie de moines pratiquant les arts de l'ombre. Ils lui ont appris à transformer ce qui était autrefois une faiblesse : sa petite taille, sa discrétion, en véritable arme.
+
+Grok a alors développé une philosophie assez particulière :
+« Un bon soldat tue son ennemi. Un grand soldat fait en sorte que son ennemi ne sache jamais qu'il était là. »
+
+Malgré sa fidélité envers l'armée, il décida de se retirer et de consacrer tout son temps à cette confrérie de moines qui était devenue pour lui une véritable famille.
+
+## Description physique
+**Age :** 89 ans
+**Taille :** 1m31
+**Poids :** 75kg
+**Yeux :** Brun foncé
+**Peau :** Brun clair
+**Cheveux :** Chauve
+**Autre :** 

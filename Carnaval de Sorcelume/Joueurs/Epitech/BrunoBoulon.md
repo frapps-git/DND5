@@ -1,39 +1,41 @@
 ---
 type: personnage
-player: "Nicolas"
-class: "Occultiste"
-level: 1
-species: "Drow"
-background: "Noble"
-languages: "Commun"
+player: Nicolas
+class: Occultiste
+level: 2
+species: Drow
+background: Noble
+languages: Commun, Elfique, Infernal
 str: 9
 dex: 14
-con: 7
-inte: 12
-wis: 16
+con: 14
+inte: 7
+wis: 12
 cha: 16
-ac: 12
-max_hp: 6
+ac: 14
+max_hp: 17
 hp: 6
-hit_dice: "1d8"
+hit_dice: d8
 speed: 9
 saves:
   - Sagesse
   - Charisme
 skills:
-  - Arcanes
-  - Tromperie
+  - Arcane
   - Histoire
+  - Religion
+  - Perception
   - Persuasion
 expertise:
-  -
-groupe: "Epitech"
+  - 
+groupe: Epitech
+alignement: Loyal bon
 ---
-# BrunoBoulon
+# Bruno Boulon, seigneur de l'Aile Noire
 
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
-*Joueur : Nicolas*
+*Joueur : `= this.player`*
 
 ## Caractéristiques
 
@@ -50,7 +52,7 @@ Niveau `= this.level` · `= this.species` · `= this.class` · `= this.backgroun
 
 - **Classe d'armure :** `= this.ac`
 - **Points de vie :** `= this.hp` / `= this.max_hp`
-- **Dés de vie :** `= this.hit_dice`
+- **Dés de vie :** `= this.level` `= this.hit_dice`
 - **Vitesse :** `= this.speed` m
 - **Bonus de maîtrise :** `= "+" + string(floor((this.level - 1) / 4) + 2)`
 - **Initiative :** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + string(floor((this.dex - 10) / 2)), string(floor((this.dex - 10) / 2)))`
@@ -104,29 +106,120 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Déflagration ténébreuse (1d10 force, 36 m), Dague (1d4 perforant)
+Epée courte - Finesse, légère
+Dague - Finesse, légère, lancer (6/18m)
+
+## Maîtrises
+1 Type de jeu
+Armures légères
+Armes courantes
 
 ## Capacités et traits
+Apanage de la noblesse - Les gens sont enclins à penser le meilleur de vous, vous êtes le bienvenu dans la haute société, les gens supposent que vous avez le droit d'être là où vous êtes
+Vous obtenez une audience avec un noble local si vous avez besoin
 
-Mécène : Archifée, Sort de pacte, Sorts d'occultiste (2/repos court)
+Vision dans le noir - 36m
+
+Ascendance féérique - Avantage JS contre les effets charme, la magie ne peut pas vous endormir
+
+Transe - Les elfes n'ont pas besoin de dormir, ils méditent profondément 4h par jour (équivalent repos long)
+
+Sensibilité au soleil - Desavantage aux jets d'attaques et Perception basé sur la vue quand vous êtes exposé au soleil
+
+Patron d'outremonde - Archifée
+
+Présence féerique - Projter la présence des fées (A) Toute créature dans un cube de 3m autour de vous JS de sag, sinon charmé ou effrayé selon votre choix a chaque repos court
+
+## Sorts
+### Caractéristique d'incantation
+**DD de sauvegarde des sorts** = `$= 8 + Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
+**Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
+### Emplacement de sorts :
+**Niveau 0**
+- Lumières dansantes (A,V,S,M,Concentration)
+- Décharge occulte (A,V,S)
+- Illusion mineure (A,S,M)
+
+**Niveau 1**
+<input type="checkbox">
+- [ ] Représailles infernales (RA,V,S)
+- [ ] Tentacules de Hadar (A,V,S)
+
+### Sorts :
+Nombre de Sorts préparés :  `= floor((this.cha - 10) / 2)+floor(this.cha / 2)`
 
 ## Équipement
 
-Dague, Composantes de sorts, Habits nobles, Signet familial, 25 po
+25 Pièces d'or
+Epee courte
+Focaliseur arcanique
+Armure de cuir
+Deux dagues
+Vêtement fin
+1 chevalière
+1 lettre de noblesse
+1 coffre
+2 étuis à cartes ou parchemins
+des vêtements fins
+1 bouteille d'encre
+1 plume d'écriture
+1 lampe
+2 flasques d'huile
+5 feuilles de papier
+1 flacon de parfum
+de la cire à cacheter 
+du savon
 
-## Langues
-
-Commun
 
 ## Personnalité
 
-| Aspect | Détail |
-|--------|--------|
-| **Traits** | Je juge les gens sur leur valeur, pas leur naissance. |
-| **Idéal** | Noblesse oblige — pouvoir implique responsabilité. |
-| **Lien** | Mon patronne archifée me doit quelque chose. |
-| **Défaut** | Je cache mes émotions derrière une façade froide. |
+| Aspect     | Détail                                                                                                        |
+| ---------- | -------------------------------------------------------------------------------------------------------       |
+| **Traits** | Sang froid / Rien ne peut ébranler mon optimisme désabusé, blasé de sa situation avec le démon                |
+| **Idéal**  | La vérité ne doit jamais être dissimulé                                                                       |
+| **Lien**   | Je veux détruire le pacte qui lie le démon à ma famille                                                       |
+| **Défaut** | Je suis obsédé par le fait de détruire ce pacte                                                               |
 
-## Notes
+## Alliés et organisations
 
-> Zone libre pour notes de session, PV temporaires, effets actifs, etc.
+## Historique du personnage
+
+Objectif personnel : Le festival ambulant connu sous le nom de Carnaval de Sorcelume fait escale en votre monde une fois tous les 8 ans. Vous gardez le souvenir d'avoir resquillé enfant pour accéder à ces réjouissances. Le temps a rendu ce souvenir nébuleux, pourtant il invoque toujours chez vous un étrange mélange de d'émotions : émerveillement et admiration, mais aussi regret et chagrin. Ce fut au cours de cette première visite que vous avez perdu quelque chose.
+Vous avez perdu votre capacité à écrire de manière lisible. Il faut lancer le sort compréhension des langues pour le déchiffrer. De plus, vous êtes affublé d'une seconde malédiction : tu ne peux pas ouvrir une porte sans y frapper auparavant.
+
+La Maison Valemyr est une ancienne famille noble elfique, respectée pour sa richesse, son influence et son savoir.
+ 
+Pendant des siècles, ses membres ont prospéré alors que d'autres lignées disparaissaient. Les Valemyr attribuaient cette réussite à leur intelligence et à leur sens politique.
+ 
+La vérité était différente.
+ 
+Il y a plusieurs centaines d'années, un ancêtre conclut un marché avec une puissante entité infernale. En échange de protection et de prospérité, la famille accepta qu'à chaque génération un héritier porte une partie du pacte.
+ 
+Le contrat fut dissimulé, oublié par la plupart des membres de la famille.
+ 
+Jusqu'à toi.
+ 
+À l'âge adulte, des phénomènes étranges commencèrent à apparaître :
+ 
+rêves d'une bibliothèque infinie remplie de contrats ;
+voix murmurant ton nom ;
+pouvoirs surgissant lors de situations de stress ;
+symbole brûlant parfois sur ta peau.
+ 
+Tes parents connaissent l'existence du pacte mais refusent d'en parler.
+ 
+Tu as quitté le domaine familial pour comprendre la vérité et découvrir s'il est possible de rompre la dette qui pèse sur ta lignée.
+ 
+Noble éduqué + humour noir + arrogance légère + refus d'être victime du pacte.
+
+## Description physique
+**Age :** 119 ans
+**Taille :** 1m65
+**Poids :** 60kg
+**Yeux :** Yeux violets (voit bien dans le soleil)
+**Peau :** 
+**Cheveux :** bleus
+**Autre :** 
+- Tatouage du dos - ailes de dragons
+- Manque une oreille (tah Van Gogh)
+- 1 épée que j'ai forgée moi même

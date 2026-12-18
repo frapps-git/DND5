@@ -30,7 +30,7 @@ expertise:
 groupe: Table n°1
 alignement: Loyal bon
 ---
-# Gronk le chanceux
+# Edwin de Togr
 
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 

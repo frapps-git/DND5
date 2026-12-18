@@ -31,7 +31,7 @@ expertise:
 groupe: Table n°1
 alignement: Neutre bon
 ---
-# Gronk le chanceux
+# Elendil de Tyr
 
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 

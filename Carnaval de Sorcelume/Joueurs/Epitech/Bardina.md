@@ -2,38 +2,41 @@
 type: personnage
 player: Santiago
 class: Barde
-level: 1
+level: 2
 species: Drow
 background: Enfant des rues
-languages: Commun
-str: 9
-dex: 14
-con: 10
-inte: 12
-wis: 11
+languages: Commun, Elfique
+str: 5
+dex: 17
+con: 16
+inte: 10
+wis: 12
 cha: 17
-ac: 11
-max_hp: 9
-hp: 9
-hit_dice: 1d8
+ac: 14
+max_hp: 11
+hp: 11
+hit_dice: d8
 speed: 9
 saves:
   - Dextérité
   - Charisme
 skills:
-  - Représentation
-  - Persuasion
+  - Escamotage
+  - Discretion
+  - Perception
   - Tromperie
-  - Discrétion
+  - Intimidation
+  - Persuasion
 expertise:
-  - 
+
 groupe: Epitech
+alignement: Chaotique mauvais
 ---
 # Bardina
 
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
-*Joueur : Santiago*
+*Joueur : `= this.player`*
 
 ## Caractéristiques
 
@@ -50,7 +53,7 @@ Niveau `= this.level` · `= this.species` · `= this.class` · `= this.backgroun
 
 - **Classe d'armure :** `= this.ac`
 - **Points de vie :** `= this.hp` / `= this.max_hp`
-- **Dés de vie :** `= this.hit_dice`
+- **Dés de vie :** `= this.level` `= this.hit_dice`
 - **Vitesse :** `= this.speed` m
 - **Bonus de maîtrise :** `= "+" + string(floor((this.level - 1) / 4) + 2)`
 - **Initiative :** `= choice(floor((this.dex - 10) / 2) >= 0, "+" + string(floor((this.dex - 10) / 2)), string(floor((this.dex - 10) / 2)))`
@@ -102,33 +105,115 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 } // fin du else
 ```
 
-
-
 ## Armes
 
-Dague (1d4 perforant, Contact), Arbalète de poing (1d6 perforant, 18/36 m)
+Rapière - Finesse
+Dague - Finesse, légère, lancer (6/18m)
+Arbalète légère - Portée 24/96m
+
+## Maîtrises
+Luth et Lyre
+Kit de déguisement
+outil de voleur
+Armes courantes, épée longue, épée courte, rapière
+Armures légères
 
 ## Capacités et traits
+Secret de la ville - Vous connaissez les ruelles secrètes, vous vous déplacez à toute vitesse dans les cités, des passages que d'autres rateraient. Hors combat, vous vous déplacez 2x plus vite en ville
 
-Inspiration bardique (1d6), Maîtrise des armures légères, Maîtrise de 3 instruments
+Vision dans le noir - 36m 
+
+Ascendance féérique - Avantage JS contre les effets charme, la magie ne peut pas vous endormir
+
+Transe - Les elfes n'ont pas besoin de dormir, ils méditent profondément 4h par jour (équivalent repos long)
+
+Sensibilité au soleil - Desavantage aux jets d'attaques et Perception basé sur la vue quand vous êtes exposé au soleil
+
+Inspiration bardique - dans un rayon de 18 mètres autour de vous et qui peut vous entendre. Cette créature gagne un dé d'Inspiration bardique (d6). Une fois dans les 10 minutes suivantes, la créature peut lancer le dé et ajouter le nombre obtenu à un jet de caractéristique, d'attaque ou de sauvegarde qu'elle vient de faire.
+
+## Sorts
+### Caractéristique d'incantation
+**DD de sauvegarde des sorts** = `$= 8 + Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
+**Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
+### Emplacement de sorts :
+**Niveau 0**
+- Lumières dansantes (A,V,S,M,Concentration)
+- Moquerie cruelle (A,V)
+- Prestidigitation (A,V,S)
+
+**Niveau 1**
+<input type="checkbox"> <input type="checkbox"> 
+- [ ] Mot de guérison (AB,V)
+- [ ] Fou rire de Tasha (A,V,S,M,Concentration)
+- [ ] Vague tonnante (A,V,S)
+- [ ] Lueurs féeriques (A,V)
 
 ## Équipement
 
-Luth, Dague, Habit de scène, 15 po
+10 Pièces d'or
+Armure de cuir
+1 petit couteau
+1 carte de la ville dans laquelle vous avez grandi
+1 souris domestiquée
+1 souvenir de vos parents
+des vêtements communs
+1 sac à dos
+1 sac de couchage
+1 gamelle
+1 boite d'allume-feu
+10 torches
+10 jours de rations
+1 gourde d'eau
+15 mètres de corde de chanvre
+Rapière
+Arbalète légère
+20 carreaux
 
-## Langues
-
-Commun
 
 ## Personnalité
 
-| Aspect | Détail |
-|--------|--------|
-| **Traits** | Je dis crûment ce que je pense. Les faibles doivent s'élever. |
-| **Idéal** | Le changement est dans la nature des choses. |
-| **Lien** | Je veux aider ceux qui souffrent comme j'ai souffert. |
-| **Défaut** | Je ne fais confiance à personne. |
+| Aspect     | Détail                                                                                                                              |
+| ---------- | -------------------------------------------------------------------------------------------------------                             |
+| **Traits** | Les faibles doivent s'élever, et les élites et les puissants doivent être mis à terre. Le changement est dans la nature des choses. |
+| **Idéal**  | Je dis crûment ce que les autres insinuent ou cachent.                                                                              |
+| **Lien**   | J'ai échappé à mon sort en volant une personne très importante, et je suis recherché pour cela.                                     |
+| **Défaut** | suis recherché pour cela. L'or me paraît être une énorme quantité d'argent, et je ferai n'importe quoi pour                         |
 
-## Notes
+## Alliés et organisations
+Mes Ennemis : Le Syndicat et le Noble Spolié
 
-> Zone libre pour notes de session, PV temporaires, effets actifs, etc.
+Pour récupérer ce que le Carnaval de Sorcelume m'avait volé dans mon enfance — mon précieux sens de l'orientation —, j'ai dû me salir les mains. J'ai passé un accord avec le Syndicat des Objets Trouvés : je leur ramenais l'Astrolabe de Sorcelume, un artefact inestimable dérobé à une cible richissime, et en échange, ils me rendaient mon nord. Ces escrocs ont cru pouvoir me doubler dans une ruelle pour récupérer l'objet sans payer. J'ai fui avec l'Astrolabe, mais le noble que j'ai détroussé a répliqué en mettant un contrat très lucratif sur ma tête.
+
+L'Ombre du Contrat (Le lien futur avec Kao'Mo) (Note HRP pour le début de la campagne) : Ce contrat d'assassinat a atterri entre les mains de la redoutable guilde de La Main Noire. Je l'ignore encore, mais un assassin drow cynique nommé Kao'Mo a vu passer mon dossier. Il a récemment quitté cette guilde de son plein gré et sans être traqué par son ancien maître. En tant qu'électron libre qui ne travaille jamais gratuitement, lorsqu'il croisera ma route, il connaîtra déjà mon visage et le prix de ma vie. Reste à savoir si, face à moi, il choisira d'exécuter le contrat ou s'il calculera que je vaux bien plus vivante.
+
+Le Bouclier Social :
+Si je manie la tromperie et les faux-semblants avec l'aisance d'une seconde nature face au reste du monde, je fais preuve d'une franchise absolue, voire brutale, envers mes alliés. Je dis crûment ce que les autres insinuent ou cachent. J'use de mon éloquence et de ma force de persuasion pour captiver les figures d'autorité et monopoliser l'attention, offrant ainsi une couverture inestimable à mes compagnons d'infortune qui préfèrent opérer dans l'ombre.
+
+Mépris de la Haute :
+Les faibles doivent s'élever, et je suis intimement persuadée que les élites et les puissants doivent être mis à terre. Face à la noblesse ou à toute figure d'autorité arrogante, mon mépris est viscéral : je ne puis réfréner les sarcasmes cinglants ni m'empêcher de souligner leurs innombrables hypocrisies avec un plaisir non dissimulé.
+
+L'Instinct des Ruelles :
+Mon passé d'enfant des rues a forgé en moi un instinct de survie particulièrement aiguisé. Je déchiffre les bas-fonds et leurs murmures comme un livre ouvert ; un simple coup d'oeil me suffit pour identifier les receleurs, démasquer les tire-laines ou repérer l'issue de secours la plus discrète dans les bouges les plus malfamés.
+
+L'Écorché d'Ombre (Tatouage) :
+Mon bras gauche est marqué, de l'épaule jusqu'au coude, par un imposant tatouage tracé à l'encre drow, d'un noir abyssal qui semble absorber la lumière. L'oeuvre, d'une précision anatomique troublante, épouse les lignes de force de mon membre et révèle, de manière allégorique et ténébreuse, la musculature sous-jacente.
+
+Le Fardeau de l'Astrolabe :
+L'Astrolabe de Sorcelume est mon fardeau autant que mon trésor, et je le garde précieusement dissimulé au fond de mon paquetage. Cette obsession a fait naître en moi une paranoïa lancinante, se traduisant par un besoin irrépressible : je palpe frénétiquement mon sac à intervalles réguliers pour m'assurer que l'artefact ne m'a pas échappé.
+
+La Phobie du Nord :
+Le Carnaval de Sorcelume m'a arraché ma capacité à m'orienter dans l'espace. Quiconque me demande son chemin ou ose me suggérer avec désinvolture de « marcher vers le nord » ravive une plaie béante, déclenchant instantanément en moi un violent tourment où se mêlent l'angoisse, une colère sourde et un chagrin amer.
+
+## Historique du personnage
+Objectif personnel : Le festival ambulant connu sous le nom de Carnaval de Sorcelume fait escale en votre monde une fois tous les 8 ans.
+Vous gardez le souvenir d'avoir resquillé enfant pour accéder à ces réjouissances. Le temps a rendu ce souvenir nébuleux, pourtant il invoque toujours chez vous un étrange mélange de d'émotions : émerveillement et admiration, mais aussi regret et chagrin. Ce fut au cours de cette première visite que vous avez perdu quelque chose.
+Vous avez perdu votre capacité à vous orienter dans l'espace et à trouver le nord.
+
+## Description physique
+**Age :** 185 ans
+**Taille :** 1m65
+**Poids :** 55kg
+**Yeux :** Violet
+**Peau :** Noir pâle
+**Cheveux :** Blanc argenté
+**Autre :** 
