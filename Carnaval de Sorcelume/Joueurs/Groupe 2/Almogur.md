@@ -105,7 +105,7 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Dague - Finesse, légère, lancer (6/18m)
+[[Armes|Dague]] - Finesse, légère, lancer (6/18m)
 
 ## Maîtrises
 Armes courantes
@@ -125,15 +125,15 @@ Repos court nécessaire pour récupérer les emplacements de sorts
 **Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 ### Emplacement de sorts :
 **Niveau 0**
-- Lueur féeriques
-- Sommeil
-- décharge occulte
-- protection contre les armes
+- [[Sorts/Lueurs-feeriques|Lueurs-feeriques]]
+- [[Sorts/Sommeil|Sommeil]]
+- [[Sorts/Decharge-occulte|Decharge-occulte]]
+- [[Protection-contre-les-armes]]
 
 **Niveau 1**
 <input type="checkbox">
-- [ ] maléfice (C,VSM)
-- [ ] tentacules de Hadar (VS)
+- [ ] [[Sorts/Malefice|Malefice]] (C,VSM)
+- [ ] [[Sorts/Tentacules-de-Hadar|Tentacules-de-Hadar]] (VS)
 
 ### Sorts :
 Nombre de Sorts préparés :  `= floor((this.cha - 10) / 2)+floor(this.cha / 2)`

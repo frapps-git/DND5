@@ -1,37 +1,36 @@
 ---
 type: personnage
-player: Elena
-class: Guerrier
-level: 4
-species: Elfe Sylvestre
-background: Héros du peuple
-languages: Nain, Commun, Elfique, Halfelin
-str: 13
-dex: 17
-con: 14
-inte: 10
+player: Fanny
+class: Moine
+level: 3
+species: Hiboulin
+background: Sauvageonne
+languages: Hiboulin, Commun
+str: 12
+dex: 15
+con: 15
+inte: 11
 wis: 13
 cha: 8
-ac: 14
-max_hp: 34
-hp: 34
-hit_dice: d10
-speed: 10.5
+ac: 13
+max_hp: 20
+hp: 12
+hit_dice: d8
+speed: 15
 saves:
   - Force
-  - Constitution
+  - Dextérité
 skills:
   - Acrobaties
-  - Histoire
-  - Dressage
+  - Athlétisme
+  - Perspicacité
   - Survie
-  - Perception
 expertise:
   - 
-groupe: Table n°1
+groupe: Groupe 2
 alignement: Neutre bon
 ---
-# Gronk le chanceux
+# Galathé
 
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
@@ -106,92 +105,109 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Arc long - 1d8 perforant, guerre, Munitions (portée 45 m/180 m), lourde, à deux mains
-Épée à deux mains - 2d6 tranchant, guerre, Lourde, à deux mains
-
+Coup de poing 
+[[Armes|Bâton]] - 1d6 contondant, Polyalente (1d8)
 ## Maîtrises
-Armures : toutes les armures, boucliers 
-Armes : armes courantes, armes de guerre
-Elfe - Maîtrise des épées (longues et courtes) et des arcs (longs et courts)
+Hiboulin :
+- Vision dans le noir
+- Perception de la magie
+- Vol agile
+- Plumage silencieux.
+
+
+Moine :
+- Défense sans armure
+- Arts martiaux
+- Déplacement sans armure
+- Tradition monastique, Parade de projectiles
+- Défense patiente
+- Déluge de coups
+- Déplacement aérien
+- Déplacement sans armure
+- Parade de projectiles
+ 
+Moine de la voie des 4 éléments
+- Harmonisation élémentaire
+- Poing de l'air comprimé
+ 
 
 ## Capacités et traits
-- Vision dans le noir
-- Ascendance féerique
-- Transe
-- Cachette naturelle
-- Second souffle
-- fougue : action supplémentaire
-- Critique amélioré : critique sur 19 ou 20
-- Archerie +2 attaque a distance
-- Archer acranique
-Une fois par tour, lorsque vous décochez une flèche d'un arc court ou d'un arc long dans le cadre de l'action Attaquer, vous pouvez appliquer une de vos options de Tir arcanique à cette flèche. Vous décidez d'utiliser l'option lorsque la flèche touche une créature, sauf si l'option n'implique pas un jet d'attaque. Vous avez deux utilisations de cette capacité, et vous récupérez toutes les utilisations dépensées lorsque vous terminez un repos court ou long.
-
-- Flèche agrippante. 
-Quand cette flèche rencontre sa cible, une magie d'invocation crée des ronces épineuses qui s'enroulent autour de la cible. La créature touchée par la flèche subit 2d6 dégâts de poison supplémentaires, sa vitesse est réduite de 3 mètres, et elle subit 2d6 dégâts tranchants la première fois de chaque tour si elle se déplace de 30 cm ou plus sans se téléporter. La cible ou toute autre créature qui peut l'atteindre peut utiliser son action pour essayer d'enlever les ronces, ce qui nécessite un jet de Force (Athlétisme) réussi contre le DD du jet de sauvegarde de votre Tir arcanique. Sinon, les ronces perdurent pendant 1 minute ou jusqu'à ce que vous utilisiez cette option de nouveau. Les dégâts de poison et tranchants augmentent à 4d6 lorsque vous atteignez le niveau 18 dans cette classe.
-
-- Flèche chercheuse. 
-Utilisant une magie divinatoire, vous donnez à votre flèche la possibilité de chercher une cible. Lorsque vous utilisez cette option, vous ne lancez pas de jet d'attaque pour l'attaque. Au lieu de cela, choisissez une créature que vous avez vue au cours la dernière minute écoulée. La flèche vole vers cette créature, contourne les angles si nécessaire, et ignore les abris partiels (50 %) ou importants (75 %). Si la cible est à portée de l'arme et qu'il y a un chemin assez large pour que la flèche l'atteigne, la cible doit faire un jet de sauvegarde de Dextérité. Sinon, la flèche disparaît une fois qu'elle a atteint sa portée. En cas d'échec au jet de sauvegarde, la cible subit les dégâts normaux de la flèche, plus 1d6 dégâts de force supplémentaires, et vous apprenez l'emplacement actuel de la cible. En cas de réussite, la cible ne prend que la moitié de ces dégâts et vous n'apprenez pas son emplacement. Les dégâts de la force augmentent à 2d6 lorsque vous atteignez le niveau 18 dans cette classe.
-
-
-- Parle avec les animaux
+ki :
+<input type="checkbox"> <input type="checkbox"> <input type="checkbox"> 
+Origine : trappeur
+Capacité : Éternel vagabond
+Vous avez une excellente mémoire en ce qui concerne les cartes et la géographie, et vous pouvez toujours vous rappeler de la configuration générale d'un terrain, d'une agglomération ou d'autres agencements autour de vous. De plus, vous pouvez trouver de la nourriture et de l'eau fraîche pour vous même et jusqu'à 5 autres personnes chaque jour, à condition que la terre offre des baies, du petit gibier, de l'eau, etc.
+ 
+Défense patiente :Vous pouvez dépenser 1 point ki pour utiliser l'action Esquiver via une action bonus au cours de votre tour.
+ 
+Déluge de coups: Immédiatement après avoir utilisé une action Attaquer au cours de votre tour, vous pouvez dépenser 1 point ki pour effectuer deux attaques à mains nues via une action bonus.
+ 
+Déplacement aérien: Vous pouvez dépenser 1 point ki pour utiliser l'action Se Désengager ou l'action Foncer via une action bonus au cours de votre tour, de plus votre distance de saut est doublée pour le tour.
+ 
+Parade de projectiles: réaction pour dévier ou attraper les projectiles lorsque vous êtes touché lors d'une attaque à distance avec une arme. Lorsque vous choisissez d'utiliser la parade de projectiles, les dégâts que vous subissez de l'attaque sont réduits de 1d10 + votre modificateur de Dextérité + votre niveau de moine. Si vous réduisez les dégâts à 0, vous pouvez attraper le projectile s'il est suffisamment petit pour que vous puissiez le tenir à une main et si bien sûr vous avez une main de libre. Si vous attrapez le projectile de cette façon, vous pouvez dépenser 1 point ki pour effectuer une attaque à distance avec cette arme ou cette munition (portée 6/18 mètres) ; cette attaque fait partie de votre réaction. Vous effectuez cette attaque avec votre bonus de maîtrise, que vous maîtrisiez ou non l'arme en question, et le projectile compte comme une arme de moine pour cette attaque.
+ 
+Poing de l'air. Vous pouvez créer un souffle d'air compact qui frappe tel un gigantesque poing. Par une action, vous pouvez dépenser 2 points ki et choisir une créature dans les 9 mètres autour de vous. Cette créature doit effectuer un jet de sauvegarde de Force. Si elle l'échoue, la créature subit 3d10 dégâts contondants, ainsi que 1d10 dégâts contondants pour chaque point ki supplémentaire que vous dépensez, et vous pouvez repousser la créature sur 6 mètres et la jeter à terre. Si elle réussit son jet de sauvegarde, la créature ne subit que la moitié des dégâts, et n'est ni repoussée ni mise à terre.
 
 ## Sorts
 ### Caractéristique d'incantation
-**DD de sauvegarde des sorts** = `$= 8 + Math.floor((dv.current().inte - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
-**Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().inte - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
+**DD de sauvegarde des sorts** = `$= 8 + Math.floor((dv.current().wis - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
+**Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().wis - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 ### Emplacement de sorts :
 **Niveau 0**
-- Prestidigitation
+- [[Prestidigitation]]
 
 ## Équipement
 
-- 120 Pièces d'or
-- Armure de cuir
-- Arc long
-- 20 flèches
-- Epée à deux mains
-- Sac à dos
+- un bâton
+- 10 fléchettes
+- Le reçu d'un dépôt de banque dans une ville lointaine
+- Sac a dos
 - Sac de couchage
-- Gamelle
+- Violon
+- gamelle
 - Boite à amadou
 - 10 torches
 - 10 jours de rations
-- Outre
-- Corde de chanvre, 15m
-- Pelle
-- Pot en fer
-- Vêtements ordinaires
-- Sacoche
+- une outre
+- 15m de corde de chanvre
+ - un piège à mâchoires
+- un trophée d'animal que vous avez tué
+- des vêtements de voyage
+- billets
+- sac de truffes
+- ailes de papillons de sorcelume
+- boule à facette
 
 
 ## Personnalité
 
-| Aspect     | Détail                                                                                                        |
-| ---------- | -------------------------------------------------------------------------------------------------------       |
-| **Traits** |                                    |
-| **Idéal**  |                                                 |
-| **Lien**   |         |
-| **Défaut** |                                                           |
+| Aspect     | Détail                                                                                                                          |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **Traits** | Je ramasse toujours ce qui traîne, jouant distraitement avec, et parfois les cassant accidentellement.                          |
+| **Idéal**  | Honneur. Si je me déshonore, je déshonore l'ensemble de ma tribu (Loyal).                                                       |
+| **Lien**   | Ma famille, mon clan ou ma tribu sont les choses les plus importantes dans ma vie, même lorsqu'ils sont loin de moi.            |
+| **Défaut** | Je me rappelle de toutes les injures que j'ai reçues, et nourris une haine silencieuse envers tous ceux qui m'ont fait du tort. |
 
 ## Alliés et organisations
 
 ## Historique du personnage
 
 Objectif personnel : Le festival ambulant connu sous le nom de Carnaval de Sorcelume fait escale en votre monde une fois tous les 8 ans. Vous gardez le souvenir d'avoir resquillé enfant pour accéder à ces réjouissances. Le temps a rendu ce souvenir nébuleux, pourtant il invoque toujours chez vous un étrange mélange de d'émotions : émerveillement et admiration, mais aussi regret et chagrin. Ce fut au cours de cette première visite que vous avez perdu quelque chose.
-Vous avez perdu votre capacité à écrire de manière lisible. Il faut lancer le sort compréhension des langues pour le déchiffrer.
+Vous avez perdu votre sens de l'orientation, et depuis il t'es impossible d'ouvrir une porte sans toquer.
 
-Votre famille vivait dans le village prospère d'Arbrefoudre, à l'est de la cité de Padhiver et en lisière du bois de Padhiver. Quand le Mont Chaudenow est entré en éruption, il y a trente ans, vos parents ont fui les lieux. Votre famille erra ensuite de village en village de la région pour gagner sa croûte comme elle le pouvait.
-Votre historique à grandement façonné votre personnage. Vous avez appris les langues de diverses cultures. Votre maitrise des compétences Dressage et Survie reflète aussi votre parcours dans le monde naturel, à côtoyer la faune.
-Vous avez passé ces dernières années à Padhiver dans les chantiers navals des quais affairés. A vos yeux et à ceux de votre entourage, il est pourtant clair que votre destin est ailleurs. Vous avez naguère tenu tête à un capitaine de navire violent, suscitant l'admiration des autres débardeurs. Un jour, vous vous accomplirez, vous serez une légende.
+Originaire d’une île appelée port du temps où se trouve un monastère owlin qui a pour but de protéger les secrets des arts martiaux anciens des hommes oiseaux. 
+A l’occasion de ses 120 ans elle est partie en expédition avec son père (rite de passage à l’âge adulte) 
+Un jour durant cette expédition elle et son père ont été frappés par une tempête et des bandits ont profité de l’occasion pour les attaquer, souhaitant leur dérober force et leurs techniques secrètes. 
+A son réveil Galathé était seule et a retrouvé l’apparence d’une enfant. Vulnérable et n’ayant aucune idée d’où elle était, elle est partie à la recherche des bandits à l’origine de l’attaque dans l’espoir de retrouver son apparence et peut-être son père. 
+ 
+Aime : le thé 
+Déteste : les brutes
 
 ## Description physique
-**Age :** 119 ans
-**Taille :** 1m65
-**Poids :** 60kg
-**Yeux :** Yeux violets (voit bien dans le soleil)
-**Peau :** 
-**Cheveux :** bleus
+**Age :** 21 ans
+**Taille :** 1m40
+**Poids :** 27 kg
+**Yeux :** marrons
+**Peau :** Plumes
+**Cheveux :** Blanches et marrons
 **Autre :** 
-- Tatouage du dos - ailes de dragons
-- Manque une oreille (tah Van Gogh)
-- 1 épée que j'ai forgée moi même

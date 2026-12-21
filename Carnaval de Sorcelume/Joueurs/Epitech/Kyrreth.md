@@ -106,10 +106,10 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Epee longue - polyvalent (1d10)
-Fouet - Finesse, allonge (+1.5m)
-Dague - Finesse, légère, lancer (6/18m)
-Souffle - action DD 8 + Mod Const + Maitrise 2d6 dégâts
+[[Armes|Epee longue]] - polyvalent (1d10)
+[[Armes|Fouet]]- Finesse, allonge (+1.5m)
+[[Armes|Dague]] - Finesse, légère, lancer (6/18m)
+[[Armes|Souffle]] - action DD 8 + Mod Const + Maitrise 2d6 dégâts
 
 ## Maîtrises
 
@@ -143,16 +143,16 @@ Châtiment divin
 **Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 ### Emplacement de sorts :
 **Niveau 0**
-- Prestidigitation
-- Main du mage
-- Poigne électrique
-- Rayon de givre
+- [[Prestidigitation]]
+- [[Main du mage]]
+- [[Poigne-electrique]]
+- [[Rayon-de-givre]]
 - Réparation
 
 **Niveau 1**
 <input type="checkbox"> <input type="checkbox"> 
-- [ ] Soin
-- [ ] Châtiment courroucés
+- [ ] [[Soins]]
+- [ ] [[Chatiment-de-courroux]]
 
 ### Sorts :
 Nombre de Sorts préparés :  `= floor((this.cha - 10) / 2)+floor(this.cha / 2)`

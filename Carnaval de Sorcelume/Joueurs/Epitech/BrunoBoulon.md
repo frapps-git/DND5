@@ -36,7 +36,7 @@ alignement: Loyal bon
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
 *Joueur : `= this.player`*
-
+![[Pasted image 20261221110151.png]]
 ## Caractéristiques
 
 | Caractéristique | Valeur        | Modificateur                                                                                                                 |
@@ -106,8 +106,8 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Epée courte - Finesse, légère
-Dague - Finesse, légère, lancer (6/18m)
+[[Armes|Epée courte]] - Finesse, légère
+[[Armes|Dague]] - Finesse, légère, lancer (6/18m)
 
 ## Maîtrises
 1 Type de jeu
@@ -136,14 +136,14 @@ Présence féerique - Projter la présence des fées (A) Toute créature dans un
 **Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 ### Emplacement de sorts :
 **Niveau 0**
-- Lumières dansantes (A,V,S,M,Concentration)
-- Décharge occulte (A,V,S)
-- Illusion mineure (A,S,M)
+- [[Lumieres-dansantes]] (A,V,S,M,Concentration)
+- [[Decharge-occulte]] (A,V,S)
+- [[Illusion-mineure]] (A,S,M)
 
 **Niveau 1**
 <input type="checkbox">
-- [ ] Représailles infernales (RA,V,S)
-- [ ] Tentacules de Hadar (A,V,S)
+- [ ] [[Represailles-infernales]] (RA,V,S)
+- [ ] [[Tentacules-de-Hadar]] (A,V,S)
 
 ### Sorts :
 Nombre de Sorts préparés :  `= floor((this.cha - 10) / 2)+floor(this.cha / 2)`

@@ -37,7 +37,7 @@ alignement: Chaotique neutre
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
 *Joueur : `= this.player`*
-
+![[Pasted image 20261221110303.png]]
 ## Caractéristiques
 
 | Caractéristique | Valeur        | Modificateur                                                                                                                 |
@@ -107,8 +107,8 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Dague - Finesse, légère, lancer (6/18m)
-Arc court - A deux mains, (24/96m)
+[[Armes|Dague]] - Finesse, légère, lancer (6/18m)
+[[Armes|Arc court]] - A deux mains, (24/96m)
 1 dague + 1
 
 ## Maîtrises
@@ -137,7 +137,7 @@ Ruse - Vous pouvez effectuer une action bonus à chacun de vos tours en combat. 
 
 ## Sorts
 **Niveau 0**
-- Lumières dansantes (A,V,S,M,Concentration)
+- [[Lumieres-dansantes]] (A,V,S,M,Concentration)
 
 
 ## Équipement
@@ -176,6 +176,8 @@ Sac de thé (dispertion magique)
 | **Défaut** | Une personne innocente est en prison pour un crime que j'ai commis. Et je n'ai pas de problème avec cela      |
 
 ## Alliés et organisations
+
+![[Pasted image 20261221110332.png]]
 Une guilde fantôme. Pas de siège connu, pas d'enseigne, pas de membres qui avouent en faire partie. La Main Noire opère dans les villes portuaires du sud depuis des décennies — contrats d'élimination, chantage, disparitions propres. On ne les contacte pas, c'est eux qui viennent te trouver. Leur règle unique et absolue : chaque mission terminée, la moitié pour la guilde. Tu quittes sans permission ? Tu deviens une mission.
 
 Kao'Mo a été recruté par Devrath le Gris, qui a repéré Kao'Mo dans les ruelles d'Athkatla. Un demi-elfe d'une centaine d'années, cheveux argentés, toujours habillé comme un comptable ennuyeux. Il ne tue jamais lui-même, plus maintenant  mais il a formé une trentaine d'assassins en vingt ans et n'en a perdu que deux. Il a vu quelque chose en Kao'Mo que les autres gamins des rues n'avaient pas : pas de la rage, pas du désespoir. Du calcul. Il l'a formé six mois, lui a appris à tomber sans bruit, à doser le poison, à lire une pièce avant d'y entrer.

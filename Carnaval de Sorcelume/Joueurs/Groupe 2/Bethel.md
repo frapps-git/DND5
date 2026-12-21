@@ -105,8 +105,8 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Dague - Finesse, légère, lancer (6/18m)
-Cimeterre, 1d6 tranchant, Finesse, légère, guerre
+[[Armes|Dague]] - Finesse, légère, lancer (6/18m)
+[[Armes|Cimeterre]], 1d6 tranchant, Finesse, légère, guerre
 
 ## Maîtrises
 Maitrise : 
@@ -128,28 +128,28 @@ Transe : les elfes passent 4h dans un état de méditation pour un repos long
 **Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 ### Emplacement de sorts :
 **Niveau 0**
-- Lumières dansantes
-- Fouet epineux
-- Bouffée de poison
+- [[Lumieres-dansantes]]
+- [[Fouet-epineux]]
+- [[Bouffee-de-poison]]
 
 **Niveau 1**
 <input type="checkbox"> <input type="checkbox">
-- [ ] Amitié avec les animaux
-- [ ] Purification nourriture et eau
-- [ ] Baies nourricières
-- [ ] Saut
-- [ ] Soins
-- [ ] Vague tonnante
-- [ ]Charme-personne
-- [ ]Communication avec les animaux
-- [ ]Création ou destruction d'eau
-- [ ]Détection de la magie
-- [ ]Détection du poison et des maladies
-- [ ]Enchevêtrement
-- [ ]Grande foulée
-- [ ]Lueurs féeriques
-- [ ]Mot de guérison
-- [ ]Nappe de brouillard
+- [ ] [[Sorts/Amitie-avec-les-animaux|Amitie-avec-les-animaux]]
+- [ ] [[Purification-de-la-nourriture-et-de-leau]]
+- [ ] [[Baies-nourricieres]]
+- [ ] [[Saut]]
+- [ ] [[Soins]]
+- [ ] [[Vague-tonnante]]
+- [ ] [[Charme-personne]]
+- [ ] [[Communication-avec-les-animaux]]
+- [ ] [[Creation-ou-destruction-deau]]
+- [ ] [[Detection-de-la-magie]]
+- [ ] [[Detection-du-poison-et-des-maladies]]
+- [ ] [[Enchevetrement]]
+- [ ] [[Grande-foulee]]
+- [ ] [[Lueurs-feeriques]]
+- [ ] [[Mot-de-guerison]]
+- [ ] [[Nappe-de-brouillard]]
 
 ### Sorts :
 Nombre de Sorts préparés :  `= floor((this.cha - 10) / 2)+floor(this.cha / 2)`

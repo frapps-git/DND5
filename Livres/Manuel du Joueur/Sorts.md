@@ -36,6 +36,7 @@ tags: [index, sorts]
 - [[Sorts/Poigne-electrique|Poigne électrique]] · *Poigne électrique Évocation* · Ensorceleur, Magicien
 - [[Sorts/Poussiere-detoile|Poussière d'étoile]] · *Poussière d'étoile Évocation* · Barde, Druide
 - [[Sorts/Prestidigitation|Prestidigitation]] · *Prestidigitation Transmutation* · Barde, Ensorceleur, Occultiste, Magicien
+- [[Protection-contre-les-armes]] · *Abjuration* · Barde, Ensorceleur, Occultiste, Magicien
 - [[Sorts/Rayon-de-givre|Rayon de givre]] · *Rayon de givre Évocation* · Ensorceleur, Magicien
 - [[Sorts/Reparation|Réparation]] · *Réparation Transmutation* · Barde, Clerc, Druide, Ensorceleur, Magicien
 - [[Sorts/Resistance|Résistance]] · *Résistance Abjuration* · Clerc, Druide

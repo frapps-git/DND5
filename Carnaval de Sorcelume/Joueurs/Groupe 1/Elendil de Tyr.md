@@ -106,8 +106,8 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Épée courte - 1d6 perforant, guerre, Finesse, légère
-Dague - 1d4 perforant, courant, Finesse, légère, lancer (portée 6 m/18 m)
+[[Armes|Épée courte]] - 1d6 perforant, guerre, Finesse, légère
+[[Armes|Dague]]- 1d4 perforant, courant, Finesse, légère, lancer (portée 6 m/18 m)
 
 ## Maîtrises
 Armures : aucune 
@@ -128,31 +128,31 @@ Ecole de l'évocation
 **Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().inte - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 ### Emplacement de sorts :
 **Niveau 0**
-- Prestidigitation
-- Main du mage
-- Poigne électrique
-- Rayon de givre
-- Réparation
+- [[Sorts/Prestidigitation|Prestidigitation]]
+- [[Main du mage]]
+- [[Sorts/Poigne-electrique|Poigne-electrique]]
+- [[Sorts/Rayon-de-givre|Rayon-de-givre]]
+- [[Sorts/Reparation|Reparation]]
 
 **Niveau 1**
 <input type="checkbox"> <input type="checkbox"> <input type="checkbox"> <input type="checkbox"> 
-- [ ] Armure de mage
-- [ ] Bouclier
-- [ ] Compréhension des langues (rituel)
-- [ ] Détection de la magie (rituel)
-- [ ] Projectile magique
-- [ ] Protection contre le mal et le bien
-- [ ] Rayon empoisonné
-- [ ] Sommeil
-- [ ] Vague tonnante
+- [ ] [[Sorts/Armure-de-mage|Armure-de-mage]]
+- [ ] [[Sorts/Bouclier|Bouclier]]
+- [ ] [[Sorts/Comprehension-des-langues|Comprehension-des-langues]] (rituel)
+- [ ] [[Sorts/Detection-de-la-magie|Detection-de-la-magie]] (rituel)
+- [ ] [[Sorts/Projectile-magique|Projectile-magique]]
+- [ ] [[Sorts/Protection-contre-le-mal-et-le-bien|Protection-contre-le-mal-et-le-bien]]
+- [ ] [[Sorts/Rayon-empoisonne|Rayon-empoisonne]]
+- [ ] [[Sorts/Sommeil|Sommeil]]
+- [ ] [[Sorts/Vague-tonnante|Vague-tonnante]]
 
 **Niveau 2**
 <input type="checkbox"> <input type="checkbox"> <input type="checkbox"> 
-- [ ] Foulée brumeuse
-- [ ] Fracassement
-- [ ] Immobilisation de personne
-- [ ] Invisibilité
-- [ ] Sphère de feu
+- [ ] [[Sorts/Foulee-brumeuse|Foulee-brumeuse]]
+- [ ] [[Sorts/Fracassement|Fracassement]]
+- [ ] [[Sorts/Immobilisation-de-personne|Immobilisation-de-personne]]
+- [ ] [[Sorts/Invisibilite|Invisibilite]]
+- [ ] [[Sorts/Sphere-de-feu|Sphere-de-feu]]
 
 ### Sorts :
 Nombre de Sorts préparés :  `= floor((this.inte - 10) / 2)+floor(this.level / 2)`

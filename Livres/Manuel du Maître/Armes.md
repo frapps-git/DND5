@@ -5,18 +5,18 @@
 
 ### Armes courantes de corps à corps
 
-| Arme | VO | Dégâts | Poids | Prix | Propriétés |
-|---|---|---|---|---|---|
-| Bâton | Quarterstaff | 1d6 contondant | 2 kg | 2 pa | Polyvalente (1d8) |
-| Dague | Dagger | 1d4 perforant | 500 g | 2 po | Finesse, légère, lancer (portée 6 m/18 m) |
-| Gourdin | Club | 1d4 contondant | 1 kg | 1 pa | Légère |
-| Hachette | Handaxe | 1d6 tranchant | 1 kg | 5 po | Légère, lancer (portée 6 m/18 m) |
-| Javeline | Javelin | 1d6 perforant | 1 kg | 5 pa | Lancer (portée 9 m/36 m) |
-| Lance | Spear | 1d6 perforant | 1,5 kg | 1 po | Lancer (portée 6 m/18 m), polyvalente (1d8) |
-| Marteau léger | Light hammer | 1d4 contondant | 1 kg | 2 po | Légère, lancer (portée 6 m/18 m) |
-| Masse d'armes | Mace | 1d6 contondant | 2 kg | 5 po | Aucune |
-| Massue | Greatclub | 1d8 contondant | 5 kg | 2 pa | À deux mains |
-| Serpe | Sickle | 1d4 tranchant | 1 kg | 1 po | Légère |
+| Arme          | VO           | Dégâts         | Poids  | Prix | Propriétés                                  |
+| ------------- | ------------ | -------------- | ------ | ---- | ------------------------------------------- |
+| Bâton         | Quarterstaff | 1d6 contondant | 2 kg   | 2 pa | Polyvalente (1d8)                           |
+| Dague         | Dagger       | 1d4 perforant  | 500 g  | 2 po | Finesse, légère, lancer (portée 6 m/18 m)   |
+| Gourdin       | Club         | 1d4 contondant | 1 kg   | 1 pa | Légère                                      |
+| Hachette      | Handaxe      | 1d6 tranchant  | 1 kg   | 5 po | Légère, lancer (portée 6 m/18 m)            |
+| Javeline      | Javelin      | 1d6 perforant  | 1 kg   | 5 pa | Lancer (portée 9 m/36 m)                    |
+| Lance         | Spear        | 1d6 perforant  | 1,5 kg | 1 po | Lancer (portée 6 m/18 m), polyvalente (1d8) |
+| Marteau léger | Light hammer | 1d4 contondant | 1 kg   | 2 po | Légère, lancer (portée 6 m/18 m)            |
+| Masse d'armes | Mace         | 1d6 contondant | 2 kg   | 5 po | Aucune                                      |
+| Massue        | Greatclub    | 1d8 contondant | 5 kg   | 2 pa | À deux mains                                |
+| Serpe         | Sickle       | 1d4 tranchant  | 1 kg   | 1 po | Légère                                      |
 
 ### Armes courantes à distance
 

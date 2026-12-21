@@ -13,7 +13,7 @@ inte: 8
 wis: 13
 cha: 13
 ac: 15
-max_hp: 15 (dé de vie à lancer)
+max_hp: "22"
 hp: 1
 hit_dice: d12
 speed: 9
@@ -36,7 +36,7 @@ alignement: Chaotique Neutre
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
 *Joueur : `= this.player`*
-
+![[gronk-firecamp.png]]
 ## Caractéristiques
 
 | Caractéristique | Valeur        | Modificateur                                                                                                                 |
@@ -106,10 +106,10 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Bâton - polyvalente (1d8), courant
-Javeline - Lancer(6m/18m), courant
-Hache a deux mains - Lourde, guerre
-Lance - Lancer, polyvalent (1d8)
+[[Armes|Bâton]] - polyvalente (1d8), courant
+[[Armes|Javeline]] - Lancer(6m/18m), courant
+[[Armes|Hache a deux mains]] - Lourde, guerre
+[[Armes|Lance]] - Lancer, polyvalent (1d8)
 
 ## Maîtrises
 Armures légères, armures intermédiaires, boucliers
@@ -173,7 +173,7 @@ Chaussette magique qui donne un charbon par jour
 | **Défaut** | La violence est ma réponse à presque tous les défis.                                                          |
 
 ## Alliés et organisations
-
+![[Capture d'écran 2026-07-03 184524.png]]
 Clan Grakhar — Tribu d'origine (disparue)
 Le Clan Grakhar vivait en lisière de forêt, loin de toute civilisation. Une tribu de chasseurs rudes et fiers, dont le symbole représentait la force et les griffes de la bête. Gronk en porte le tatouage sur l'épaule gauche et le sceau autour du cou. Le clan a été massacré lors d'une attaque alors que Gronk était parti chasser. Il est le seul survivant connu. Le Clan Grakhar n'existe plus que sur la peau de Gronk.
  

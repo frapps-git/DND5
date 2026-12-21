@@ -6,7 +6,7 @@ level: 4
 species: Elfe Sylvestre
 background: Héros du peuple
 languages: Nain, Commun, Elfique, Halfelin
-str: 13
+str: 10
 dex: 17
 con: 14
 inte: 10
@@ -106,8 +106,8 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Arc long - 1d8 perforant, guerre, Munitions (portée 45 m/180 m), lourde, à deux mains
-Épée à deux mains - 2d6 tranchant, guerre, Lourde, à deux mains
+[[Armes|Arc long ]]- 1d8 perforant, guerre, Munitions (portée 45 m/180 m), lourde, à deux mains
+[[Armes|Épée à deux mains ]]- 2d6 tranchant, guerre, Lourde, à deux mains
 
 ## Maîtrises
 Armures : toutes les armures, boucliers 
@@ -141,7 +141,7 @@ Utilisant une magie divinatoire, vous donnez à votre flèche la possibilité de
 **Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().inte - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 ### Emplacement de sorts :
 **Niveau 0**
-- Prestidigitation
+- [[Sorts/Prestidigitation|Prestidigitation]]
 
 ## Équipement
 

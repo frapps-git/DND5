@@ -105,8 +105,8 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Hachette - 1d6 tranchant, courant, Légère, lancer (portée 6 m/18 m)
-Masse d'armes - 1d6 contondant, courant
+[[Armes|Hachette]] - 1d6 tranchant, courant, Légère, lancer (portée 6 m/18 m)
+[[Armes|Masse d'armes]] - 1d6 contondant, courant
 
 ## Maîtrises
 Armures : armures légères et intermédiaires, boucliers 
@@ -128,28 +128,28 @@ Armes : armes courantes
 **Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().wis - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 ### Emplacement de sorts :
 **Niveau 0**
-- Lumière
-- Flamme sacrée
-- Tahulmaturgie
-- Resistance
+- [[Sorts/Lumiere|Lumiere]]
+- [[Sorts/Flamme-sacree|Flamme-sacree]]
+- [[Sorts/Thaumaturgie|Thaumaturgie]]
+- [[Sorts/Resistance|Resistance]]
 
 **Niveau 1**
 <input type="checkbox"> <input type="checkbox"> <input type="checkbox"> <input type="checkbox"> 
-- [ ] Bénediction
-- [ ] Boulier de la foi
-- [ ] Détection de la magie (rituel)
-- [ ] Injonction
-- [ ] Mot de guérison
-- [ ] Protection contre le mal et le bien
-- [ ] Rayon traçant
-- [ ] Sanctuaire
-- [ ] Soins
+- [ ] [[Sorts/Benediction|Benediction]]
+- [ ] [[Sorts/Bouclier-de-la-foi|Bouclier-de-la-foi]]
+- [ ] [[Sorts/Detection-de-la-magie|Detection-de-la-magie]] (rituel)
+- [ ] [[Sorts/Injonction|Injonction]]
+- [ ] [[Sorts/Mot-de-guerison|Mot-de-guerison]]
+- [ ] [[Sorts/Protection-contre-le-mal-et-le-bien|Protection-contre-le-mal-et-le-bien]]
+- [ ] [[Sorts/Rayon-tracant|Rayon-tracant]]
+- [ ] [[Sorts/Sanctuaire|Sanctuaire]]
+- [ ] [[Sorts/Soins|Soins]]
 
 **Niveau 2**
 <input type="checkbox"> <input type="checkbox"> <input type="checkbox"> 
-- [ ] Arme spirituelle
-- [ ] Immobilisation de personne
-- [ ] Restauration partielle
+- [ ] [[Sorts/Arme-spirituelle|Arme-spirituelle]]
+- [ ] [[Sorts/Immobilisation-de-personne|Immobilisation-de-personne]]
+- [ ] [[Sorts/Restauration-partielle|Restauration-partielle]]
 
 ### Sorts :
 Nombre de Sorts préparés :  `= floor((this.wis - 10) / 2)+floor(this.level / 2)`

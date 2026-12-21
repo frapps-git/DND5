@@ -30,12 +30,12 @@ expertise:
 groupe: Epitech
 alignement: Chaotique Neutre
 ---
-# Kyrreth
+# Parrping
 
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
 *Joueur : `= this.player`*
-
+![[Pasted image 20261221110510.png]]
 ## Caractéristiques
 
 | Caractéristique | Valeur        | Modificateur                                                                                                                 |
@@ -105,8 +105,8 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-2 haches d'armes - Polyvalente (1d10)
-Arc long (45/180 m) - lourde, deux mains
+2 [[Armes|haches d'armes]] - Polyvalente (1d10)
+[[Armes|Arc long]] (45/180 m) - lourde, deux mains
 
 ## Maîtrises
 Matériel de brasseur
@@ -140,8 +140,8 @@ Explorateur-né - Forêts Lorsque vous faites un jet d’Intelligence ou de Sage
 <input type="checkbox"> <input type="checkbox"> 
 ### Sorts :
 Nombre de Sorts préparés :  `= floor((this.wis - 10) / 2)+floor(this.level / 2)`
-- [ ] Soin
-- [ ] Communication avec les animaux
+- [ ] [[Soins]]
+- [ ] [[Communication-avec-les-animaux]]
 
 ## Équipement
 

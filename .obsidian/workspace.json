@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Livres/Xanathar/Temps morts (Xanathar).md",
+                "file": "Carnaval de Sorcelume/Créatures/Bonnet-Rouge.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Temps morts (Xanathar)"
+              "title": "Bonnet-Rouge"
             }
           }
         ]
@@ -174,7 +174,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Livres/Xanathar/Temps morts (Xanathar).md"
+                "file": "Carnaval de Sorcelume/Créatures/Bonnet-Rouge.md"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -185,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -200,36 +200,44 @@
   },
   "active": "6fd8cd7f37a1f35c",
   "lastOpenFiles": [
-    "Livres/Xanathar/Pièges (Xanathar).md",
-    "Livres/Manuel des Monstres/Manuel des Monstres.md",
-    "Livres/Essentials Kit/Comparses.md",
-    "Livres/Essentials Kit",
-    "Livres/Xanathar/Temps morts (Xanathar).md",
-    "Livres/Xanathar",
-    "Livres/Manuel du Maître/Folie.md",
-    "Livres/Manuel du Maître/Poisons.md",
-    "Livres/Manuel du Maître/Maladies.md",
-    "Livres/Manuel du Maître/Objets.md",
-    "Livres/Manuel du Maître/Temps morts.md",
-    "Livres/Manuel du Maître/Pièges.md",
-    "Livres/Manuel du Maître/Règles Objets Magiques.md",
-    "Livres/Manuel du Maître/Rencontres.md",
-    "Livres/Manuel des Monstres/Lire un bloc de stats.md",
-    "Livres/Manuel du Joueur/États.md",
-    "Livres/Manuel du Joueur/Incantations.md",
-    "Livres/Manuel du Joueur/Combat.md",
-    "Livres/Manuel du Joueur/Aventure.md",
-    "Livres/Manuel du Joueur/Caractéristiques.md",
-    "Livres/Manuel du Joueur/Personnalisation.md",
-    "Livres/Manuel du Joueur/Équipement.md",
-    "Livres/Manuel du Joueur/Historiques.md",
-    "Livres/Manuel du Joueur/Création de personnage.md",
-    "Carnaval de Sorcelume/Images/Pasted image 20261205143347.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261205142119.png",
+    "Carnaval de Sorcelume/Joueurs/Epitech/Parrping.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/Kyrreth.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/KaoMo.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/Groupe Epitech.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/Gronk.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/GrokLeMagnok.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/BrunoBoulon.md",
+    "Carnaval de Sorcelume/Joueurs/Epitech/Bardina.md",
+    "Carnaval de Sorcelume/Joueurs/Groupe 1/Edwin Togr.md",
+    "Carnaval de Sorcelume/Joueurs/Groupe 1/Elendil de Tyr.md",
+    "Carnaval de Sorcelume/Joueurs/Groupe 1/Groupe 1.md",
+    "Carnaval de Sorcelume/Joueurs/Groupe 1/Nihal.md",
+    "Carnaval de Sorcelume/Joueurs/Groupe 2/Almogur.md",
+    "Carnaval de Sorcelume/Joueurs/Groupe 2/Galathe.md",
+    "Carnaval de Sorcelume/Joueurs/Groupe 2/Bethel.md",
+    "Carnaval de Sorcelume/Joueurs/Groupe 2/Ingo Alvarez Tarvieza.md",
+    "Livres/Manuel du Joueur/Sorts/Creation-ou-destruction-deau.md",
     "Livres/Manuel du Joueur/Sorts.md",
-    "Livres/Manuel du Joueur/Sorts/Zone-de-verite.md",
-    "Livres/Manuel du Joueur/Sorts/Voracite-de-Hadar.md",
-    "Livres/Manuel du Joueur/Sorts/Vol.md",
+    "Sorts.md",
+    "Carnaval de Sorcelume/Joueurs/Groupe 2/Groupe 2.md",
+    "Carnaval de Sorcelume/Objets Magiques/Objets Magiques.md",
+    "Carnaval de Sorcelume/Images/Pasted image 20261221111704.png",
+    "protection contre les armes.md",
+    "Livres/Manuel du Joueur/Sorts/Protection-contre-les-armes.md",
+    "Livres/Manuel du Joueur/Sorts/Agrandissement-rapetissement.md",
+    "Carnaval de Sorcelume/Chapitre 2 - Céans/Lieux/Déchéance/Zones de déchéance.md",
+    "Livres/Manuel du Maître/Armes.md",
+    "Carnaval de Sorcelume/Joueurs/Groupe 2/20261218_121109.jpg",
+    "Carnaval de Sorcelume/Joueurs/Groupe 2/20261218_121219.jpg",
+    "Carnaval de Sorcelume/Joueurs/Groupe 2/20261218_121235.jpg",
+    "Carnaval de Sorcelume/Joueurs/Groupe 2/20261218_121125.jpg",
+    "Carnaval de Sorcelume/Images/Pasted image 20261221110510.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261221110037.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261221110332.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261221110303.png",
+    "Carnaval de Sorcelume/Images/Pasted image 20261221110218.png",
+    "Livres/Essentials Kit",
+    "Livres/Xanathar",
     "Livres/Manuel du Joueur/Sorts",
     "Scripts/Objets magiques.py",
     "Scripts/monsters.py",
@@ -237,14 +245,6 @@
     "Scripts/sorts.py",
     "Scripts/Scraperegles.py",
     "Scripts",
-    "Scraperegles.py",
-    "Pasted image 20261205143347.png",
-    "Pasted image 20261205142119.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203154108.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203192132.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203191757.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203162728.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203161054.png",
-    "Carnaval de Sorcelume/Images/Pasted image 20261203160211.png"
+    "Scraperegles.py"
   ]
 }

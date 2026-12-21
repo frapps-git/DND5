@@ -13,7 +13,7 @@ inte: 10
 wis: 12
 cha: 17
 ac: 14
-max_hp: 11
+max_hp: 22
 hp: 11
 hit_dice: d8
 speed: 9
@@ -28,7 +28,6 @@ skills:
   - Intimidation
   - Persuasion
 expertise:
-
 groupe: Epitech
 alignement: Chaotique mauvais
 ---
@@ -37,7 +36,7 @@ alignement: Chaotique mauvais
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
 *Joueur : `= this.player`*
-
+![[Pasted image 20261221110037.png]]
 ## Caractéristiques
 
 | Caractéristique | Valeur        | Modificateur                                                                                                                 |
@@ -107,9 +106,9 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Rapière - Finesse
-Dague - Finesse, légère, lancer (6/18m)
-Arbalète légère - Portée 24/96m
+[[Armes|Rapière]] - Finesse
+[[Armes|Dague]] - Finesse, légère, lancer (6/18m)
+[[Armes|Arbalète légère]] - Portée 24/96m
 
 ## Maîtrises
 Luth et Lyre
@@ -131,22 +130,31 @@ Sensibilité au soleil - Desavantage aux jets d'attaques et Perception basé sur
 
 Inspiration bardique - dans un rayon de 18 mètres autour de vous et qui peut vous entendre. Cette créature gagne un dé d'Inspiration bardique (d6). Une fois dans les 10 minutes suivantes, la créature peut lancer le dé et ajouter le nombre obtenu à un jet de caractéristique, d'attaque ou de sauvegarde qu'elle vient de faire.
 
+Touche-à-tout (Jack of All Trades) : Ajoute +1 à tout test de
+caractéristique qui n'inclut pas déjà ta maîtrise (déjà
+appliqué à l'initiative et aux compétences ci-dessus).
+
+Chant de repos (Song of Rest) : Lors d'un repos court, toi et
+tes alliés récupérez 1d6 PV supplémentaires si vous
+dépensez au moins 1 dé de vie.
+
 ## Sorts
 ### Caractéristique d'incantation
 **DD de sauvegarde des sorts** = `$= 8 + Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 **Modificateur aux attaques avec un sort** = `$=Math.floor((dv.current().cha - 10) / 2) + Math.floor((dv.current().level - 1) / 4) + 2`
 ### Emplacement de sorts :
 **Niveau 0**
-- Lumières dansantes (A,V,S,M,Concentration)
-- Moquerie cruelle (A,V)
-- Prestidigitation (A,V,S)
+- [[Lumieres-dansantes]] (A,V,S,M,Concentration)
+- [[Moquerie-cruelle]] (A,V)
+- [[Prestidigitation]] (A,V,S)
 
 **Niveau 1**
 <input type="checkbox"> <input type="checkbox"> 
-- [ ] Mot de guérison (AB,V)
-- [ ] Fou rire de Tasha (A,V,S,M,Concentration)
-- [ ] Vague tonnante (A,V,S)
-- [ ] Lueurs féeriques (A,V)
+- [ ] [[Mot-de-guerison]] (AB,V)
+- [ ] [[Fou-rire-de-Tasha]] (A,V,S,M,Concentration)
+- [ ] [[Vague-tonnante]] (A,V,S)
+- [ ] [[Lueurs-feeriques]] (A,V)
+- [ ] [[Detection-de-la-magie]] (A, V, S, Concentration, Rituel)
 
 ## Équipement
 
@@ -181,7 +189,7 @@ Arbalète légère
 
 ## Alliés et organisations
 Mes Ennemis : Le Syndicat et le Noble Spolié
-
+![[Pasted image 20261221110119.png]]
 Pour récupérer ce que le Carnaval de Sorcelume m'avait volé dans mon enfance — mon précieux sens de l'orientation —, j'ai dû me salir les mains. J'ai passé un accord avec le Syndicat des Objets Trouvés : je leur ramenais l'Astrolabe de Sorcelume, un artefact inestimable dérobé à une cible richissime, et en échange, ils me rendaient mon nord. Ces escrocs ont cru pouvoir me doubler dans une ruelle pour récupérer l'objet sans payer. J'ai fui avec l'Astrolabe, mais le noble que j'ai détroussé a répliqué en mettant un contrat très lucratif sur ma tête.
 
 L'Ombre du Contrat (Le lien futur avec Kao'Mo) (Note HRP pour le début de la campagne) : Ce contrat d'assassinat a atterri entre les mains de la redoutable guilde de La Main Noire. Je l'ignore encore, mais un assassin drow cynique nommé Kao'Mo a vu passer mon dossier. Il a récemment quitté cette guilde de son plein gré et sans être traqué par son ancien maître. En tant qu'électron libre qui ne travaille jamais gratuitement, lorsqu'il croisera ma route, il connaîtra déjà mon visage et le prix de ma vie. Reste à savoir si, face à moi, il choisira d'exécuter le contrat ou s'il calculera que je vaux bien plus vivante.

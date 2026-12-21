@@ -13,10 +13,10 @@ inte: 11
 wis: 13
 cha: 9
 ac: 14
-max_hp: 10
+max_hp: 21
 hp: 10
 hit_dice: d8
-speed: 7.5
+speed: 12.5
 saves:
   - Force
   - Dextérité
@@ -26,7 +26,6 @@ skills:
   - Perspicacité
   - Intimidation
 expertise:
-
 groupe: Epitech
 alignement: Loyal bon
 ---
@@ -35,7 +34,7 @@ alignement: Loyal bon
 Niveau `= this.level` · `= this.species` · `= this.class` · `= this.background`
 
 *Joueur : `= this.player`*
-
+![[Pasted image 20261221110218.png]]
 ## Caractéristiques
 
 | Caractéristique | Valeur        | Modificateur                                                                                                                 |
@@ -105,8 +104,8 @@ dv.table(["Compétence", "Caractéristique", "Bonus"], skills.map(([name, key]) 
 
 ## Armes
 
-Arts martiaux - Usage de la dextérité au lieu de la force
-Dague - Finesse légère, lancer (6/18m)
+[[Armes|Arts martiaux ]]- Usage de la dextérité au lieu de la force
+[[Armes|Dague]] - Finesse légère, lancer (6/18m)
 
 ## Maîtrises
 Hachettes, hache d'armes, marteaux légers, marteaux de guerre
@@ -115,6 +114,9 @@ Outil de forgeron, maçon, brasseur
 Armures légères et intermédiaires
 
 ## Capacités et traits
+ki :
+<input type="checkbox"> <input type="checkbox"> 
+
 Je fus un soldat éclaireur, le meilleur de l'armée.
 
 Grade militaire - Les soldats encore fidèle à votre ancienne organisation militaire reconnaissent votre autorité et votre influence
